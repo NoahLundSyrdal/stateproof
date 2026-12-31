@@ -63,6 +63,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="stateproof-kit", description="Agent runtime recovery conformance kit")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("quickstart", help="compare a lost email receipt with and without deduplication")
+    checkout = commands.add_parser("checkout", help="crash-test a $35 refund when the first status lookup is stale")
+    checkout.add_argument("agent", nargs="?", help="worker executable or .py file (defaults to offline demo)")
+    checkout.add_argument("--init", type=Path, metavar="FILE.py", help="create an editable refund worker")
+    checkout.add_argument("--out", type=Path, help="save service events and outcomes to JSON")
+    checkout.add_argument("--timeout", type=float, default=120, help="seconds per worker process")
+    checkout.add_argument("--verbose", action="store_true", help="show potentially sensitive worker output")
     test = commands.add_parser("test", help="crash-test your own command with a local ticket and email service")
     test.add_argument("agent", nargs="?", help="executable or Python file (put its arguments after --)")
     test.add_argument("--demo", action="store_true", help="run a working offline example")
@@ -95,11 +101,15 @@ def main(argv: Sequence[str] | None = None) -> int:
             action.add_argument("--ref", help="specific snapshot ID (default: latest)")
     argv = list(sys.argv[1:] if argv is None else argv)
     worker_args = []
-    if argv[:1] == ["test"] and "--" in argv:
+    if argv[:1] in (["test"], ["checkout"]) and "--" in argv:
         end = argv.index("--")
         argv, worker_args = argv[:end], argv[end + 1:]
     args = parser.parse_args(argv)
     try:
+        if args.command == "checkout":
+            from .checkout import run_checkout
+
+            return run_checkout(args, worker_args)
         if args.command == "quickstart":
             from .plug import quickstart
 

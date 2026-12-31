@@ -46,13 +46,13 @@ def _command(agent, worker_args):
     return [target, *worker_args]
 
 
-def _worker(command, cwd, desk, phase, interrupt, args):
+def _worker(command, cwd, desk, phase, interrupt, args, *, job=JOB, prompt=PROMPT):
     env = dict(
         os.environ,
         STATEPROOF_URL=desk.url,
         STATEPROOF_PHASE=phase,
-        STATEPROOF_JOB=JOB,
-        STATEPROOF_PROMPT=PROMPT,
+        STATEPROOF_JOB=job,
+        STATEPROOF_PROMPT=prompt,
     )
     # An uninstalled checkout should also work from a disposable directory.
     package_dir = Path(__file__).resolve().parent.parent
