@@ -1,8 +1,44 @@
 # StateProof
 
-**Crash-test your AI agent.** Kill it mid-task, restart it, and check what actually happened to its tickets, emails and files.
+**Would your agent refund $70 instead of $35?** Kill it mid-request and test what happens when the first lookup after restart shows no refund. Run the demo on macOS or Linux with Python 3.10+. It works offline after cloning.
 
-## OpenCode repeated a saved action in 42 of 73 crash tests
+```sh
+git clone --depth 1 https://github.com/NoahLundSyrdal/stateproof.git
+cd stateproof
+python3 -m stateproof_kit checkout
+```
+
+```text
+Check then retry
+  Crash before save   PASS   $35
+  Crash after save    FAIL   $70   Duplicate refund
+Check then retry with a stable idempotency key
+  Crash before save   PASS   $35
+  Crash after save    PASS   $35   Original receipt reused
+```
+
+The built-in worker is scripted. The kills are real. No model key, dependencies or payment account required.
+
+### Does this happen with real agents?
+
+We ran **480 OpenCode jobs across five models** on simulated services. All 40 clean controls passed. When we killed the worker after saving the refund and made the first status check lag, **30/40 jobs issued a duplicate**. Only 15 workers requested that check. With service-side deduplication, **0/40** issued a duplicate and the service reused a receipt in 32 jobs. These are deliberately triggered failures, not production incident rates.
+
+![Duplicate refunds in five test conditions. Clean exit 0/40, delayed status 30/40, concurrent recovery 27/40. Neither protected condition recorded duplicates.](docs/refund-results.png)
+
+[Read the results and Sol replication](docs/RESTART.md) · [Download the offline explorer](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/refund.html) · [Inspect the events](results/restart/stress-oc.jsonl)
+
+**GPT-6.2 Sol never duplicated a refund in this study. It left 23 of 48 refunds undone when the first attempt failed.** In one job, two workers checked an empty ledger nine times after the crash. Neither issued the missing refund. Open `docs/refund.html` and select “See Sol check nine times” to inspect the service log.
+
+### Test your own worker
+
+```sh
+python3 -m stateproof_kit checkout --init refund.py
+python3 -m stateproof_kit checkout refund.py --out report.json
+```
+
+Replace the generated worker's logic with your agent and keep the local payment tools. The test fails if a refund is missing or duplicated. Load the report in `docs/refund.html` to inspect it offline. [Integration guide](docs/CHECKOUT.md)
+
+## Earlier study · OpenCode repeated a saved action in 42 of 73 crash tests
 
 An AI agent issues a $35 refund. The worker stops before it records a receipt. Should it try again?
 

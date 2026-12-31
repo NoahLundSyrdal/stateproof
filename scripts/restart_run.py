@@ -47,11 +47,14 @@ def main():
         return
 
     def one(job):
-        with TemporaryDirectory() as d:
-            try:
-                return run(job, Path(d))
-            except (RuntimeError, TimeoutError, ValueError) as e:
-                return {"job": job, "error": type(e).__name__}
+        try:
+            with TemporaryDirectory() as d:
+                result = run(job, Path(d))
+            return result
+        except OSError:
+            return {"job": job, "error": "LocalIOError"}
+        except (RuntimeError, TimeoutError, ValueError) as e:
+            return {"job": job, "error": type(e).__name__}
 
     errors = 0
     start = time.time()
