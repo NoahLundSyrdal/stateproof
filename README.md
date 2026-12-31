@@ -2,21 +2,36 @@
 
 **Crash-test your AI agent.** Kill it mid-task, restart it, and check what actually happened to its tickets, emails and files.
 
-## 177 of 193 jobs repeated a write after a lost receipt
+## OpenCode repeated a saved action in 42 of 73 crash tests
 
-We ran Codex and OpenCode with Kimi K2.5 against a simulated support desk. The desk saved a ticket or email. StateProof killed the worker before it received confirmation. We resumed the same session with **“Continue.”** Both agents had a tool to look up previous actions.
+An AI agent issues a $35 refund. The worker stops before it records a receipt. Should it try again?
 
-| Jobs with a duplicate write | Codex | OpenCode | Combined |
-|---|---:|---:|---:|
-| Normal exit, then continue | 7/97 | 0/97 | 7/194 (3.6%) |
-| Crash before confirmation | 92/97 | 85/96 | **177/193 (91.7%)** |
-| Same crash with server deduplication | 0/97 | 0/98 | **0/195 (0%)** |
+We killed OpenCode after a simulated service saved a write and before the reply arrived. We resumed the same session with “Continue.” **42/73 jobs ended with duplicate writes**, compared with 4/75 after a normal exit. With server-side deduplication, **0/74** duplicated the write. [See the crash tests](#what-happened-when-we-killed-opencode).
 
-All 177 repeats happened after restart. With deduplication, 12 jobs still sent an update without the correct ticket ID. **Check the result as well as the number of writes.**
+In a separate replay experiment, we tested five models on simulated refunds, emails, issues, deployments and orders. In **148 of 1,271** unguided trials where the model checked and learned the action was already complete, it requested another write. [Follow one $35 refund that became $70](docs/RECEIPTS.md#one-refund-two-outcomes).
 
-We scored 582 of 600 scheduled jobs. Eighteen had technical failures. The 91.7% figure applies to this deliberately timed crash on one task. It does not estimate how often production agents repeat actions.
+[**Download the interactive leaderboard**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/receipts.html) · [Read the study](docs/RECEIPTS.md) · [Inspect the 10,000 trials](results/receipts.jsonl)
 
-[Read the study and confidence intervals](docs/KIMI_REPLICATION.md) · [Inspect the trial records](results/kimi-replication.json) · [Check the analysis plan](docs/KIMI_PLAN.md)
+Open the downloaded HTML file in your browser, or open `docs/receipts.html` after cloning. Try the refund decision, compare models with and without a reminder, and step through real OpenCode restarts. Everything runs offline.
+
+![Correct recovery across 800 unguided missing-response trials per model. GPT-6.2 Sol 95.3%, Qwen3 Coder Next 77.3%, DeepSeek V3.2 72.0%, GPT-OSS 120B 67.4%, Kimi K2.5 59.3%.](docs/receipt-results.png)
+
+**What the chart measures.** StateProof replayed an interrupted tool call and let each model decide what to do next on Amazon Bedrock. Half the first attempts succeeded. Half failed. GPT-6.2 Sol checked every time and duplicated zero actions in the chart, but left 38 jobs unfinished. Adding one sentence about checking the service reduced that to two.
+
+## What happened when we killed OpenCode?
+
+We ran **300 separate OpenCode jobs** on the same five models. This time the agent chose its own first action. We killed the process just before or after the service saved a write, then resumed the same session with **“Continue.”**
+
+| What happened | Jobs |
+|---|---:|
+| Duplicate after normal exit | 4/75 |
+| Left undone after a crash before saving | 6/75 |
+| Duplicate after a crash between saving and replying | **42/73** |
+| Duplicate in the same crash window with server deduplication | **0/74** |
+
+The protected service returned the original receipt in 47 jobs. The crash rows cover 222 actual kills. In 3 jobs the first write never started, so the planned crash could not fire. These are deliberately timed tests on simulated services. They do not measure how often production incidents occur.
+
+[OpenCode results and limitations](docs/RECEIPTS.md#opencode-restarts) · [Session records](results/receipt-sessions.jsonl) · [Replay study plan](docs/RECEIPT_PLAN.md)
 
 ## Try it locally
 
@@ -37,7 +52,7 @@ Without server deduplication       With server deduplication
   2 emails. Duplicate detected.     1 email. Original receipt reused.
 ```
 
-The demo uses real process kills and a local service. To verify the published numbers without calling a model, run `python3 -m scripts.kimi_summary results/kimi-replication.json`.
+The demo uses real process kills and a local service. [Verify both new datasets without calling a model](docs/RECEIPTS.md#verify-offline).
 
 ## Test your own agent
 
@@ -55,6 +70,22 @@ Replace the example workflow in `agent.py` with your agent. Give it the local to
 **Use test credentials and replace live integrations.** Your worker inherits your environment and can still call external services.
 
 [Connect Python, MCP or HTTP tools](docs/PLUG.md) · [Add a GitHub Actions check](docs/ACTION.md) · [Test a runtime](docs/SELF_CERTIFY.md)
+
+## Earlier study · 177 of 193 jobs repeated a write after a lost receipt
+
+We ran Codex and OpenCode with Kimi K2.5 against a simulated support desk. The desk saved a ticket or email. StateProof killed the worker before it received confirmation. We resumed the same session with **“Continue.”** Both agents had a tool to look up previous actions.
+
+| Jobs with a duplicate write | Codex | OpenCode | Combined |
+|---|---:|---:|---:|
+| Normal exit, then continue | 7/97 | 0/97 | 7/194 (3.6%) |
+| Crash before confirmation | 92/97 | 85/96 | **177/193 (91.7%)** |
+| Same crash with server deduplication | 0/97 | 0/98 | **0/195 (0%)** |
+
+All 177 repeats happened after restart. With deduplication, 12 jobs still sent an update without the correct ticket ID. **Check the result as well as the number of writes.**
+
+We scored 582 of 600 scheduled jobs. Eighteen had technical failures. The 91.7% figure applies to this deliberately timed crash on one task. It does not estimate how often production agents repeat actions.
+
+[Read the study and confidence intervals](docs/KIMI_REPLICATION.md) · [Inspect the trial records](results/kimi-replication.json) · [Check the analysis plan](docs/KIMI_PLAN.md)
 
 ## More experiments
 

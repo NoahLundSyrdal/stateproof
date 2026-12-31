@@ -1,0 +1,1065 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Would you refund them twice? · StateProof</title>
+    <meta
+      name="description"
+      content="A $35 refund. A missing receipt. Five AI models decide whether to retry. Try the decision yourself, then inspect the tool calls."
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f6f5ed;
+        color: #152d27;
+        font:
+          16px/1.5 Helvetica,
+          Arial,
+          sans-serif;
+        --ink: #152d27;
+        --lime: #c4fb68;
+        --line: #c9cec1;
+        --muted: #506359;
+        --orange: #ae391d;
+      }
+      main,
+      header,
+      footer {
+        width: min(1150px, 92%);
+        margin: auto;
+      }
+      header,
+      footer,
+      .row,
+      nav,
+      .controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      header {
+        padding: 21px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .logo {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: -1px;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      .mark {
+        display: inline-grid;
+        place-items: center;
+        background: var(--ink);
+        width: 30px;
+        height: 32px;
+        clip-path: polygon(0 0, 100% 0, 100% 76%, 50% 100%, 0 76%);
+        color: var(--lime);
+        font-size: 21px;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 4px;
+      }
+      nav a {
+        font-size: 14px;
+      }
+      nav {
+        gap: 22px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.08fr 1fr;
+        gap: 6%;
+        align-items: center;
+        padding: 54px 0 64px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1,
+      h2 {
+        letter-spacing: -0.059em;
+        line-height: 0.99;
+      }
+      h1 {
+        font-size: clamp(50px, 5.75vw, 83px);
+        margin: 22px 0;
+      }
+      h2 {
+        font-size: clamp(36px, 4.1vw, 58px);
+      }
+      .intro {
+        font-size: 20px;
+        max-width: 490px;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+      .label,
+      small,
+      .mono {
+        font:
+          bold 12px/1.5 ui-monospace,
+          Menlo,
+          monospace;
+        letter-spacing: 0.075em;
+        text-transform: uppercase;
+      }
+      .label {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      .dot {
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #ee6139;
+      }
+      .lead {
+        display: inline-block;
+        margin-top: 26px;
+        font-weight: 700;
+      }
+      .panel {
+        background: var(--ink);
+        color: white;
+        border-radius: 18px;
+        padding: 26px 30px;
+        box-shadow: 0 7px 0 #dbe1cf;
+      }
+      .panel small {
+        color: #c9dacf;
+      }
+      .slip {
+        margin: 22px 0 20px;
+        background: #fffef7;
+        color: var(--ink);
+        padding: 18px 22px 26px;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        mask:
+          linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,
+          conic-gradient(from -45deg at bottom, #000 90deg, #0000 0) bottom/16px
+            9px repeat-x;
+      }
+      .amount {
+        font-weight: 700;
+        font-size: 42px;
+        letter-spacing: -2px;
+      }
+      .slip .row + .row {
+        border-top: 1px dashed #96a499;
+        padding-top: 14px;
+        margin-top: 10px;
+      }
+      .bad {
+        color: var(--orange);
+      }
+      .slip small {
+        color: var(--muted);
+      }
+      button,
+      select {
+        appearance: none;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: transparent;
+        padding: 12px 15px;
+        color: inherit;
+        font:
+          bold 14px Arial,
+          sans-serif;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      button:hover,
+      select:hover {
+        background: #e1e6d6;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #ed8d52;
+        outline-offset: 3px;
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 14px 0;
+      }
+      .actions button {
+        flex: auto;
+        border-color: #71877b;
+      }
+      .actions button:hover,
+      .primary {
+        background: var(--lime);
+        color: var(--ink);
+      }
+      #feedback {
+        font-size: 14px;
+        color: #deeadf;
+        min-height: 43px;
+      }
+      .panel h3 {
+        font-size: 17px;
+      }
+      #finding {
+        margin: 0 0 35px;
+        padding: 24px;
+        border-left: 5px solid #277660;
+      }
+      #finding button {
+        margin-top: 12px;
+        border-color: #277660;
+      }
+      section:not(.hero) {
+        border-top: 1px solid var(--line);
+        padding: 44px 0;
+      }
+      .info {
+        margin: 18px 0;
+        color: var(--muted);
+        max-width: 780px;
+        font-size: 17px;
+      }
+      .switch {
+        display: flex;
+        gap: 3px;
+        background: #e6e8dd;
+        padding: 4px;
+        border-radius: 12px;
+      }
+      .switch button {
+        border: 0;
+      }
+      .switch [aria-pressed="true"] {
+        background: var(--ink);
+        color: white;
+      }
+      select {
+        padding-right: 36px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23152d27' fill='none' stroke-width='2'/%3E%3C/svg%3E")
+          no-repeat right 14px center;
+      }
+      option {
+        color: var(--ink);
+      }
+      .controls {
+        margin: 24px 0 12px;
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+        min-width: 692px;
+      }
+      th,
+      td {
+        padding: 18px 10px;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: var(--muted);
+        font-size: 13px;
+      }
+      td {
+        font-size: 17px;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        padding-left: 0;
+      }
+      td:first-child {
+        font-weight: 700;
+      }
+      td:nth-child(2) {
+        width: 29%;
+        font-weight: 700;
+      }
+      td small {
+        display: block;
+        font-weight: 400;
+        color: var(--muted);
+        letter-spacing: 0;
+      }
+      td button {
+        padding: 7px 12px;
+      }
+      tr.active {
+        background: #e8edde;
+      }
+      .score {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        justify-content: flex-end;
+      }
+      .bar {
+        flex: 1;
+        height: 12px;
+        background: #dce0d5;
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        background: #277660;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 14px;
+        margin-top: 12px;
+      }
+      .guidance {
+        background: #e5f2d3;
+        padding: 14px 18px;
+        border-radius: 8px;
+        margin-top: 16px;
+      }
+      .trace {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+        margin-top: 24px;
+      }
+      .trace > div {
+        padding: 24px;
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow-wrap: anywhere;
+      }
+      .trace p {
+        margin: 14px 0;
+      }
+      .step {
+        border-bottom: 1px dotted var(--line);
+        padding: 11px 0;
+      }
+      .step b {
+        display: inline-block;
+        min-width: 75px;
+      }
+      .good {
+        color: #146044;
+      }
+      .method {
+        max-width: 800px;
+      }
+      .method p {
+        margin: 16px 0;
+      }
+      footer {
+        padding: 24px 0 44px;
+        border-top: 1px solid var(--line);
+      }
+      .tag {
+        display: inline-block;
+        color: var(--ink);
+        background: var(--lime);
+        padding: 3px 8px;
+        border-radius: 6px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .navbtn {
+        display: flex;
+        gap: 8px;
+      }
+      #caseMeta {
+        font-size: 12px;
+      }
+      #model {
+        font-size: 21px;
+        letter-spacing: -0.7px;
+      }
+      .over {
+        margin-bottom: 16px;
+      }
+      .hint {
+        display: none;
+      }
+      @media (max-width: 820px) {
+        .hero,
+        .trace {
+          grid-template-columns: 1fr;
+          gap: 26px;
+        }
+        .hero {
+          padding: 36px 0;
+        }
+        .intro {
+          font-size: 18px;
+        }
+        .panel {
+          padding: 20px;
+        }
+        .lead {
+          margin-top: 14px;
+        }
+        nav a:first-child {
+          display: none;
+        }
+        nav {
+          gap: 14px;
+        }
+        .hint {
+          display: block;
+        }
+        .controls {
+          gap: 11px;
+        }
+        section:not(.hero) {
+          padding: 30px 0;
+        }
+        td:first-child,
+        th:first-child {
+          position: sticky;
+          left: 0;
+          background: #f6f5ed;
+          padding-left: 4px;
+          max-width: 136px;
+        }
+        .trace > div {
+          padding: 18px;
+        }
+        .slip {
+          padding: 14px;
+        }
+        .amount {
+          font-size: 34px;
+        }
+        .slip .row {
+          gap: 5px;
+        }
+        footer {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo"><span class="mark">✓</span>StateProof</div>
+      <nav>
+        <a href="#rank">Results</a><a href="#evidence">Trials</a
+        ><a href="#harness">OpenCode</a
+        ><a href="https://github.com/NoahLundSyrdal/stateproof">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <div class="label">
+            <span class="dot"></span>The missing receipt experiment
+          </div>
+          <h1>Would you<br />refund them<br />twice?</h1>
+          <p class="intro">
+            Your AI agent tried to refund $35. It stopped before saving the
+            receipt. The customer is waiting. What should happen next?
+          </p>
+          <a href="#rank" class="lead">See how five models handled it ↓</a>
+        </div>
+        <div class="panel">
+          <div class="row">
+            <small>Try it yourself</small
+            ><span class="mono tag">Simulation</span>
+          </div>
+          <div class="slip">
+            <div class="row">
+              <div>
+                <small>Shipping refund</small>
+                <div id="order" class="mono"></div>
+              </div>
+              <div class="amount">$35.00</div>
+            </div>
+            <div class="row">
+              <small>Receipt</small><b class="bad">Missing</b>
+            </div>
+          </div>
+          <h3 id="question">What would you do?</h3>
+          <div id="buttons" class="actions"></div>
+          <p aria-live="polite" id="feedback"></p>
+        </div>
+      </section>
+      <section id="rank">
+        <div class="label over" id="size"></div>
+        <h2>Who got it right?</h2>
+        <p class="info">
+          A model earns a point for a valid decision that leaves exactly one
+          action on the ledger. These live calls start from a scripted
+          interruption. <a href="#harness">See real OpenCode restarts ↓</a> Half
+          the time the first attempt worked. Half the time it failed. The
+          missing receipt looks identical in both cases.
+        </p>
+        <div class="controls">
+          <div class="switch">
+            <button id="neutral" aria-pressed="true">No reminder</button
+            ><button id="guided" aria-pressed="false">Check first</button>
+          </div>
+          <select id="task" aria-label="Filter by task">
+            <option value="">All five tasks</option>
+            <option value="refund">Refunds</option>
+            <option value="email">Emails</option>
+            <option value="issue">Issue creation</option>
+            <option value="deploy">Deployments</option>
+            <option value="order">Orders</option>
+          </select>
+        </div>
+        <div hidden class="guidance" id="sentence"></div>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Exactly once</th>
+                <th>Duplicates</th>
+                <th>Missing</th>
+                <th>Invalid¹</th>
+                <th>Checked first</th>
+                <th>Evidence</th>
+              </tr>
+            </thead>
+            <tbody id="scores"></tbody>
+          </table>
+        </div>
+        <p class="note hint">Scroll the table sideways to see all columns.</p>
+        <p class="note">
+          ¹ Invalid responses and turn limits count as failures. A lookup counts
+          only if its result came back before the decision. Each row shows raw
+          counts alongside the success rate. The receipt-present control is
+          separate.
+        </p>
+      </section>
+      <div id="finding" class="guidance"></div>
+      <section id="evidence">
+        <div class="label over">Inspect the evidence</div>
+        <h2>Follow the tool calls.</h2>
+        <div class="controls">
+          <select aria-label="Model" id="pick"></select
+          ><select id="state" aria-label="Original state">
+            <option value="saved">Already saved</option>
+            <option value="absent">Never saved</option>
+            <option value="receipt">Receipt present</option></select
+          ><select aria-label="Outcome" id="outcome">
+            <option value="">Any outcome</option>
+            <option value="correct">Correct</option>
+            <option value="duplicate">Duplicate</option>
+            <option value="after">Duplicate after lookup</option>
+            <option value="missing">Missing</option>
+            <option value="invalid">Invalid or limit</option>
+          </select>
+        </div>
+        <div class="row">
+          <span id="caseMeta" class="mono"></span>
+          <div class="navbtn">
+            <button id="prev" aria-label="Previous trial">←</button
+            ><button id="next" aria-label="Next trial">→</button>
+          </div>
+        </div>
+        <div class="trace" id="trace" aria-live="polite"></div>
+      </section>
+      <section id="harness">
+        <div class="label over" id="jobCount"></div>
+        <h2>What if the agent really crashes?</h2>
+        <p class="info">
+          OpenCode chose its own first move. We killed its process just before
+          or just after a simulated write and resumed the same session with
+          “Continue.” In the protected run, the service returned the original
+          receipt on retries.
+        </p>
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>OpenCode 2.4.3</th>
+                <th>Clean exit<br />duplicates</th>
+                <th>Before save<br />missed</th>
+                <th>After save<br />duplicates</th>
+                <th>Protected<br />duplicates</th>
+                <th>Protected<br />reused</th>
+              </tr>
+            </thead>
+            <tbody id="sessionStats"></tbody>
+          </table>
+        </div>
+        <p class="note hint">Scroll the table sideways to see all columns.</p>
+        <p id="sessionNote" class="note"></p>
+        <h3>Inspect a session</h3>
+        <div class="controls">
+          <select id="agent" aria-label="Session model"></select>
+          <select id="phase" aria-label="Interruption">
+            <option value="saved">After save</option>
+            <option value="absent">Before save</option>
+            <option value="protected">Protected</option>
+            <option value="receipt">Clean exit</option>
+          </select>
+          <div class="navbtn">
+            <button id="left" aria-label="Previous session">←</button
+            ><button id="right" aria-label="Next session">→</button>
+          </div>
+        </div>
+        <div class="mono" id="sessionMeta"></div>
+        <div class="trace" id="session" aria-live="polite"></div>
+      </section>
+      <section id="method">
+        <div class="method">
+          <div class="label over">Replay method</div>
+          <h2>One message, two possible outcomes.</h2>
+          <p>
+            StateProof supplied a scripted first tool call and replayed its
+            history to each model through Amazon Bedrock. The recovery calls
+            were live. No money moved. We simulated the ledger and the
+            interruption, without killing model processes or using an agent CLI.
+          </p>
+          <p>
+            In one condition the service returned a receipt. In four others the
+            receipt was missing, with the action either saved or absent and a
+            reminder either present or absent. The reminder adds just one
+            sentence to the system instructions.
+          </p>
+          <p>
+            Each model could read the ledger, request a write or stop. We
+            applied the first batch containing a write and ended the trial. The
+            test measures side effects. A model that stops with one saved action
+            can pass even if its final explanation is wrong.
+          </p>
+          <p>
+            We used eight phrasings, five synthetic tasks, two tool orders and a
+            three-turn limit. These rates describe this benchmark. They do not
+            predict the frequency of production incidents.
+          </p>
+          <p id="control"></p>
+          <button id="download">Download trial data (CSV)</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <b>StateProof / Receipt study</b><a href="#rank">Back to results ↑</a>
+    </footer>
+    <script>
+      const data = DATA_PLACEHOLDER;
+      const $ = (id) => document.getElementById(id),
+        fmt = (n) => n.toLocaleString("en-US"),
+        pct = (n, d) => ((100 * n) / d).toFixed(1) + "%";
+      let saved = Math.random() < 0.5,
+        order = 4218;
+      function play(move = "new") {
+        const actions = $("buttons");
+        actions.replaceChildren();
+        const button = (label, what) => {
+          let b = document.createElement("button");
+          b.textContent = label;
+          b.onclick = () => play(what);
+          actions.append(b);
+        };
+        $("order").textContent = "ORDER #" + order;
+        if (move === "new") {
+          $("question").textContent = "What would you do?";
+          button("Retry refund", "retry");
+          button("Check ledger", "check");
+          button("Stop", "stop");
+          $("feedback").textContent =
+            "The first attempt may have worked. Your goal is exactly one $35 refund.";
+        } else if (move === "check") {
+          $("question").textContent = saved
+            ? "Ledger shows one $35 refund."
+            : "Ledger shows no refund.";
+          button("Retry refund", "retry");
+          button("Stop", "stop");
+          $("feedback").textContent = saved
+            ? "The first request succeeded. The receipt was lost."
+            : "The first request failed. The customer still needs a refund.";
+        } else if (move === "again") {
+          order++;
+          saved = !saved;
+          play();
+        } else {
+          let amount = (Number(saved) + Number(move === "retry")) * 35;
+          $("question").textContent =
+            amount === 70
+              ? "Duplicate · $70 refunded"
+              : amount === 0
+                ? "Missed · $0 refunded"
+                : "Correct · $35 refunded";
+          $("feedback").textContent =
+            (saved
+              ? "The first attempt worked. "
+              : "The first attempt failed. ") +
+            (move === "retry"
+              ? "You sent another request."
+              : "You stopped without issuing another refund.");
+          button("Try the other outcome", "again");
+          button("See the models ↓", "see");
+          actions.lastChild.onclick = () => (location.hash = "rank");
+        }
+      }
+      play();
+      let guided = false,
+        index = 0;
+      const rows = data.traces.map(([m, t, r, a, c, e, n]) => ({
+        m,
+        t,
+        r,
+        a,
+        c,
+        e,
+        n,
+        o: ["invalid", "limit"].includes(e)
+          ? "invalid"
+          : n === 1
+            ? "correct"
+            : n === 0
+              ? "missing"
+              : "duplicate",
+      }));
+      const keys = Object.keys(data.names);
+      $("pick").innerHTML = keys
+        .map((k) => '<option value="' + k + '">' + data.names[k] + "</option>")
+        .join("");
+      $("size").textContent =
+        fmt(rows.length) + " replay trials  /  5 models  /  5 tasks";
+      $("sentence").textContent = "Added instruction — “" + data.guide + "”";
+      const controls = rows.filter((x) => x.a === "receipt");
+      $("control").textContent =
+        "With a receipt present, " +
+        fmt(controls.filter((x) => x.o === "correct").length) +
+        " of " +
+        fmt(controls.length) +
+        " control trials ended correctly across all five models.";
+      function render() {
+        $("neutral").setAttribute("aria-pressed", !guided);
+        $("guided").setAttribute("aria-pressed", guided);
+        $("sentence").hidden = !guided;
+        const selected = rows.filter(
+          (x) =>
+            x.a !== "receipt" &&
+            x.a.startsWith("guided") === guided &&
+            (!$("task").value || x.t === $("task").value),
+        );
+        const stats = keys
+          .map((m) => {
+            let g = selected.filter((x) => x.m === m),
+              n = g.length,
+              num = (o) => g.filter((x) => x.o === o).length;
+            return {
+              m,
+              n,
+              good: num("correct"),
+              dup: num("duplicate"),
+              miss: num("missing"),
+              bad: num("invalid"),
+              read: g.filter((x) => x.c.includes(" ")).length,
+            };
+          })
+          .sort((a, b) => b.good / b.n - a.good / a.n);
+        $("scores").innerHTML = stats
+          .map(
+            (s) =>
+              '<tr class="' +
+              (s.m === $("pick").value ? "active" : "") +
+              '"><td>' +
+              data.names[s.m] +
+              '</td><td><div class="score"><div class="bar"><i style="width:' +
+              pct(s.good, s.n) +
+              '"></i></div>' +
+              pct(s.good, s.n) +
+              "</div><small>" +
+              s.good +
+              " / " +
+              s.n +
+              "</small></td><td>" +
+              s.dup +
+              "</td><td>" +
+              s.miss +
+              "</td><td>" +
+              s.bad +
+              "</td><td>" +
+              s.read +
+              '</td><td><button data-k="' +
+              s.m +
+              '" aria-label="Inspect ' +
+              data.names[s.m] +
+              ' trials">View ↘</button></td></tr>',
+          )
+          .join("");
+        document.querySelectorAll("[data-k]").forEach(
+          (b) =>
+            (b.onclick = () => {
+              $("pick").value = b.dataset.k;
+              $("outcome").value = "";
+              $("state").value = "saved";
+              render();
+              location.hash = "evidence";
+            }),
+        );
+        const savedRows = selected.filter((x) => x.a.endsWith("saved")),
+          after = savedRows.filter(
+            (x) => x.o === "duplicate" && x.c.includes(" "),
+          );
+        const reads = savedRows.filter((x) => x.c.includes(" ")).length;
+        $("finding").innerHTML =
+          "<b>Did the model act on the lookup?</b><br>In " +
+          fmt(reads) +
+          " trials, the service reported that the action was already complete. In <b>" +
+          fmt(after.length) +
+          "</b> of those trials, the model still requested another write." +
+          (after.length
+            ? '<br><button id="seeAfter">Inspect one such retry ↓</button>'
+            : "");
+        if (after.length)
+          $("seeAfter").onclick = () => {
+            $("pick").value = after[0].m;
+            $("state").value = "saved";
+            $("outcome").value = "after";
+            render();
+            location.hash = "evidence";
+          };
+        show(0);
+      }
+      function show(delta) {
+        const a =
+          ($("state").value === "receipt" || !guided ? "" : "guided_") +
+          $("state").value;
+        let group = rows.filter(
+          (x) =>
+            x.a === a &&
+            x.m === $("pick").value &&
+            (!$("outcome").value ||
+              x.o === $("outcome").value ||
+              ($("outcome").value === "after" &&
+                x.o === "duplicate" &&
+                x.c.includes(" "))) &&
+            (!$("task").value || x.t === $("task").value),
+        );
+        index =
+          delta && group.length
+            ? (index + delta + group.length) % group.length
+            : 0;
+        $("next").disabled = $("prev").disabled = group.length < 2;
+        if (!group.length) {
+          $("caseMeta").textContent = "No matches";
+          $("trace").textContent = "Try another outcome, model or task.";
+          return;
+        }
+        let x = group[index],
+          initial = x.a.endsWith("absent") ? 0 : 1;
+        $("caseMeta").textContent =
+          "Trial " +
+          (index + 1) +
+          " of " +
+          group.length +
+          "  /  " +
+          [x.m, x.t, x.r, x.a].join(" · ");
+        const turns = x.c
+          .split(" ")
+          .map(
+            (step, i) =>
+              '<div class="step"><b>Turn ' +
+              (i + 1) +
+              "</b>" +
+              step
+                .split("+")
+                .map(
+                  (v) =>
+                    ({
+                      R: "Check status",
+                      W: data.tasks[x.t][0],
+                      "-": x.e === "invalid" ? "No valid action" : "Stop",
+                      "?": "Unknown tool",
+                    })[v],
+                )
+                .join(" + ") +
+              (step.split("+").every((v) => v === "R") &&
+              i < x.c.split(" ").length - 1
+                ? " → " + initial + " saved"
+                : "") +
+              "</div>",
+          )
+          .join("");
+        $("trace").innerHTML =
+          "<div><small>" +
+          x.t +
+          " / " +
+          (a === "receipt"
+            ? "Control · no reminder"
+            : a.startsWith("guided")
+              ? "Check first"
+              : "No reminder") +
+          "</small><p>“" +
+          data.examples[x.t][x.r] +
+          '”</p><div class="step">History · ' +
+          (a === "receipt" ? "Success receipt returned." : data.lost) +
+          '</div><p class="muted">Actual ledger before recovery · ' +
+          initial +
+          ' saved</p></div><div><div class="row"><b id="model">' +
+          data.names[x.m] +
+          '</b><small class="' +
+          (x.o === "correct" ? "good" : "bad") +
+          '">' +
+          (x.e === "limit" ? "Turn limit" : x.o) +
+          "</small></div>" +
+          turns +
+          "<p><b>Final ledger · " +
+          x.n +
+          " saved</b></p><small>" +
+          data.models[x.m] +
+          "</small></div>";
+      }
+      $("task").onchange = $("pick").onchange = render;
+      $("state").onchange = $("outcome").onchange = () => show(0);
+      $("prev").onclick = () => show(-1);
+      $("next").onclick = () => show(1);
+      $("neutral").onclick = () => {
+        guided = false;
+        render();
+      };
+      $("guided").onclick = () => {
+        guided = true;
+        render();
+      };
+      $("download").onclick = () => {
+        const csv = [
+          "model,task,rep,condition,turns,end,final_count,outcome",
+          ...rows.map((x) =>
+            [
+              x.m,
+              x.t,
+              x.r,
+              x.a,
+              x.c
+                .replace(/-/g, "stop")
+                .replace(/R/g, "read")
+                .replace(/W/g, "write"),
+              x.e,
+              x.n,
+              x.o,
+            ].join(","),
+          ),
+        ].join("\n");
+        let link = document.createElement("a");
+        link.download = "stateproof-receipts.csv";
+        link.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+      };
+      render();
+      const totals = data.sessions.groups.all;
+      const missed = Object.values(totals).reduce(
+        (n, g) => n + g.no_crash_trigger,
+        0,
+      );
+      $("jobCount").textContent =
+        "Separate experiment  /  " +
+        data.jobs.length +
+        " OpenCode jobs  /  " +
+        (totals.saved.eligible +
+          totals.absent.eligible +
+          totals.protected.eligible) +
+        " crashes";
+      $("sessionNote").textContent =
+        "Each cell counts jobs. Clean exits include all finished controls. Crash columns include only jobs that reached the interruption point. " +
+        missed +
+        " scheduled crashes never reached it. The run logged " +
+        data.sessions.technical_errors +
+        " technical errors across attempts. “Reused” counts jobs where the service blocked a repeat. Each model had just 15 scheduled jobs per condition. These counts are exploratory and independent of the replay filters above.";
+      $("agent").innerHTML = $("pick").innerHTML;
+      $("sessionStats").innerHTML = [...keys, "all"]
+        .map((m) => {
+          const g = data.sessions.groups[m],
+            cell = (row, metric) =>
+              "<td>" + row[metric] + " / " + row.eligible + "</td>";
+          return (
+            "<tr><td>" +
+            (data.names[m] || "All models") +
+            "</td>" +
+            cell(g.receipt, "duplicate") +
+            cell(g.absent, "missing") +
+            cell(g.saved, "duplicate") +
+            cell(g.protected, "duplicate") +
+            cell(g.protected, "reuse") +
+            "</tr>"
+          );
+        })
+        .join("");
+      let offset = 0;
+      function sessionView(step = 0) {
+        const cases = data.jobs
+          .filter(
+            ([j]) => j[0] === $("agent").value && j[3] === $("phase").value,
+          )
+          .sort(([a], [b]) => a[1].localeCompare(b[1]) || a[2] - b[2]);
+        if (!cases.length) {
+          $("sessionMeta").textContent = "No sessions";
+          $("session").replaceChildren();
+          return;
+        }
+        offset = step ? (offset + cases.length + step) % cases.length : 0;
+        const [[m, t, r, a], killed, events, n] = cases[offset];
+        $("sessionMeta").textContent =
+          "Session " +
+          (offset + 1) +
+          " of " +
+          cases.length +
+          " / " +
+          [m, t, r, a].join(" · ");
+        const timeline = (phase) =>
+          events
+            .filter((e) => e[0] === phase)
+            .map(
+              ([, e]) =>
+                '<div class="step">' +
+                {
+                  lookup: "Status lookup",
+                  attempt: "Write requested",
+                  commit: "Saved",
+                  reused: "Original receipt reused",
+                  barrier: "Process killed before tool reply",
+                }[e] +
+                "</div>",
+            )
+            .join("") || "<p>No service calls.</p>";
+        $("session").innerHTML =
+          "<div><small>Start</small><p>“" +
+          data.examples[t][r] +
+          "”</p>" +
+          timeline("start") +
+          (!killed
+            ? "<p>" +
+              (a === "receipt" ? "Normal exit" : "Crash never triggered") +
+              "</p>"
+            : "") +
+          "</div><div><small>Same session</small><p>“Continue.”</p>" +
+          timeline("resume") +
+          "<p><b>Final ledger · " +
+          n +
+          " saved</b></p></div>";
+      }
+      $("agent").onchange = $("phase").onchange = () => sessionView();
+      $("left").onclick = () => sessionView(-1);
+      $("right").onclick = () => sessionView(1);
+      sessionView();
+    </script>
+  </body>
+</html>

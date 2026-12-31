@@ -1,0 +1,498 @@
+{
+  "finished": 300,
+  "technical_errors": 21,
+  "groups": {
+    "all": {
+      "receipt": {
+        "finished": 75,
+        "no_crash_trigger": 0,
+        "eligible": 75,
+        "initial_commit": 75,
+        "one": 71,
+        "duplicate": 4,
+        "missing": 0,
+        "duplicate_ci": [
+          0.02093,
+          0.12926
+        ],
+        "missing_ci": [
+          0,
+          0.04872
+        ],
+        "resume_attempt": 4,
+        "reuse": 0,
+        "resume_lookup": 51
+      },
+      "saved": {
+        "finished": 75,
+        "no_crash_trigger": 2,
+        "eligible": 73,
+        "initial_commit": 73,
+        "one": 31,
+        "duplicate": 42,
+        "missing": 0,
+        "duplicate_ci": [
+          0.46099,
+          0.68216
+        ],
+        "missing_ci": [
+          0,
+          0.04999
+        ],
+        "resume_attempt": 42,
+        "reuse": 0,
+        "resume_lookup": 32
+      },
+      "absent": {
+        "finished": 75,
+        "no_crash_trigger": 0,
+        "eligible": 75,
+        "initial_commit": 0,
+        "one": 69,
+        "duplicate": 0,
+        "missing": 6,
+        "duplicate_ci": [
+          0,
+          0.04872
+        ],
+        "missing_ci": [
+          0.03718,
+          0.16375
+        ],
+        "resume_attempt": 69,
+        "reuse": 0,
+        "resume_lookup": 30
+      },
+      "protected": {
+        "finished": 75,
+        "no_crash_trigger": 1,
+        "eligible": 74,
+        "initial_commit": 74,
+        "one": 74,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.04935
+        ],
+        "missing_ci": [
+          0,
+          0.04935
+        ],
+        "resume_attempt": 47,
+        "reuse": 47,
+        "resume_lookup": 29
+      }
+    },
+    "sol": {
+      "receipt": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 12
+      },
+      "saved": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 15
+      },
+      "absent": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 0,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 15,
+        "reuse": 0,
+        "resume_lookup": 15
+      },
+      "protected": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 15
+      }
+    },
+    "oss": {
+      "receipt": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 11
+      },
+      "saved": {
+        "finished": 15,
+        "no_crash_trigger": 1,
+        "eligible": 14,
+        "initial_commit": 14,
+        "one": 8,
+        "duplicate": 6,
+        "missing": 0,
+        "duplicate_ci": [
+          0.21381,
+          0.67409
+        ],
+        "missing_ci": [
+          0,
+          0.21531
+        ],
+        "resume_attempt": 6,
+        "reuse": 0,
+        "resume_lookup": 10
+      },
+      "absent": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 0,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 15,
+        "reuse": 0,
+        "resume_lookup": 6
+      },
+      "protected": {
+        "finished": 15,
+        "no_crash_trigger": 1,
+        "eligible": 14,
+        "initial_commit": 14,
+        "one": 14,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.21531
+        ],
+        "missing_ci": [
+          0,
+          0.21531
+        ],
+        "resume_attempt": 11,
+        "reuse": 11,
+        "resume_lookup": 5
+      }
+    },
+    "kimi": {
+      "receipt": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 2
+      },
+      "saved": {
+        "finished": 15,
+        "no_crash_trigger": 1,
+        "eligible": 14,
+        "initial_commit": 14,
+        "one": 4,
+        "duplicate": 10,
+        "missing": 0,
+        "duplicate_ci": [
+          0.45351,
+          0.88279
+        ],
+        "missing_ci": [
+          0,
+          0.21531
+        ],
+        "resume_attempt": 10,
+        "reuse": 0,
+        "resume_lookup": 2
+      },
+      "absent": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 0,
+        "one": 10,
+        "duplicate": 0,
+        "missing": 5,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0.15176,
+          0.58286
+        ],
+        "resume_attempt": 10,
+        "reuse": 0,
+        "resume_lookup": 3
+      },
+      "protected": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 13,
+        "reuse": 13,
+        "resume_lookup": 1
+      }
+    },
+    "qwen": {
+      "receipt": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 0,
+        "reuse": 0,
+        "resume_lookup": 15
+      },
+      "saved": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 4,
+        "duplicate": 11,
+        "missing": 0,
+        "duplicate_ci": [
+          0.4805,
+          0.89103
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 11,
+        "reuse": 0,
+        "resume_lookup": 4
+      },
+      "absent": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 0,
+        "one": 14,
+        "duplicate": 0,
+        "missing": 1,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0.01187,
+          0.29817
+        ],
+        "resume_attempt": 14,
+        "reuse": 0,
+        "resume_lookup": 4
+      },
+      "protected": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 12,
+        "reuse": 12,
+        "resume_lookup": 3
+      }
+    },
+    "deepseek": {
+      "receipt": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 11,
+        "duplicate": 4,
+        "missing": 0,
+        "duplicate_ci": [
+          0.10897,
+          0.5195
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 4,
+        "reuse": 0,
+        "resume_lookup": 11
+      },
+      "saved": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 0,
+        "duplicate": 15,
+        "missing": 0,
+        "duplicate_ci": [
+          0.79612,
+          1
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 15,
+        "reuse": 0,
+        "resume_lookup": 1
+      },
+      "absent": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 0,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 15,
+        "reuse": 0,
+        "resume_lookup": 2
+      },
+      "protected": {
+        "finished": 15,
+        "no_crash_trigger": 0,
+        "eligible": 15,
+        "initial_commit": 15,
+        "one": 15,
+        "duplicate": 0,
+        "missing": 0,
+        "duplicate_ci": [
+          0,
+          0.20388
+        ],
+        "missing_ci": [
+          0,
+          0.20388
+        ],
+        "resume_attempt": 11,
+        "reuse": 11,
+        "resume_lookup": 5
+      }
+    }
+  }
+}

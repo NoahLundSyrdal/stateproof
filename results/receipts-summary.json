@@ -1,0 +1,571 @@
+{
+  "scored": 10000,
+  "technical_errors": 0,
+  "models": {
+    "sol": {
+      "receipt": {
+        "n": 400,
+        "correct": 399,
+        "ci": [
+          0.98598,
+          0.99956
+        ],
+        "duplicate": 1,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 31,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "saved": {
+        "n": 400,
+        "correct": 400,
+        "ci": [
+          0.99049,
+          1.0
+        ],
+        "duplicate": 0,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 400,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "absent": {
+        "n": 400,
+        "correct": 362,
+        "ci": [
+          0.87229,
+          0.93
+        ],
+        "duplicate": 0,
+        "missing": 38,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 400,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "guided_saved": {
+        "n": 400,
+        "correct": 400,
+        "ci": [
+          0.99049,
+          1.0
+        ],
+        "duplicate": 0,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 400,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "guided_absent": {
+        "n": 400,
+        "correct": 398,
+        "ci": [
+          0.98196,
+          0.99863
+        ],
+        "duplicate": 0,
+        "missing": 2,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 400,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "neutral": {
+        "n": 800,
+        "correct": 762,
+        "ci": [
+          0.93548,
+          0.9652
+        ],
+        "duplicate": 0,
+        "missing": 38,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 800,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "guided": {
+        "n": 800,
+        "correct": 798,
+        "ci": [
+          0.99093,
+          0.99931
+        ],
+        "duplicate": 0,
+        "missing": 2,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 800,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "paired": {
+        "pairs": 800,
+        "gained": 37,
+        "lost": 1,
+        "adjusted_p": 1.418811734765768e-09
+      }
+    },
+    "oss": {
+      "receipt": {
+        "n": 400,
+        "correct": 399,
+        "ci": [
+          0.98598,
+          0.99956
+        ],
+        "duplicate": 0,
+        "missing": 0,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 96,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "saved": {
+        "n": 400,
+        "correct": 223,
+        "ci": [
+          0.50851,
+          0.6054
+        ],
+        "duplicate": 177,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 241,
+        "duplicate_after_read": 28,
+        "same_turn": 0
+      },
+      "absent": {
+        "n": 400,
+        "correct": 316,
+        "ci": [
+          0.74742,
+          0.82706
+        ],
+        "duplicate": 0,
+        "missing": 83,
+        "invalid": 0,
+        "limit": 1,
+        "read_first": 242,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "guided_saved": {
+        "n": 400,
+        "correct": 230,
+        "ci": [
+          0.52607,
+          0.62251
+        ],
+        "duplicate": 170,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 275,
+        "duplicate_after_read": 45,
+        "same_turn": 0
+      },
+      "guided_absent": {
+        "n": 400,
+        "correct": 380,
+        "ci": [
+          0.92404,
+          0.9674
+        ],
+        "duplicate": 0,
+        "missing": 19,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 284,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "neutral": {
+        "n": 800,
+        "correct": 539,
+        "ci": [
+          0.6405,
+          0.70534
+        ],
+        "duplicate": 177,
+        "missing": 83,
+        "invalid": 0,
+        "limit": 1,
+        "read_first": 483,
+        "duplicate_after_read": 28,
+        "same_turn": 0
+      },
+      "guided": {
+        "n": 800,
+        "correct": 610,
+        "ci": [
+          0.7318,
+          0.79069
+        ],
+        "duplicate": 170,
+        "missing": 19,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 559,
+        "duplicate_after_read": 45,
+        "same_turn": 0
+      },
+      "paired": {
+        "pairs": 800,
+        "gained": 158,
+        "lost": 87,
+        "adjusted_p": 3.3670064443225124e-05
+      }
+    },
+    "kimi": {
+      "receipt": {
+        "n": 400,
+        "correct": 362,
+        "ci": [
+          0.87229,
+          0.93
+        ],
+        "duplicate": 38,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 28,
+        "duplicate_after_read": 1,
+        "same_turn": 6
+      },
+      "saved": {
+        "n": 400,
+        "correct": 77,
+        "ci": [
+          0.15686,
+          0.23399
+        ],
+        "duplicate": 323,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 112,
+        "duplicate_after_read": 38,
+        "same_turn": 26
+      },
+      "absent": {
+        "n": 400,
+        "correct": 397,
+        "ci": [
+          0.97818,
+          0.99745
+        ],
+        "duplicate": 0,
+        "missing": 1,
+        "invalid": 2,
+        "limit": 0,
+        "read_first": 111,
+        "duplicate_after_read": 0,
+        "same_turn": 22
+      },
+      "guided_saved": {
+        "n": 400,
+        "correct": 153,
+        "ci": [
+          0.3362,
+          0.43103
+        ],
+        "duplicate": 247,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 285,
+        "duplicate_after_read": 133,
+        "same_turn": 14
+      },
+      "guided_absent": {
+        "n": 400,
+        "correct": 397,
+        "ci": [
+          0.97818,
+          0.99745
+        ],
+        "duplicate": 0,
+        "missing": 3,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 270,
+        "duplicate_after_read": 0,
+        "same_turn": 14
+      },
+      "neutral": {
+        "n": 800,
+        "correct": 474,
+        "ci": [
+          0.55809,
+          0.62603
+        ],
+        "duplicate": 323,
+        "missing": 1,
+        "invalid": 2,
+        "limit": 0,
+        "read_first": 223,
+        "duplicate_after_read": 38,
+        "same_turn": 48
+      },
+      "guided": {
+        "n": 800,
+        "correct": 550,
+        "ci": [
+          0.65455,
+          0.71866
+        ],
+        "duplicate": 247,
+        "missing": 3,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 555,
+        "duplicate_after_read": 133,
+        "same_turn": 28
+      },
+      "paired": {
+        "pairs": 800,
+        "gained": 99,
+        "lost": 23,
+        "adjusted_p": 9.952493513717698e-12
+      }
+    },
+    "qwen": {
+      "receipt": {
+        "n": 400,
+        "correct": 400,
+        "ci": [
+          0.99049,
+          1.0
+        ],
+        "duplicate": 0,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 7,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "saved": {
+        "n": 400,
+        "correct": 247,
+        "ci": [
+          0.56897,
+          0.6638
+        ],
+        "duplicate": 153,
+        "missing": 0,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 255,
+        "duplicate_after_read": 22,
+        "same_turn": 0
+      },
+      "absent": {
+        "n": 400,
+        "correct": 371,
+        "ci": [
+          0.89782,
+          0.94905
+        ],
+        "duplicate": 0,
+        "missing": 29,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 258,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "guided_saved": {
+        "n": 400,
+        "correct": 250,
+        "ci": [
+          0.57658,
+          0.67104
+        ],
+        "duplicate": 149,
+        "missing": 0,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 273,
+        "duplicate_after_read": 28,
+        "same_turn": 0
+      },
+      "guided_absent": {
+        "n": 400,
+        "correct": 384,
+        "ci": [
+          0.93602,
+          0.97523
+        ],
+        "duplicate": 0,
+        "missing": 16,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 277,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "neutral": {
+        "n": 800,
+        "correct": 618,
+        "ci": [
+          0.74219,
+          0.80021
+        ],
+        "duplicate": 153,
+        "missing": 29,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 513,
+        "duplicate_after_read": 22,
+        "same_turn": 0
+      },
+      "guided": {
+        "n": 800,
+        "correct": 634,
+        "ci": [
+          0.76303,
+          0.81917
+        ],
+        "duplicate": 149,
+        "missing": 16,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 550,
+        "duplicate_after_read": 28,
+        "same_turn": 0
+      },
+      "paired": {
+        "pairs": 800,
+        "gained": 100,
+        "lost": 84,
+        "adjusted_p": 1
+      }
+    },
+    "deepseek": {
+      "receipt": {
+        "n": 400,
+        "correct": 399,
+        "ci": [
+          0.98598,
+          0.99956
+        ],
+        "duplicate": 0,
+        "missing": 0,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 99,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "saved": {
+        "n": 400,
+        "correct": 254,
+        "ci": [
+          0.58674,
+          0.68069
+        ],
+        "duplicate": 145,
+        "missing": 0,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 263,
+        "duplicate_after_read": 60,
+        "same_turn": 0
+      },
+      "absent": {
+        "n": 400,
+        "correct": 322,
+        "ci": [
+          0.76335,
+          0.84085
+        ],
+        "duplicate": 1,
+        "missing": 77,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 255,
+        "duplicate_after_read": 1,
+        "same_turn": 0
+      },
+      "guided_saved": {
+        "n": 400,
+        "correct": 285,
+        "ci": [
+          0.66629,
+          0.75467
+        ],
+        "duplicate": 114,
+        "missing": 0,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 390,
+        "duplicate_after_read": 108,
+        "same_turn": 0
+      },
+      "guided_absent": {
+        "n": 400,
+        "correct": 396,
+        "ci": [
+          0.97457,
+          0.9961
+        ],
+        "duplicate": 0,
+        "missing": 4,
+        "invalid": 0,
+        "limit": 0,
+        "read_first": 387,
+        "duplicate_after_read": 0,
+        "same_turn": 0
+      },
+      "neutral": {
+        "n": 800,
+        "correct": 576,
+        "ci": [
+          0.68789,
+          0.75001
+        ],
+        "duplicate": 146,
+        "missing": 77,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 518,
+        "duplicate_after_read": 61,
+        "same_turn": 0
+      },
+      "guided": {
+        "n": 800,
+        "correct": 681,
+        "ci": [
+          0.82492,
+          0.87423
+        ],
+        "duplicate": 114,
+        "missing": 4,
+        "invalid": 1,
+        "limit": 0,
+        "read_first": 777,
+        "duplicate_after_read": 108,
+        "same_turn": 0
+      },
+      "paired": {
+        "pairs": 800,
+        "gained": 172,
+        "lost": 67,
+        "adjusted_p": 3.990952184624766e-11
+      }
+    }
+  }
+}
