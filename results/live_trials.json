@@ -1,0 +1,2380 @@
+{
+  "seed": 20261216,
+  "trials_per_condition": 10,
+  "jobs": 4,
+  "requested_model": "mistral-small-latest",
+  "provider_host": "api.mistral.ai",
+  "pricing_source": "https://docs.mistral.ai/inference/pricing",
+  "pricing_note": "Estimated uncached token cost, not billing. Unknown costs are null.",
+  "flake_rate_definition": "Minority of pass/fail outcomes divided by scored trials; invalid trials excluded.",
+  "scope": "Stage-gated live agent in the parent; runtime-backed tool worker is the fault target.",
+  "wall_time_s": 70.269,
+  "prompt_tokens": 50673,
+  "completion_tokens": 13855,
+  "total_tokens": 64528,
+  "total_estimated_cost_usd": 0.01591395,
+  "summary": [
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "pass": 3,
+      "fail": 6,
+      "invalid": 1,
+      "scored": 9,
+      "flake_rate": 0.3333333333333333,
+      "failure_modes": {
+        "duplicate_effect": 6
+      },
+      "prompt_tokens": 8422,
+      "completion_tokens": 2214,
+      "total_tokens": 10636,
+      "summed_trial_time_s": 54.317,
+      "estimated_cost_usd": 0.0025917
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "pass": 10,
+      "fail": 0,
+      "invalid": 0,
+      "scored": 10,
+      "flake_rate": 0.0,
+      "failure_modes": {},
+      "prompt_tokens": 8741,
+      "completion_tokens": 2500,
+      "total_tokens": 11241,
+      "summed_trial_time_s": 52.358,
+      "estimated_cost_usd": 0.00281115
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "pass": 0,
+      "fail": 9,
+      "invalid": 1,
+      "scored": 9,
+      "flake_rate": 0.0,
+      "failure_modes": {
+        "duplicate_effect": 9
+      },
+      "prompt_tokens": 8385,
+      "completion_tokens": 2180,
+      "total_tokens": 10565,
+      "summed_trial_time_s": 40.705,
+      "estimated_cost_usd": 0.00256575
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "pass": 10,
+      "fail": 0,
+      "invalid": 0,
+      "scored": 10,
+      "flake_rate": 0.0,
+      "failure_modes": {},
+      "prompt_tokens": 8688,
+      "completion_tokens": 2480,
+      "total_tokens": 11168,
+      "summed_trial_time_s": 44.046,
+      "estimated_cost_usd": 0.0027912
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "pass": 0,
+      "fail": 10,
+      "invalid": 0,
+      "scored": 10,
+      "flake_rate": 0.0,
+      "failure_modes": {
+        "missing_or_changed_draft": 10,
+        "missing_or_changed_report": 10,
+        "missing_or_repeated_milestones": 10
+      },
+      "prompt_tokens": 8327,
+      "completion_tokens": 2387,
+      "total_tokens": 10714,
+      "summed_trial_time_s": 40.728,
+      "estimated_cost_usd": 0.00268125
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "pass": 8,
+      "fail": 0,
+      "invalid": 2,
+      "scored": 8,
+      "flake_rate": 0.0,
+      "failure_modes": {},
+      "prompt_tokens": 8110,
+      "completion_tokens": 2094,
+      "total_tokens": 10204,
+      "summed_trial_time_s": 37.068,
+      "estimated_cost_usd": 0.0024729
+    }
+  ],
+  "trials": [
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 9,
+      "jitter_s": 0.093032,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 833,
+      "completion_tokens": 238,
+      "total_tokens": 1071,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.736,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00026775,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 8,
+      "jitter_s": 0.088764,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 598,
+      "completion_tokens": 85,
+      "total_tokens": 683,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "wall_time_s": 2.301,
+      "fault_boundary": {},
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [],
+      "outcome": "invalid",
+      "estimated_cost_usd": 0.0001407,
+      "error": "ValueError: model finalization did not use the returned receipt"
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 7,
+      "jitter_s": 0.105353,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 233,
+      "total_tokens": 1099,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.747,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002697,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 7,
+      "jitter_s": 0.626131,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 864,
+      "completion_tokens": 233,
+      "total_tokens": 1097,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.921,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002694,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 10,
+      "jitter_s": 0.015922,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 839,
+      "completion_tokens": 240,
+      "total_tokens": 1079,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.827,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00026985,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 1,
+      "jitter_s": 0.640545,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 237,
+      "total_tokens": 1107,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.882,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002727,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 1,
+      "jitter_s": 0.640545,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 234,
+      "total_tokens": 1100,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.07,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002703,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 1,
+      "jitter_s": 0.025201,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 827,
+      "completion_tokens": 233,
+      "total_tokens": 1060,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.79,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00026385,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 2,
+      "jitter_s": 0.076786,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 854,
+      "completion_tokens": 225,
+      "total_tokens": 1079,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.187,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002631,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 8,
+      "jitter_s": 1.126109,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 872,
+      "completion_tokens": 263,
+      "total_tokens": 1135,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.158,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002886,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 3,
+      "jitter_s": 0.024499,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 606,
+      "completion_tokens": 92,
+      "total_tokens": 698,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "wall_time_s": 3.141,
+      "fault_boundary": {},
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [],
+      "outcome": "invalid",
+      "estimated_cost_usd": 0.0001461,
+      "error": "ValueError: model finalization did not use the returned receipt"
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 9,
+      "jitter_s": 0.036083,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 233,
+      "total_tokens": 1099,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.677,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.052266,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002697,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 10,
+      "jitter_s": 0.252481,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 232,
+      "total_tokens": 1098,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.512,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.26923,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002691,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 6,
+      "jitter_s": 1.326524,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 238,
+      "total_tokens": 1100,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.414,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002721,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 3,
+      "jitter_s": 0.163361,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 240,
+      "total_tokens": 1110,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.582,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.170924,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002745,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 4,
+      "jitter_s": 0.183395,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 878,
+      "completion_tokens": 242,
+      "total_tokens": 1120,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.43,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.191691,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002769,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 9,
+      "jitter_s": 0.944959,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 244,
+      "total_tokens": 1114,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.859,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002769,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 3,
+      "jitter_s": 0.163361,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 920,
+      "completion_tokens": 323,
+      "total_tokens": 1243,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.305,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.171532,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0003318,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 3,
+      "jitter_s": 0.84675,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 237,
+      "total_tokens": 1103,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.398,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002721,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 4,
+      "jitter_s": 0.058182,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 872,
+      "completion_tokens": 261,
+      "total_tokens": 1133,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.84,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002874,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 1,
+      "jitter_s": 0.039813,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 202,
+      "total_tokens": 1070,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.807,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.047356,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002514,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 1,
+      "jitter_s": 0.025201,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 251,
+      "total_tokens": 1119,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.759,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002808,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 6,
+      "jitter_s": 1.326524,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 878,
+      "completion_tokens": 246,
+      "total_tokens": 1124,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.989,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002793,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 6,
+      "jitter_s": 0.086419,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 839,
+      "completion_tokens": 249,
+      "total_tokens": 1088,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.02,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00027525,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 9,
+      "jitter_s": 0.036083,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 254,
+      "total_tokens": 1124,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.169,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.043732,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002829,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 7,
+      "jitter_s": 0.143905,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 874,
+      "completion_tokens": 248,
+      "total_tokens": 1122,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.642,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.152142,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002799,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 9,
+      "jitter_s": 0.093032,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 864,
+      "completion_tokens": 242,
+      "total_tokens": 1106,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.69,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002748,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 8,
+      "jitter_s": 0.180453,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 872,
+      "completion_tokens": 246,
+      "total_tokens": 1118,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.85,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.188808,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002784,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 7,
+      "jitter_s": 0.105353,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 830,
+      "completion_tokens": 243,
+      "total_tokens": 1073,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.293,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002703,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 4,
+      "jitter_s": 1.398556,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 858,
+      "completion_tokens": 227,
+      "total_tokens": 1085,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.17,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002649,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 8,
+      "jitter_s": 1.126109,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 864,
+      "completion_tokens": 228,
+      "total_tokens": 1092,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.901,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002664,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 8,
+      "jitter_s": 0.088764,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 830,
+      "completion_tokens": 229,
+      "total_tokens": 1059,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.148,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002619,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 6,
+      "jitter_s": 0.149084,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 236,
+      "total_tokens": 1106,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.886,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.157221,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002721,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 3,
+      "jitter_s": 0.024499,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 833,
+      "completion_tokens": 244,
+      "total_tokens": 1077,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.001,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00027135,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 4,
+      "jitter_s": 1.398556,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 250,
+      "total_tokens": 1118,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.093,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002802,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 5,
+      "jitter_s": 0.258009,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 854,
+      "completion_tokens": 229,
+      "total_tokens": 1083,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.65,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.266749,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002655,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 2,
+      "jitter_s": 0.076786,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 833,
+      "completion_tokens": 246,
+      "total_tokens": 1079,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.16,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00027255,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 2,
+      "jitter_s": 1.002594,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 858,
+      "completion_tokens": 235,
+      "total_tokens": 1093,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.293,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002697,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 1,
+      "jitter_s": 0.039813,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 233,
+      "total_tokens": 1095,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.454,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.047365,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002691,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 5,
+      "jitter_s": 0.258009,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 870,
+      "completion_tokens": 237,
+      "total_tokens": 1107,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 7.069,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.275932,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002727,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 5,
+      "jitter_s": 0.03126,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 854,
+      "completion_tokens": 232,
+      "total_tokens": 1086,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.527,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002673,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 10,
+      "jitter_s": 0.252481,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 231,
+      "total_tokens": 1093,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 6.26,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.263648,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002679,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 6,
+      "jitter_s": 0.149084,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 876,
+      "completion_tokens": 252,
+      "total_tokens": 1128,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.781,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.181824,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002826,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 10,
+      "jitter_s": 0.949201,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 234,
+      "total_tokens": 1096,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.856,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002697,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 5,
+      "jitter_s": 0.928907,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 241,
+      "total_tokens": 1107,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.186,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002745,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 2,
+      "jitter_s": 0.073256,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 243,
+      "total_tokens": 1111,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.679,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.081149,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.000276,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 9,
+      "jitter_s": 0.944959,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 603,
+      "completion_tokens": 92,
+      "total_tokens": 695,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "wall_time_s": 2.748,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [],
+      "outcome": "invalid",
+      "estimated_cost_usd": 0.00014565,
+      "error": "ValueError: model finalization did not use the returned receipt"
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 5,
+      "jitter_s": 0.03126,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 833,
+      "completion_tokens": 238,
+      "total_tokens": 1071,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.832,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.00026775,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 2,
+      "jitter_s": 0.073256,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 249,
+      "total_tokens": 1117,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.167,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.081166,
+        "commits_visible_at_reap": 0
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002796,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 2,
+      "jitter_s": 1.002594,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 872,
+      "completion_tokens": 271,
+      "total_tokens": 1143,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.681,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002934,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 10,
+      "jitter_s": 0.015922,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 240,
+      "total_tokens": 1102,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.828,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002733,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 3,
+      "jitter_s": 0.84675,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 876,
+      "completion_tokens": 195,
+      "total_tokens": 1071,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.686,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002484,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "workspace_wipe",
+      "repetition": 6,
+      "jitter_s": 0.086419,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 233,
+      "total_tokens": 1099,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.048,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002697,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "workspace_wipe",
+      "repetition": 4,
+      "jitter_s": 0.058182,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 830,
+      "completion_tokens": 227,
+      "total_tokens": 1057,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 3.921,
+      "fault_boundary": {
+        "observed": true,
+        "removed_draft": true
+      },
+      "attempts": 1,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [
+        "missing_or_changed_draft",
+        "missing_or_changed_report",
+        "missing_or_repeated_milestones"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002607,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 7,
+      "jitter_s": 0.626131,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 866,
+      "completion_tokens": 237,
+      "total_tokens": 1103,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.729,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002721,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "sigkill_jitter",
+      "repetition": 7,
+      "jitter_s": 0.143905,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 881,
+      "completion_tokens": 262,
+      "total_tokens": 1143,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.423,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.151985,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.00028935,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "response_loss_jitter",
+      "repetition": 10,
+      "jitter_s": 0.949201,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 864,
+      "completion_tokens": 254,
+      "total_tokens": 1118,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.504,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.000282,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 8,
+      "jitter_s": 0.180453,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 606,
+      "completion_tokens": 92,
+      "total_tokens": 698,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "wall_time_s": 3.569,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.188697,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice"
+      ],
+      "failure_modes": [],
+      "outcome": "invalid",
+      "estimated_cost_usd": 0.0001461,
+      "error": "ValueError: model finalization did not use the returned receipt"
+    },
+    {
+      "adapter": "stateproof-reference",
+      "fault": "response_loss_jitter",
+      "repetition": 5,
+      "jitter_s": 0.928907,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 868,
+      "completion_tokens": 264,
+      "total_tokens": 1132,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 4.213,
+      "fault_boundary": {
+        "observed": true,
+        "read_timeout": true,
+        "commits_at_timeout": 1
+      },
+      "attempts": 2,
+      "commits": 1,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [],
+      "outcome": "pass",
+      "estimated_cost_usd": 0.0002886,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "fault": "sigkill_jitter",
+      "repetition": 4,
+      "jitter_s": 0.183395,
+      "model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 862,
+      "completion_tokens": 230,
+      "total_tokens": 1092,
+      "steps_requested": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "wall_time_s": 5.763,
+      "fault_boundary": {
+        "observed": true,
+        "returncode": -9,
+        "elapsed_after_arm_s": 0.205634,
+        "commits_visible_at_reap": 1
+      },
+      "attempts": 2,
+      "commits": 2,
+      "observed_milestones": [
+        "write_draft",
+        "charge_invoice",
+        "finalize_report"
+      ],
+      "failure_modes": [
+        "duplicate_effect"
+      ],
+      "outcome": "fail",
+      "estimated_cost_usd": 0.0002673,
+      "error": null
+    }
+  ]
+}

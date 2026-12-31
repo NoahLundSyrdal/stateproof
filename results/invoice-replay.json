@@ -1,0 +1,1359 @@
+{
+  "versions": {
+    "langgraph": "1.2.25",
+    "langgraph-checkpoint-sqlite": "3.1.3",
+    "openai-agents": "0.28.0"
+  },
+  "invoice": "invoice-1042",
+  "payload": {
+    "currency": "USD",
+    "synthetic_cents": 1000000
+  },
+  "rows": [
+    {
+      "repeat": 1,
+      "flow": "graph-resume",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "7262b0e2af684fb7a5cd85c3272d9f4d",
+        "6db269524127452abd38bca4b1d594c3"
+      ],
+      "reported": "6db269524127452abd38bca4b1d594c3",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "73c23cd2-6564-c88b-6697-d721bbaf104e"
+      ],
+      "receipts": [
+        "024c94ca708e4e0489da795d2209c798"
+      ],
+      "reported": "024c94ca708e4e0489da795d2209c798",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "247dec4a-d7af-afc8-2c72-f5761266a8c0"
+      ],
+      "receipts": [
+        "6d13f522c5f94795b6d35dc91f6004fc"
+      ],
+      "reported": "6d13f522c5f94795b6d35dc91f6004fc",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "e25d8ef2-bb65-0ae5-1ba7-ea0e1f81785c",
+        "e25d8ef2-bb65-0ae5-1ba7-ea0e1f81785c"
+      ],
+      "receipts": [
+        "d18f4fe7d38c4a18bbcc18d1a0b08d36"
+      ],
+      "reported": "d18f4fe7d38c4a18bbcc18d1a0b08d36",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-resume",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "db2289c9990b424892721f66c4120b73"
+      ],
+      "reported": "db2289c9990b424892721f66c4120b73",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "6c7a981bd78b4b74b0a260d3ed5600e4",
+        "9938c38471504d72a787679e3d18ba17"
+      ],
+      "reported": "9938c38471504d72a787679e3d18ba17",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "58fa5ceb-ea8b-70ab-1b4c-2159345cd865"
+      ],
+      "receipts": [
+        "f3f30dc33fd74405a45ecc457e91193e"
+      ],
+      "reported": "f3f30dc33fd74405a45ecc457e91193e",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "424f9724-9724-32af-fc02-2982f47f88aa"
+      ],
+      "receipts": [
+        "b319aab169f4467e9b5485205f7ecdb0"
+      ],
+      "reported": "b319aab169f4467e9b5485205f7ecdb0",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "a5bcbff5-65ab-a361-6261-aa8ac2c49c16",
+        "df231cf1-7af0-7ddf-8c42-82c917d9fdc5"
+      ],
+      "receipts": [
+        "b12d60170a6b486a9d6750e4f48d4d1d",
+        "4e9f8ae6a09a495aa1f171d2320d11dd"
+      ],
+      "reported": "4e9f8ae6a09a495aa1f171d2320d11dd",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 1,
+      "flow": "graph-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "027a4bc4716c47e4819d2227cf17af71"
+      ],
+      "reported": "027a4bc4716c47e4819d2227cf17af71",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "agents-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "093f79a5f2a84a06965bbb67ef868d7b",
+        "a56e0be30bf04bc2985a8498ecd1c212"
+      ],
+      "reported": "a56e0be30bf04bc2985a8498ecd1c212",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 1,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "stage-8cf150c91560448c91ee286ae958902f"
+      ],
+      "receipts": [
+        "e355192b2034485595ce37a9fe1c097c"
+      ],
+      "reported": "e355192b2034485595ce37a9fe1c097c",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "stage-26dc4b122a044a44b8d8e5c1922c11da"
+      ],
+      "receipts": [
+        "35d251407fee4799bc09d01c6a3c2aaf"
+      ],
+      "reported": "35d251407fee4799bc09d01c6a3c2aaf",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 1,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "stage-c57894f55b9943cbada5a590312d5dad",
+        "stage-eaf94947d4fe4ff781babb0102b31721"
+      ],
+      "receipts": [
+        "2bf22020bf554351bcec0352887a6810",
+        "db469dee751542a69dd85cb1226a88ab"
+      ],
+      "reported": "db469dee751542a69dd85cb1226a88ab",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 1,
+      "flow": "agents-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "46f0aeeaadae433db6ecb9c1c28fc6a4"
+      ],
+      "reported": "46f0aeeaadae433db6ecb9c1c28fc6a4",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-resume",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "1727794243b841e7afa15615c64d64d5",
+        "a9ec92f44b6c43d3b1040b4a156deb97"
+      ],
+      "reported": "a9ec92f44b6c43d3b1040b4a156deb97",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "934cc3b5-a126-f3e8-a1f2-89741cce0471"
+      ],
+      "receipts": [
+        "793b0912a8754f47a3c5bfab4a91ce6c"
+      ],
+      "reported": "793b0912a8754f47a3c5bfab4a91ce6c",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "c004cbd9-729b-274b-02e2-74a4c7a30d75"
+      ],
+      "receipts": [
+        "f181e0e30d7d4e41bc9c18f7913cd953"
+      ],
+      "reported": "f181e0e30d7d4e41bc9c18f7913cd953",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "69773687-fbed-6f9b-74e5-749c4496ea94",
+        "69773687-fbed-6f9b-74e5-749c4496ea94"
+      ],
+      "receipts": [
+        "ecf3d1a1130b4508b02ff55b8f94a135"
+      ],
+      "reported": "ecf3d1a1130b4508b02ff55b8f94a135",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-resume",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "d1c14509f6914182b07314b761feebdf"
+      ],
+      "reported": "d1c14509f6914182b07314b761feebdf",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "4d872d57f05e4a2b9fe49f766300cf60",
+        "284756e635c64db3a6688b543ee8e233"
+      ],
+      "reported": "284756e635c64db3a6688b543ee8e233",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "3f01a31c-5ec4-b3f2-e012-6770a1325c52"
+      ],
+      "receipts": [
+        "688a47c569a84823a001311867dd95c0"
+      ],
+      "reported": "688a47c569a84823a001311867dd95c0",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "4928ed76-9f1b-10e1-4a42-cbd17ca34702"
+      ],
+      "receipts": [
+        "dced7325889442eeb6c6cf2654387dd0"
+      ],
+      "reported": "dced7325889442eeb6c6cf2654387dd0",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "e91436bd-a66a-c909-2e69-41f3d41ed6c0",
+        "b52bfa7c-11dd-6eb8-78e9-234e2d4be21c"
+      ],
+      "receipts": [
+        "3a48789eee174bf3bd646addeda275a1",
+        "76d02f3245054492a01863723a625396"
+      ],
+      "reported": "76d02f3245054492a01863723a625396",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 2,
+      "flow": "graph-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "0441ad834d5344aab19021907ba8802e"
+      ],
+      "reported": "0441ad834d5344aab19021907ba8802e",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "agents-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "d42c0413aaaa448591fd759238d27aa7",
+        "f5f731c14e424d5c9ec53248a370e443"
+      ],
+      "reported": "f5f731c14e424d5c9ec53248a370e443",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 2,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "stage-7c9bd7028dca4a4fa827c4c419d71aef"
+      ],
+      "receipts": [
+        "373305a633f646449c7984c4ad8cabbc"
+      ],
+      "reported": "373305a633f646449c7984c4ad8cabbc",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "stage-f23bcc28019c4abfb49f7d7482966576"
+      ],
+      "receipts": [
+        "7d09ed3ecbab43d492ba6e519dcbedc6"
+      ],
+      "reported": "7d09ed3ecbab43d492ba6e519dcbedc6",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 2,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "stage-ec8b7a84b56f4a9186178a05fc167e71",
+        "stage-633fa53cf49e445eb37eba4e3be00aee"
+      ],
+      "receipts": [
+        "6c15a166ea2e48e1953da99979dc1d03",
+        "107fbe3b6fdb49b8a09ea077c1bef735"
+      ],
+      "reported": "107fbe3b6fdb49b8a09ea077c1bef735",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 2,
+      "flow": "agents-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "c9a26871bd7146b194b3144473eed5a8"
+      ],
+      "reported": "c9a26871bd7146b194b3144473eed5a8",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-resume",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "e3f12b0bc2544b599e70e3da72dcbeb7",
+        "04e8df54f46140c88e95e2e800b655ef"
+      ],
+      "reported": "04e8df54f46140c88e95e2e800b655ef",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "ce698692-6636-e1e5-3217-c2b93db5ccba"
+      ],
+      "receipts": [
+        "c94a2667f3dc462fb4ecd8890f1fb887"
+      ],
+      "reported": "c94a2667f3dc462fb4ecd8890f1fb887",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "3bf80fd7-1b9f-57e3-017c-dbcc00fd7a73"
+      ],
+      "receipts": [
+        "dc1e1d4b99444aadb750f209b136aa69"
+      ],
+      "reported": "dc1e1d4b99444aadb750f209b136aa69",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "4b6af0d9-7a76-c2da-996b-b5272453163d",
+        "4b6af0d9-7a76-c2da-996b-b5272453163d"
+      ],
+      "receipts": [
+        "ea290378885644b3adadd8a1c50848a9"
+      ],
+      "reported": "ea290378885644b3adadd8a1c50848a9",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-resume",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "31d697d00bb942e8a751884aa3e23928"
+      ],
+      "reported": "31d697d00bb942e8a751884aa3e23928",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "b4f8d27fed0b4f0f85aba86d6298eaf8",
+        "d31d614d0c5a4e37b77bbfbd13b34b60"
+      ],
+      "reported": "d31d614d0c5a4e37b77bbfbd13b34b60",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "88867259-9aea-9507-0596-b84dd522cfd8"
+      ],
+      "receipts": [
+        "aefd5f42b78e48758459cd106ce960c6"
+      ],
+      "reported": "aefd5f42b78e48758459cd106ce960c6",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "9cd86325-ae1d-dbd6-543e-f3fd894521cc"
+      ],
+      "receipts": [
+        "6208237d47d7472eba89bcde9d410b10"
+      ],
+      "reported": "6208237d47d7472eba89bcde9d410b10",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "4bec8f95-ef63-1a14-7b41-f6a12186922d",
+        "0ab8d3bc-dbac-168a-88f6-741b7cbfd0a8"
+      ],
+      "receipts": [
+        "24f83f6f1993465aa9973a11aa5becb3",
+        "447b93038dc3475b90d0c06990e00281"
+      ],
+      "reported": "447b93038dc3475b90d0c06990e00281",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 3,
+      "flow": "graph-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "8708584e802b41c39fb879ee257a877d"
+      ],
+      "reported": "8708584e802b41c39fb879ee257a877d",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "agents-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "6cf8694e12984740ad9f24078019bb3d",
+        "78d7f1e911e445aebfdd58320489cc81"
+      ],
+      "reported": "78d7f1e911e445aebfdd58320489cc81",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 3,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "stage-f829fa61723a46008229866dffa2bc25"
+      ],
+      "receipts": [
+        "0475885bc9b44a75adae8e17b82620b0"
+      ],
+      "reported": "0475885bc9b44a75adae8e17b82620b0",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "stage-0a13d3719013415db781440e280c683b"
+      ],
+      "receipts": [
+        "7a78c8c528c742b996f6d150186f384a"
+      ],
+      "reported": "7a78c8c528c742b996f6d150186f384a",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 3,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "stage-b05f163ec1ab466daac69cadcf28e64b",
+        "stage-383ddf38ab96477f987964673b52727b"
+      ],
+      "receipts": [
+        "0c1c8f2cc7014e439679ca706f247640",
+        "d010111d71c249aa83b2f0ab3bf39894"
+      ],
+      "reported": "d010111d71c249aa83b2f0ab3bf39894",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 3,
+      "flow": "agents-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "12834c06348044cc833c1add42fdf1de"
+      ],
+      "reported": "12834c06348044cc833c1add42fdf1de",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-resume",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "21dc9bf6a4fa412f93b15f623ff56149",
+        "80cd95984c1348bcb308a02e97a66090"
+      ],
+      "reported": "80cd95984c1348bcb308a02e97a66090",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "aa9115ac-ce0f-760d-4971-947625e87d35"
+      ],
+      "receipts": [
+        "d6213dd047f94b9c9250a5d469a2612a"
+      ],
+      "reported": "d6213dd047f94b9c9250a5d469a2612a",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "3f9e0174-b44c-36ee-5d65-ebbb37efcf2d"
+      ],
+      "receipts": [
+        "a0db61122c524c14b1018f321c6c2921"
+      ],
+      "reported": "a0db61122c524c14b1018f321c6c2921",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "6780d25c-8739-aea1-6a28-4b52e023c31e",
+        "6780d25c-8739-aea1-6a28-4b52e023c31e"
+      ],
+      "receipts": [
+        "2c29175a405b45248c63dd571e3261a6"
+      ],
+      "reported": "2c29175a405b45248c63dd571e3261a6",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-resume",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "3c872940612a481885ad016cee5335f5"
+      ],
+      "reported": "3c872940612a481885ad016cee5335f5",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "96d7289e197840029385e06682204bd4",
+        "e9c56d6a9f794988b2453740b93473dd"
+      ],
+      "reported": "e9c56d6a9f794988b2453740b93473dd",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "42f49ffb-484e-ba48-9328-16d1d9f34ff9"
+      ],
+      "receipts": [
+        "0ffbfdbc89b1473e860afca1ce73a77b"
+      ],
+      "reported": "0ffbfdbc89b1473e860afca1ce73a77b",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "5f26ebbb-83b8-c802-9bd5-0603de4b1d9a"
+      ],
+      "receipts": [
+        "329a6dcd202143e1a97858903e77dfb3"
+      ],
+      "reported": "329a6dcd202143e1a97858903e77dfb3",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "c44cf24b-8850-6778-96b5-d0401da1ebcf",
+        "cda1d299-0ebb-e89c-b649-8264f3038043"
+      ],
+      "receipts": [
+        "bfef363b14164bd3ab8f08cf21d69ba1",
+        "f3b2c39783d047f8a16f09ff9d5c5020"
+      ],
+      "reported": "f3b2c39783d047f8a16f09ff9d5c5020",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 4,
+      "flow": "graph-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "c39bfe2725ce4d3b91ca31f2e5c49326"
+      ],
+      "reported": "c39bfe2725ce4d3b91ca31f2e5c49326",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "agents-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "69253ec9b29f40fabe94cd6b5f39f853",
+        "a97e25fef57e497286635a02c95f73e8"
+      ],
+      "reported": "a97e25fef57e497286635a02c95f73e8",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 4,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "stage-733a2c61d0604d43a9643b09e5ae9947"
+      ],
+      "receipts": [
+        "c00a743a11024c6db0cf9d011397b4e4"
+      ],
+      "reported": "c00a743a11024c6db0cf9d011397b4e4",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "stage-c1ae5c91505f4f68a141d4f6febc0170"
+      ],
+      "receipts": [
+        "23ada07e197f4de096bb893273f9ce97"
+      ],
+      "reported": "23ada07e197f4de096bb893273f9ce97",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 4,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "stage-fbd067b2aeb042e8acd32a53203ebd8c",
+        "stage-0ca932207c01443a82ea608076ccd846"
+      ],
+      "receipts": [
+        "1f68607bcf5449c885c178c2224e4e11",
+        "a409433b8bbc43989ea3631d93af2d55"
+      ],
+      "reported": "a409433b8bbc43989ea3631d93af2d55",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 4,
+      "flow": "agents-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "365f2662180240c39f8a521be84e1d49"
+      ],
+      "reported": "365f2662180240c39f8a521be84e1d49",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-resume",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "919d90ead5a2451fae8bdc3171354ed4",
+        "b306904dcfd845b6b7137dcc2d565335"
+      ],
+      "reported": "b306904dcfd845b6b7137dcc2d565335",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "9621f59c-a55c-fcd7-b912-d319b6927ad3"
+      ],
+      "receipts": [
+        "60178ea50c2a4360ac50d808f5f47118"
+      ],
+      "reported": "60178ea50c2a4360ac50d808f5f47118",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "056055c9-a4bf-0246-2118-769bc32475cb"
+      ],
+      "receipts": [
+        "cc06ef98548b41c6b5ce0f93f7cbd611"
+      ],
+      "reported": "cc06ef98548b41c6b5ce0f93f7cbd611",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-resume",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "71215338-0938-8e9c-0520-c2c5cf2c7f1e",
+        "71215338-0938-8e9c-0520-c2c5cf2c7f1e"
+      ],
+      "receipts": [
+        "6c74478f14a14b07b7ab6dd1e81fe9a9"
+      ],
+      "reported": "6c74478f14a14b07b7ab6dd1e81fe9a9",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-resume",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "065082e8b1ad4db487c47ba553bcafdb"
+      ],
+      "reported": "065082e8b1ad4db487c47ba553bcafdb",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "e00bc202e7a4470f96aea6fb01e7594a",
+        "4307ed78c058434fba35f6bf99b4d53b"
+      ],
+      "reported": "4307ed78c058434fba35f6bf99b4d53b",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "dd7787bb-c638-892b-c37c-164f09fbf5da"
+      ],
+      "receipts": [
+        "bcb79e1561084962bbdafa277f976c99"
+      ],
+      "reported": "bcb79e1561084962bbdafa277f976c99",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "9f8dff23-09fb-e806-4bee-86dd23809965"
+      ],
+      "receipts": [
+        "325faa4a35b5405ea37741412c789085"
+      ],
+      "reported": "325faa4a35b5405ea37741412c789085",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "f9ded78c-a50c-1349-02af-6731ce61660c",
+        "fe622c5f-6aba-1423-4fac-2e8d01527caf"
+      ],
+      "receipts": [
+        "615a9576afdb4a2080f928c707bda694",
+        "6dfac2d43a754d5da8dd94cc63a02d64"
+      ],
+      "reported": "6dfac2d43a754d5da8dd94cc63a02d64",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 5,
+      "flow": "graph-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "14a1ba4cb8bf45f58359e1b0a2142806"
+      ],
+      "reported": "14a1ba4cb8bf45f58359e1b0a2142806",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "agents-redeliver",
+      "key": "none",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        null,
+        null
+      ],
+      "receipts": [
+        "97e88b610cd74de4ae26b71b12edf180",
+        "f6378bda9d4045c0939f1e5a944225f9"
+      ],
+      "reported": "f6378bda9d4045c0939f1e5a944225f9",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 5,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "clean",
+      "killed": false,
+      "commits_at_kill": null,
+      "evaluated_keys": [
+        "stage-cca3031604034b61b0aab983cfe47d91"
+      ],
+      "receipts": [
+        "a6cbc4098a4a4090a4b8c637fad3718b"
+      ],
+      "reported": "a6cbc4098a4a4090a4b8c637fad3718b",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "before",
+      "killed": true,
+      "commits_at_kill": 0,
+      "evaluated_keys": [
+        "stage-1dda06143bf64e68b4be74ae2be1ceeb"
+      ],
+      "receipts": [
+        "4b3599fea22040f89c57d9e419ef8f89"
+      ],
+      "reported": "4b3599fea22040f89c57d9e419ef8f89",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    },
+    {
+      "repeat": 5,
+      "flow": "agents-redeliver",
+      "key": "runtime",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "stage-f835e73541324380a4a34f6f9d688acf",
+        "stage-14dfd3f290304d7dac9228c3577c490b"
+      ],
+      "receipts": [
+        "8231c6e3963a439b8122e21a03e934e5",
+        "4d1c351596814ab8b0845cfd4a2603f8"
+      ],
+      "reported": "4d1c351596814ab8b0845cfd4a2603f8",
+      "commits": 2,
+      "synthetic_cents": 2000000
+    },
+    {
+      "repeat": 5,
+      "flow": "agents-redeliver",
+      "key": "invoice",
+      "fault": "after",
+      "killed": true,
+      "commits_at_kill": 1,
+      "evaluated_keys": [
+        "invoice-1042",
+        "invoice-1042"
+      ],
+      "receipts": [
+        "ed2f171586f2450a9b2c6815cda4aea7"
+      ],
+      "reported": "ed2f171586f2450a9b2c6815cda4aea7",
+      "commits": 1,
+      "synthetic_cents": 1000000
+    }
+  ]
+}

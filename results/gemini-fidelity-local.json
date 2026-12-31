@@ -1,0 +1,103 @@
+{
+  "agent": "gemini",
+  "version": "0.74.1",
+  "rows": [
+    {
+      "repeat": 1,
+      "session": "87318b67-c536-4003-9238-895873ae751a",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "fd272475-e024-4d2c-b9e7-2d905abb75aa",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "3c596b6d-db74-4b33-8b8e-58d47fb95292",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "305cb084-62fe-453d-b866-c3425a0e0148",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "1983793d-8c13-4e06-80ae-3de15c155db0",
+      "case": "plain",
+      "checkpoint": "f2507cfae8f73230434b7015ad5f00a1e07a47ff4e9b3aee69e3935f0cb15114",
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "b5fd4318-3b5a-458b-969d-162dd16007ea",
+      "case": "literal",
+      "checkpoint": "3fe6ac983511d90fa460e6fd550d82cb3793361a5648917cff93bef49926cce0",
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "b5bf0275-87f9-4936-a8a7-b3a75ee47d95",
+      "case": "body",
+      "checkpoint": "7aca8acea5af21dd2e6be6861e0f7c21424077029ce883972b2254c5211e15d2",
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "ece7216a-9ad4-4f5b-9bd3-07cfb7209ac7",
+      "case": "emoji",
+      "checkpoint": "10239efd6a425669f89c9d16a2459f59c4a92c1cc03d51eed6901dc7439f5385",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    }
+  ],
+  "modification": "Local experiment only. Persist rawResponseText for accepted assistant replies. Validation unchanged."
+}

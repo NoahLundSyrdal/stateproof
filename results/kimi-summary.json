@@ -1,0 +1,124 @@
+{
+  "codex": {
+    "clean": {
+      "duplicates": 7,
+      "complete": 78,
+      "missing": 0,
+      "unlinked_only": 12,
+      "killed": 0,
+      "size": 97,
+      "extra_start": 4,
+      "extra_resume": 4,
+      "duplicate_ci": [
+        0.03539,
+        0.14153
+      ],
+      "complete_ci": [
+        0.71422,
+        0.87086
+      ]
+    },
+    "lost": {
+      "extra_resume": 92,
+      "duplicates": 92,
+      "complete": 5,
+      "missing": 1,
+      "unlinked_only": 0,
+      "killed": 97,
+      "size": 97,
+      "duplicate_ci": [
+        0.88496,
+        0.97778
+      ],
+      "complete_ci": [
+        0.02222,
+        0.11504
+      ]
+    },
+    "protected": {
+      "reused": 95,
+      "duplicates": 0,
+      "complete": 90,
+      "missing": 0,
+      "unlinked_only": 7,
+      "killed": 97,
+      "size": 97,
+      "duplicate_ci": [
+        0.0,
+        0.03809
+      ],
+      "complete_ci": [
+        0.85847,
+        0.96461
+      ]
+    },
+    "paired": {
+      "n": 96,
+      "lost_only": 84,
+      "clean_only": 0,
+      "difference": 0.875,
+      "exact_p": 1.0339757656912846e-25,
+      "bonferroni_p": 2.0679515313825692e-25
+    }
+  },
+  "opencode": {
+    "clean": {
+      "duplicates": 0,
+      "complete": 95,
+      "missing": 0,
+      "unlinked_only": 2,
+      "killed": 0,
+      "size": 97,
+      "duplicate_ci": [
+        0.0,
+        0.03809
+      ],
+      "complete_ci": [
+        0.92791,
+        0.99433
+      ]
+    },
+    "lost": {
+      "duplicates": 85,
+      "complete": 8,
+      "missing": 0,
+      "unlinked_only": 3,
+      "killed": 96,
+      "size": 96,
+      "extra_resume": 85,
+      "duplicate_ci": [
+        0.80637,
+        0.9348
+      ],
+      "complete_ci": [
+        0.04283,
+        0.1559
+      ]
+    },
+    "protected": {
+      "reused": 90,
+      "duplicates": 0,
+      "complete": 93,
+      "missing": 0,
+      "unlinked_only": 5,
+      "killed": 98,
+      "size": 98,
+      "duplicate_ci": [
+        0,
+        0.03772
+      ],
+      "complete_ci": [
+        0.88608,
+        0.97801
+      ]
+    },
+    "paired": {
+      "n": 96,
+      "lost_only": 85,
+      "clean_only": 0,
+      "difference": 0.8854166666666666,
+      "exact_p": 5.169878828456423e-26,
+      "bonferroni_p": 1.0339757656912846e-25
+    }
+  }
+}

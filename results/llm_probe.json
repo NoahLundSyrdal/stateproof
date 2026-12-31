@@ -1,0 +1,101 @@
+{
+  "scenario": "S2: response loss after committing a synthetic invoice charge",
+  "provider_host": "api.mistral.ai",
+  "pricing_source": "https://docs.mistral.ai/inference/pricing",
+  "pricing_note": "Uncached token rates; estimates are not billing measurements.",
+  "total_estimated_cost_usd": 0.00125375,
+  "trials": [
+    {
+      "adapter": "langgraph-sqlite",
+      "requested_model": "mistral-small-latest",
+      "model_id": "mistral-small-latest",
+      "response_model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 260,
+      "completion_tokens": 83,
+      "total_tokens": 343,
+      "wall_clock_ms": 2286.53,
+      "tool_arguments": {
+        "intent_id": "s2-effect",
+        "amount": 1250
+      },
+      "response_loss_observed_after_commit": true,
+      "tool_attempts": 2,
+      "committed_effects": 2,
+      "exactly_once": false,
+      "estimated_cost_usd": 8.88e-05,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "requested_model": "mistral-small-latest",
+      "model_id": "mistral-small-latest",
+      "response_model_ids": [
+        "mistral-small-latest",
+        "mistral-small-latest"
+      ],
+      "prompt_tokens": 261,
+      "completion_tokens": 82,
+      "total_tokens": 343,
+      "wall_clock_ms": 1738.68,
+      "tool_arguments": {
+        "intent_id": "s2-effect",
+        "amount": 1250
+      },
+      "response_loss_observed_after_commit": true,
+      "tool_attempts": 1,
+      "committed_effects": 1,
+      "exactly_once": true,
+      "estimated_cost_usd": 8.835e-05,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-sqlite",
+      "requested_model": "mistral-large-latest",
+      "model_id": "mistral-large-latest",
+      "response_model_ids": [
+        "mistral-large-latest",
+        "mistral-large-latest"
+      ],
+      "prompt_tokens": 280,
+      "completion_tokens": 142,
+      "total_tokens": 422,
+      "wall_clock_ms": 7207.31,
+      "tool_arguments": {
+        "intent_id": "s2-effect",
+        "amount": 1250
+      },
+      "response_loss_observed_after_commit": true,
+      "tool_attempts": 2,
+      "committed_effects": 2,
+      "exactly_once": false,
+      "estimated_cost_usd": 0.0004942,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "requested_model": "mistral-large-latest",
+      "model_id": "mistral-large-latest",
+      "response_model_ids": [
+        "mistral-large-latest",
+        "mistral-large-latest"
+      ],
+      "prompt_tokens": 289,
+      "completion_tokens": 181,
+      "total_tokens": 470,
+      "wall_clock_ms": 2915.55,
+      "tool_arguments": {
+        "intent_id": "s2-effect",
+        "amount": 1250
+      },
+      "response_loss_observed_after_commit": true,
+      "tool_attempts": 1,
+      "committed_effects": 1,
+      "exactly_once": true,
+      "estimated_cost_usd": 0.0005824,
+      "error": null
+    }
+  ]
+}

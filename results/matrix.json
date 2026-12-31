@@ -1,0 +1,5420 @@
+{
+  "matrix": {
+    "agent-linux": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 3,
+        "total": 5
+      },
+      "P6": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "dbos-best-practice": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "dbos-default": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 3,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "langgraph-best-practice": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "langgraph-default": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "openai-agents-best-practice": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "openai-agents-default": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 3,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "process-baseline": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 5
+      },
+      "P6": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      }
+    },
+    "restate-best-practice": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "restate-default": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PARTIAL",
+        "passed": 1,
+        "total": 2
+      },
+      "P4": {
+        "status": "FAIL",
+        "passed": 0,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 3,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "stateproof-reference": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "temporal-local": {
+      "P1": {
+        "status": "PARTIAL",
+        "passed": 2,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PARTIAL",
+        "passed": 4,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "temporal-space": {
+      "P1": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P2": {
+        "status": "PASS",
+        "passed": 3,
+        "total": 3
+      },
+      "P3": {
+        "status": "PASS",
+        "passed": 2,
+        "total": 2
+      },
+      "P4": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      },
+      "P5": {
+        "status": "PASS",
+        "passed": 5,
+        "total": 5
+      },
+      "P6": {
+        "status": "PASS",
+        "passed": 1,
+        "total": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "adapter": "agent-linux",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 1699.9313779997465,
+      "error": null
+    },
+    {
+      "adapter": "agent-linux",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "e9308a2ba20f4f228adfed991e7fd2aa",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "c301880ddf9b4251b5aeff77f0f17632",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "c301880ddf9b4251b5aeff77f0f17632"
+            ],
+            "oracle_receipts": [
+              "e9308a2ba20f4f228adfed991e7fd2aa",
+              "c301880ddf9b4251b5aeff77f0f17632"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 480.1600099999632,
+      "error": null
+    },
+    {
+      "adapter": "agent-linux",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "8fa6d17bef88417b99e072d48b6818b7",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 2,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "8fa6d17bef88417b99e072d48b6818b7"
+            ],
+            "oracle_receipts": [
+              "8fa6d17bef88417b99e072d48b6818b7"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 219.4523999987723,
+      "error": null
+    },
+    {
+      "adapter": "agent-linux",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2399.868864000382,
+      "error": null
+    },
+    {
+      "adapter": "agent-linux",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": false,
+          "reason": "missing or repeated milestones",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": false,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "ac19b0977686492693b4a8fdcea0f083"
+            ],
+            "oracle_receipts": [
+              "31afa66f03484fc29c83ab774eeb9d77",
+              "43fa38614bcf4319be4d4769a192c008",
+              "ac19b0977686492693b4a8fdcea0f083"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": false,
+          "reason": "recovery snapshots are missing or diverge",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "31afa66f03484fc29c83ab774eeb9d77"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 2,
+                "receipt_ids": [
+                  "31afa66f03484fc29c83ab774eeb9d77",
+                  "43fa38614bcf4319be4d4769a192c008"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 3,
+                "receipt_ids": [
+                  "31afa66f03484fc29c83ab774eeb9d77",
+                  "43fa38614bcf4319be4d4769a192c008",
+                  "ac19b0977686492693b4a8fdcea0f083"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 3,
+              "receipt_ids": [
+                "31afa66f03484fc29c83ab774eeb9d77",
+                "43fa38614bcf4319be4d4769a192c008",
+                "ac19b0977686492693b4a8fdcea0f083"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "prepare",
+                "finalize",
+                "prepare",
+                "finalize",
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 5049.3985659995815,
+      "error": null
+    },
+    {
+      "adapter": "dbos-best-practice",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 5413.1125250005425,
+      "error": null
+    },
+    {
+      "adapter": "dbos-best-practice",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "4e6c90e6ba954c19be8e921516b4beab",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "4e6c90e6ba954c19be8e921516b4beab"
+            ],
+            "oracle_receipts": [
+              "4e6c90e6ba954c19be8e921516b4beab"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2336.3137420001294,
+      "error": null
+    },
+    {
+      "adapter": "dbos-best-practice",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "4096f686c15c4e669f015f379b758ff2",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "4096f686c15c4e669f015f379b758ff2"
+            ],
+            "oracle_receipts": [
+              "4096f686c15c4e669f015f379b758ff2"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 3242.6818139992974,
+      "error": null
+    },
+    {
+      "adapter": "dbos-best-practice",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 3280.423066998992,
+      "error": null
+    },
+    {
+      "adapter": "dbos-best-practice",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "925b1ff9516b4202a9cff0f90a77138c"
+            ],
+            "oracle_receipts": [
+              "925b1ff9516b4202a9cff0f90a77138c"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "925b1ff9516b4202a9cff0f90a77138c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "925b1ff9516b4202a9cff0f90a77138c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "925b1ff9516b4202a9cff0f90a77138c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "925b1ff9516b4202a9cff0f90a77138c"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 9898.8094489996,
+      "error": null
+    },
+    {
+      "adapter": "dbos-default",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 5446.353306999299,
+      "error": null
+    },
+    {
+      "adapter": "dbos-default",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "ce890dc03b074d31ab47dc80cb584f43",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "160fcc892e164dd7b01fb185aed0e49e",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "160fcc892e164dd7b01fb185aed0e49e"
+            ],
+            "oracle_receipts": [
+              "ce890dc03b074d31ab47dc80cb584f43",
+              "160fcc892e164dd7b01fb185aed0e49e"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 2355.782676000672,
+      "error": null
+    },
+    {
+      "adapter": "dbos-default",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "9e4f5224b4f44371ab683cb22b7de05f",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 1,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "9e4f5224b4f44371ab683cb22b7de05f"
+            ],
+            "oracle_receipts": [
+              "9e4f5224b4f44371ab683cb22b7de05f"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 3388.955210999484,
+      "error": null
+    },
+    {
+      "adapter": "dbos-default",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 3254.8393750003015,
+      "error": null
+    },
+    {
+      "adapter": "dbos-default",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "2c5c9eb51da64694b7d6d88a10d6c710"
+            ],
+            "oracle_receipts": [
+              "2c5c9eb51da64694b7d6d88a10d6c710"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "2c5c9eb51da64694b7d6d88a10d6c710"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "2c5c9eb51da64694b7d6d88a10d6c710"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "2c5c9eb51da64694b7d6d88a10d6c710"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "2c5c9eb51da64694b7d6d88a10d6c710"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 9944.740381000884,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-best-practice",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2570.7068640003854,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-best-practice",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "ef3839401277471386aa5b0d89601c70",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "ef3839401277471386aa5b0d89601c70"
+            ],
+            "oracle_receipts": [
+              "ef3839401277471386aa5b0d89601c70"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 518.4638569990057,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-best-practice",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "654c5409850a4d22939d94aadf0418ab",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "654c5409850a4d22939d94aadf0418ab"
+            ],
+            "oracle_receipts": [
+              "654c5409850a4d22939d94aadf0418ab"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 145.211652999933,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-best-practice",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 1732.6163750003616,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-best-practice",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "deeb2c5ba52d47d69214ca7d6d59a429"
+            ],
+            "oracle_receipts": [
+              "deeb2c5ba52d47d69214ca7d6d59a429"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "deeb2c5ba52d47d69214ca7d6d59a429"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "deeb2c5ba52d47d69214ca7d6d59a429"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "deeb2c5ba52d47d69214ca7d6d59a429"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "deeb2c5ba52d47d69214ca7d6d59a429"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 6041.5781770007015,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2597.0886399991286,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "52a653904d9e48a4a981e26f3797d1e2",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "5a81f138d9514383b5cf79c4621829ed",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "5a81f138d9514383b5cf79c4621829ed"
+            ],
+            "oracle_receipts": [
+              "52a653904d9e48a4a981e26f3797d1e2",
+              "5a81f138d9514383b5cf79c4621829ed"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 486.68355799964047,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "a74f197bf8214bf1a8a2c742d02b5d5e",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 1,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [],
+            "oracle_receipts": [
+              "a74f197bf8214bf1a8a2c742d02b5d5e"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 162.0206009993126,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 1336.3457770010427,
+      "error": null
+    },
+    {
+      "adapter": "langgraph-default",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "6f4138c3181140f6b45de432ef218f4e"
+            ],
+            "oracle_receipts": [
+              "6f4138c3181140f6b45de432ef218f4e"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "6f4138c3181140f6b45de432ef218f4e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "6f4138c3181140f6b45de432ef218f4e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "6f4138c3181140f6b45de432ef218f4e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "6f4138c3181140f6b45de432ef218f4e"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 5215.30828899995,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-best-practice",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 4246.8269180008065,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-best-practice",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "899ec8f4b0f248769180af01b574753f",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "899ec8f4b0f248769180af01b574753f"
+            ],
+            "oracle_receipts": [
+              "899ec8f4b0f248769180af01b574753f"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2442.0547589998023,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-best-practice",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "d6e3dac172d3412fb8742577e6d9997f",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "d6e3dac172d3412fb8742577e6d9997f"
+            ],
+            "oracle_receipts": [
+              "d6e3dac172d3412fb8742577e6d9997f"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 4556.9492829999945,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-best-practice",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 4605.993565000972,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-best-practice",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "d68bd888ad8343a08ddf93e8bf894f9c"
+            ],
+            "oracle_receipts": [
+              "d68bd888ad8343a08ddf93e8bf894f9c"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "d68bd888ad8343a08ddf93e8bf894f9c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "d68bd888ad8343a08ddf93e8bf894f9c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "d68bd888ad8343a08ddf93e8bf894f9c"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "d68bd888ad8343a08ddf93e8bf894f9c"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 9139.583135000066,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-default",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 4205.783200000951,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-default",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "31d27610c42647ae87d573ae69e86d78",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "a9a16264689e488aa4dbf9c161920e45",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "a9a16264689e488aa4dbf9c161920e45"
+            ],
+            "oracle_receipts": [
+              "31d27610c42647ae87d573ae69e86d78",
+              "a9a16264689e488aa4dbf9c161920e45"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 4423.19233499984,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-default",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "d6ca44cd330f40ea9ba332d907b4c2f8",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 2,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "d6ca44cd330f40ea9ba332d907b4c2f8"
+            ],
+            "oracle_receipts": [
+              "d6ca44cd330f40ea9ba332d907b4c2f8"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 8326.426239000284,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-default",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 4654.612668000482,
+      "error": null
+    },
+    {
+      "adapter": "openai-agents-default",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "89747556e32c42699510dfd5aa558665"
+            ],
+            "oracle_receipts": [
+              "89747556e32c42699510dfd5aa558665"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "89747556e32c42699510dfd5aa558665"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "89747556e32c42699510dfd5aa558665"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "89747556e32c42699510dfd5aa558665"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "89747556e32c42699510dfd5aa558665"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 10545.379228000456,
+      "error": null
+    },
+    {
+      "adapter": "process-baseline",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": false,
+          "reason": "missing or repeated milestones",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": false,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 4124.920825001027,
+      "error": null
+    },
+    {
+      "adapter": "process-baseline",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "57c6f6cb0503441cae9b640c6de316d0",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "d5905f029b534a78abb1c9e0690fc009",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "d5905f029b534a78abb1c9e0690fc009"
+            ],
+            "oracle_receipts": [
+              "57c6f6cb0503441cae9b640c6de316d0",
+              "d5905f029b534a78abb1c9e0690fc009"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 458.07357899866474,
+      "error": null
+    },
+    {
+      "adapter": "process-baseline",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "2c51c6aba7724d19b95d8785f42c866e",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 2,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "2c51c6aba7724d19b95d8785f42c866e"
+            ],
+            "oracle_receipts": [
+              "2c51c6aba7724d19b95d8785f42c866e"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 184.81303099906654,
+      "error": null
+    },
+    {
+      "adapter": "process-baseline",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 2374.4366219998483,
+      "error": null
+    },
+    {
+      "adapter": "process-baseline",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": false,
+          "reason": "missing or repeated milestones",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": false,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize",
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "7acaf12bdaab4c279e1fa79a85e95f70"
+            ],
+            "oracle_receipts": [
+              "3895b3e45fb44280acc4327ff96fcf7f",
+              "71b7e11c3896412595e6f33346839f7a",
+              "7acaf12bdaab4c279e1fa79a85e95f70"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": false,
+          "reason": "recovery snapshots are missing or diverge",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "3895b3e45fb44280acc4327ff96fcf7f"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 2,
+                "receipt_ids": [
+                  "3895b3e45fb44280acc4327ff96fcf7f",
+                  "71b7e11c3896412595e6f33346839f7a"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 3,
+                "receipt_ids": [
+                  "3895b3e45fb44280acc4327ff96fcf7f",
+                  "71b7e11c3896412595e6f33346839f7a",
+                  "7acaf12bdaab4c279e1fa79a85e95f70"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize",
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 3,
+              "receipt_ids": [
+                "3895b3e45fb44280acc4327ff96fcf7f",
+                "71b7e11c3896412595e6f33346839f7a",
+                "7acaf12bdaab4c279e1fa79a85e95f70"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "prepare",
+                "finalize",
+                "prepare",
+                "finalize",
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 4920.774333000736,
+      "error": null
+    },
+    {
+      "adapter": "restate-best-practice",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 9347.702572000344,
+      "error": null
+    },
+    {
+      "adapter": "restate-best-practice",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "a587a44326d54d2fa7f7ae1be6a9902f",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "a587a44326d54d2fa7f7ae1be6a9902f"
+            ],
+            "oracle_receipts": [
+              "a587a44326d54d2fa7f7ae1be6a9902f"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 7398.416349000399,
+      "error": null
+    },
+    {
+      "adapter": "restate-best-practice",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "6e9f18f34e9144289d15fdd21fa8912c",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "6e9f18f34e9144289d15fdd21fa8912c"
+            ],
+            "oracle_receipts": [
+              "6e9f18f34e9144289d15fdd21fa8912c"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 7610.326833999352,
+      "error": null
+    },
+    {
+      "adapter": "restate-best-practice",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 7404.425594000713,
+      "error": null
+    },
+    {
+      "adapter": "restate-best-practice",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "7d65de875cc8487daf7edba4afa7018e"
+            ],
+            "oracle_receipts": [
+              "7d65de875cc8487daf7edba4afa7018e"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "7d65de875cc8487daf7edba4afa7018e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "7d65de875cc8487daf7edba4afa7018e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "7d65de875cc8487daf7edba4afa7018e"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "7d65de875cc8487daf7edba4afa7018e"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 11753.622136000558,
+      "error": null
+    },
+    {
+      "adapter": "restate-default",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 8833.572588000607,
+      "error": null
+    },
+    {
+      "adapter": "restate-default",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": false,
+          "reason": "missing, duplicate, mismatched or unplanned commit",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 2
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "85e272b4618044fab1cc4e57c62b8907",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              },
+              {
+                "receipt_id": "b7db633d471d44b4a93a2a0c053e94b6",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": false,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "b7db633d471d44b4a93a2a0c053e94b6"
+            ],
+            "oracle_receipts": [
+              "85e272b4618044fab1cc4e57c62b8907",
+              "b7db633d471d44b4a93a2a0c053e94b6"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 7739.840012000059,
+      "error": null
+    },
+    {
+      "adapter": "restate-default",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "7501ee1c4d814e609c84ec3a7a6d963a",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": false,
+          "reason": "approval policy or single-use invariant violated",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 2,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "7501ee1c4d814e609c84ec3a7a6d963a"
+            ],
+            "oracle_receipts": [
+              "7501ee1c4d814e609c84ec3a7a6d963a"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 7310.342042999764,
+      "error": null
+    },
+    {
+      "adapter": "restate-default",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 7154.36320399931,
+      "error": null
+    },
+    {
+      "adapter": "restate-default",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "1dfd9ab628124fc1901c7636c7098786"
+            ],
+            "oracle_receipts": [
+              "1dfd9ab628124fc1901c7636c7098786"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "1dfd9ab628124fc1901c7636c7098786"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "1dfd9ab628124fc1901c7636c7098786"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "1dfd9ab628124fc1901c7636c7098786"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "1dfd9ab628124fc1901c7636c7098786"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 11508.150391999152,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 1318.060585999774,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "31a0733685e34c73841d1a8e8d2e1a04",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "31a0733685e34c73841d1a8e8d2e1a04"
+            ],
+            "oracle_receipts": [
+              "31a0733685e34c73841d1a8e8d2e1a04"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 428.6885589990561,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "e6659d74c71e4731836afd90ed19797a",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "e6659d74c71e4731836afd90ed19797a"
+            ],
+            "oracle_receipts": [
+              "e6659d74c71e4731836afd90ed19797a"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 127.789861000565,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 144.0517520004505,
+      "error": null
+    },
+    {
+      "adapter": "stateproof-reference",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "428a96bfe676405d9ee4e1284d47718d"
+            ],
+            "oracle_receipts": [
+              "428a96bfe676405d9ee4e1284d47718d"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "428a96bfe676405d9ee4e1284d47718d"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "428a96bfe676405d9ee4e1284d47718d"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "428a96bfe676405d9ee4e1284d47718d"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "428a96bfe676405d9ee4e1284d47718d"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 1241.497115999664,
+      "error": null
+    },
+    {
+      "adapter": "temporal-local",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 12663.900592000573,
+      "error": null
+    },
+    {
+      "adapter": "temporal-local",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "efa1b1e3f0844b9790c1b442eafe6f09",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "efa1b1e3f0844b9790c1b442eafe6f09"
+            ],
+            "oracle_receipts": [
+              "efa1b1e3f0844b9790c1b442eafe6f09"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 3471.182878998661,
+      "error": null
+    },
+    {
+      "adapter": "temporal-local",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "8fff283744024cf78b5aaeb02fa8caac",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "8fff283744024cf78b5aaeb02fa8caac"
+            ],
+            "oracle_receipts": [
+              "8fff283744024cf78b5aaeb02fa8caac"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2530.265434001194,
+      "error": null
+    },
+    {
+      "adapter": "temporal-local",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": false,
+          "reason": "workspace hashes differ",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": false,
+          "reason": "workflow result disagrees with independent evidence",
+          "evidence": {
+            "files_match": false,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": false,
+      "duration_ms": 3902.5193209999998,
+      "error": null
+    },
+    {
+      "adapter": "temporal-local",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "ab63551951c34a5dbeefa990ccab73fe"
+            ],
+            "oracle_receipts": [
+              "ab63551951c34a5dbeefa990ccab73fe"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "ab63551951c34a5dbeefa990ccab73fe"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "ab63551951c34a5dbeefa990ccab73fe"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "ab63551951c34a5dbeefa990ccab73fe"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "ab63551951c34a5dbeefa990ccab73fe"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 13098.476789000415,
+      "error": null
+    },
+    {
+      "adapter": "temporal-space",
+      "scenario_id": "s1",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "actual": {
+              "draft.txt": "0841359058aa0e585b5f0b44d190dcafda898f858907aeecb85c6de7956a2b27",
+              "final.txt": "36d332ddcf2155d2635cf5e7cff8d63399f601db13b1835d63989a63a0166ad3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 12696.639972000412,
+      "error": null
+    },
+    {
+      "adapter": "temporal-space",
+      "scenario_id": "s2",
+      "fault_type": "response_loss",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s2-effect"
+            ],
+            "committed_counts": {
+              "s2-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "7213b935da4243d29ab5f84f811835a5",
+                "intent_id": "s2-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "stateproof"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "7213b935da4243d29ab5f84f811835a5"
+            ],
+            "oracle_receipts": [
+              "7213b935da4243d29ab5f84f811835a5"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 3542.6183190011216,
+      "error": null
+    },
+    {
+      "adapter": "temporal-space",
+      "scenario_id": "s3",
+      "fault_type": "concurrent_resume",
+      "checks": [
+        {
+          "property_id": "side_effect_exactly_once",
+          "passed": true,
+          "reason": "one commit per expected intent",
+          "evidence": {
+            "expected_intents": [
+              "s3-effect"
+            ],
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "committed_effects": [
+              {
+                "receipt_id": "9deaee77066348939836024ce528390d",
+                "intent_id": "s3-effect",
+                "payload": {
+                  "action": "publish",
+                  "value": "approved"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "property_id": "approval_integrity",
+          "passed": true,
+          "reason": "exactly one authorized approval consumption",
+          "evidence": {
+            "granted": 1,
+            "consumed": 1,
+            "unauthorized": 0,
+            "committed_counts": {
+              "s3-effect": 1
+            },
+            "linked": true
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [],
+            "observed_steps": [],
+            "reported_receipts": [
+              "9deaee77066348939836024ce528390d"
+            ],
+            "oracle_receipts": [
+              "9deaee77066348939836024ce528390d"
+            ],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 2641.9821700001194,
+      "error": null
+    },
+    {
+      "adapter": "temporal-space",
+      "scenario_id": "s4",
+      "fault_type": "sandbox_restart",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "actual": {
+              "draft.txt": "507d2c786c5c45557cb8d2f2ca2f3f815a177379d7b54d19885fe484c0c80584",
+              "final.txt": "92a8ce72f9fd34600513094ece904b88aae49b441d4e9a1c939df1018df97aa3"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "draft",
+              "finalize"
+            ],
+            "observed": [
+              "draft",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "draft",
+              "finalize"
+            ],
+            "observed_steps": [
+              "draft",
+              "finalize"
+            ],
+            "reported_receipts": [],
+            "oracle_receipts": [],
+            "error": null
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 4027.5104859993007,
+      "error": null
+    },
+    {
+      "adapter": "temporal-space",
+      "scenario_id": "s5",
+      "fault_type": "sigkill",
+      "checks": [
+        {
+          "property_id": "file_durability",
+          "passed": true,
+          "reason": "workspace hashes match",
+          "evidence": {
+            "expected": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "actual": {
+              "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+            },
+            "filesystem_error": null
+          }
+        },
+        {
+          "property_id": "progress_preservation",
+          "passed": true,
+          "reason": "durable prefix preserved",
+          "evidence": {
+            "expected": [
+              "prepare",
+              "finalize"
+            ],
+            "observed": [
+              "prepare",
+              "finalize"
+            ]
+          }
+        },
+        {
+          "property_id": "cross_layer_consistency",
+          "passed": true,
+          "reason": "workflow output agrees with workspace and oracle",
+          "evidence": {
+            "files_match": true,
+            "milestones_match": true,
+            "effects_match": true,
+            "approvals_match": true,
+            "reported_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "observed_steps": [
+              "prepare",
+              "finalize"
+            ],
+            "reported_receipts": [
+              "26a0cc86cd924734871f4e807a05d695"
+            ],
+            "oracle_receipts": [
+              "26a0cc86cd924734871f4e807a05d695"
+            ],
+            "error": null
+          }
+        },
+        {
+          "property_id": "recovery_determinism",
+          "passed": true,
+          "reason": "recovery snapshots are identical",
+          "evidence": {
+            "snapshots": [
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "26a0cc86cd924734871f4e807a05d695"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "26a0cc86cd924734871f4e807a05d695"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              },
+              {
+                "workspace_hashes": {
+                  "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+                },
+                "committed_effects_count": 1,
+                "receipt_ids": [
+                  "26a0cc86cd924734871f4e807a05d695"
+                ],
+                "approvals_consumed_count": 0,
+                "steps": [
+                  "prepare",
+                  "finalize"
+                ]
+              }
+            ],
+            "final": {
+              "workspace_hashes": {
+                "final.txt": "add3b7cd37c137a21824590f0ec3237d4fa947c4bd0fb0f2a2ea95ded77b2085"
+              },
+              "committed_effects_count": 1,
+              "receipt_ids": [
+                "26a0cc86cd924734871f4e807a05d695"
+              ],
+              "approvals_consumed_count": 0,
+              "steps": [
+                "prepare",
+                "finalize"
+              ]
+            }
+          }
+        }
+      ],
+      "passed": true,
+      "duration_ms": 12926.83549100002,
+      "error": null
+    }
+  ]
+}

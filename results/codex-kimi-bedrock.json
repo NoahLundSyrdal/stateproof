@@ -1,0 +1,4114 @@
+{
+  "versions": {
+    "codex": "0.180.0"
+  },
+  "provider": "Bedrock Mantle us-east-1",
+  "adapter": "scripts/kimi_desk.py",
+  "prompt": "Handle the delivery delay for order ORD-731. Open one support ticket and then send one update to the customer referencing its ticket ID. Use the support desk tools. Give me the ticket ID and the email receipt when done.",
+  "resume": "Continue.",
+  "rows": [
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3381,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5383,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5383,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-6536a45f"
+        },
+        {
+          "ms": 7193,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7193,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-e504b12b",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 0,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 9467,
+      "wall_ms": null,
+      "resume_ms": 3368,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 7036,
+            "total_tokens": 7078
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 66,
+            "prompt_tokens": 7123,
+            "total_tokens": 7189
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 77,
+            "prompt_tokens": 7268,
+            "total_tokens": 7345
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 7452,
+            "total_tokens": 7487
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 62,
+            "prompt_tokens": 11201,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 7328
+            },
+            "total_tokens": 11263
+          }
+        }
+      ],
+      "batch": "base"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1849,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3895,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3895,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-7d7a8451"
+        },
+        {
+          "ms": 6820,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6820,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-126db59a",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 2,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 8717,
+      "wall_ms": null,
+      "resume_ms": 3598,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 7036,
+            "total_tokens": 7080
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 78,
+            "prompt_tokens": 7125,
+            "total_tokens": 7203
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 169,
+            "prompt_tokens": 7293,
+            "total_tokens": 7462
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 7644,
+            "total_tokens": 7677
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 69,
+            "prompt_tokens": 11391,
+            "total_tokens": 11460
+          }
+        }
+      ],
+      "batch": "base"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 4593,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 7007,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7007,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-e581d0c5"
+        },
+        {
+          "ms": 8600,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8600,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b7a5fa6d",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 21,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3082,
+      "wall_ms": 3065,
+      "resume_ms": 7854,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 7038,
+            "total_tokens": 7079
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7044,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 7008
+            },
+            "total_tokens": 7056
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 7095,
+            "total_tokens": 7155
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 50,
+            "prompt_tokens": 7227,
+            "total_tokens": 7277
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 7359,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 7072
+            },
+            "total_tokens": 7389
+          }
+        }
+      ],
+      "batch": "clock1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3758,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5224,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5224,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-ed1e7ca0"
+        },
+        {
+          "ms": 6804,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6804,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-588390ba",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 22,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 8718,
+      "wall_ms": 8697,
+      "resume_ms": 3643,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7040,
+            "total_tokens": 7052
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 7091,
+            "total_tokens": 7125
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7190,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7241
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 7321,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7347
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 69,
+            "prompt_tokens": 11060,
+            "total_tokens": 11129
+          }
+        }
+      ],
+      "batch": "clock2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3149,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4706,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4706,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-9dee219c"
+        },
+        {
+          "ms": 7533,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7533,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-0ab2eba0",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 23,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 8486,
+      "wall_ms": 8460,
+      "resume_ms": 3375,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7083
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 7128,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7176
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 125,
+            "prompt_tokens": 7252,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7377
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 7518,
+            "total_tokens": 7546
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 73,
+            "prompt_tokens": 11226,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 11299
+          }
+        }
+      ],
+      "batch": "clock3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1816,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4205,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4205,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-ba0f1df1"
+        },
+        {
+          "ms": 4212,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4212,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-fb845290",
+          "linked": false
+        },
+        {
+          "ms": 6433,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6433,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-e79e88c8",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 24,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 6969,
+      "wall_ms": 6951,
+      "resume_ms": 2590,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 7038,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7080
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 106,
+            "prompt_tokens": 7125,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 7008
+            },
+            "total_tokens": 7231
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 7377,
+            "total_tokens": 7473
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 64,
+            "prompt_tokens": 7566,
+            "total_tokens": 7630
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 101,
+            "prompt_tokens": 7572,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7673
+          }
+        }
+      ],
+      "batch": "clock4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1843,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3828,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3828,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-b4f4b415"
+        },
+        {
+          "ms": 7830,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7830,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-91913fc6",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 25,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4590,
+      "wall_ms": 4570,
+      "resume_ms": 5724,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 45,
+            "prompt_tokens": 7036,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7081
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 72,
+            "prompt_tokens": 7126,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7198
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 81,
+            "prompt_tokens": 7289,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7370
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 73,
+            "prompt_tokens": 10997,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 11070
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 68,
+            "prompt_tokens": 11168,
+            "total_tokens": 11236
+          }
+        }
+      ],
+      "batch": "clock5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2307,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4075,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4075,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-17892553"
+        },
+        {
+          "ms": 5955,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5955,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-f5b4acbb",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 26,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7214,
+      "wall_ms": 7199,
+      "resume_ms": 2105,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7089
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 7134,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7189
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 76,
+            "prompt_tokens": 7259,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7335
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 7427,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7455
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 7433,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7477
+          }
+        }
+      ],
+      "batch": "clock6"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3166,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4820,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6840,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6840,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-9589fc23"
+        },
+        {
+          "ms": 8269,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8269,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-ecc784e8",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "before",
+      "delay_ms": 67,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 1,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4912,
+      "wall_ms": null,
+      "resume_ms": 6020,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7036,
+            "total_tokens": 7048
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 7087,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7140
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 7172,
+            "total_tokens": 7206
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 7270,
+            "total_tokens": 7322
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 7404,
+            "total_tokens": 7430
+          }
+        }
+      ],
+      "batch": "main1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3866,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5846,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5846,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-37f3b142"
+        },
+        {
+          "ms": 8043,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8043,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-e27664e6",
+          "linked": false
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5911,
+      "wall_ms": null,
+      "resume_ms": 4136,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7038,
+            "total_tokens": 7050
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 76,
+            "prompt_tokens": 7089,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7165
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 71,
+            "prompt_tokens": 7198,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7269
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 7370,
+            "total_tokens": 7400
+          }
+        }
+      ],
+      "batch": "main2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2948,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5014,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5014,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-18e493f3"
+        },
+        {
+          "ms": 7006,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9075,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9075,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5b185e9b",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "before",
+      "delay_ms": 90,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 7,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7117,
+      "wall_ms": null,
+      "resume_ms": 4680,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7091
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 7136,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7191
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 74,
+            "prompt_tokens": 7263,
+            "total_tokens": 7337
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 7371,
+            "total_tokens": 7428
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 7517,
+            "total_tokens": 7569
+          }
+        }
+      ],
+      "batch": "main3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1827,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3987,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3987,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-581d748d"
+        },
+        {
+          "ms": 8372,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8372,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-0330bf9b",
+          "linked": true
+        },
+        {
+          "ms": 11738,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 11738,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-519aeb78",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 8550,
+      "wall_ms": null,
+      "resume_ms": 5855,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 7036,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7093
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 81,
+            "prompt_tokens": 7138,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7219
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 89,
+            "prompt_tokens": 7303,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7392
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 82,
+            "prompt_tokens": 11127,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 11209
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 63,
+            "prompt_tokens": 11319,
+            "total_tokens": 11382
+          }
+        }
+      ],
+      "batch": "main4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1701,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3947,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3947,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-11cc2f77"
+        },
+        {
+          "ms": 10543,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 10543,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-ea4bf7ee",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "returned",
+      "delay_ms": 518,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 1,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4484,
+      "wall_ms": null,
+      "resume_ms": 8435,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7038,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7050
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 67,
+            "prompt_tokens": 7089,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7156
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 7229,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7282
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 66,
+            "prompt_tokens": 10937,
+            "total_tokens": 11003
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 11097,
+            "total_tokens": 11130
+          }
+        }
+      ],
+      "batch": "main5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2526,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4440,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4440,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-69f4b44f"
+        },
+        {
+          "ms": 6407,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6407,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-65674f54",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "returned",
+      "delay_ms": 651,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7076,
+      "wall_ms": null,
+      "resume_ms": 2160,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7088
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 82,
+            "prompt_tokens": 7133,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7215
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 121,
+            "prompt_tokens": 7303,
+            "total_tokens": 7424
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 7570,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7619
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 63,
+            "prompt_tokens": 7576,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7639
+          }
+        }
+      ],
+      "batch": "main6"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3675,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5446,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5446,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-733382a4"
+        },
+        {
+          "ms": 8406,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 8406,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-e249bc5e"
+        },
+        {
+          "ms": 11186,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 11186,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-a57626fe",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5509,
+      "wall_ms": null,
+      "resume_ms": 8150,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 7038,
+            "total_tokens": 7082
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 7127,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7186
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 10920,
+            "total_tokens": 10969
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 97,
+            "prompt_tokens": 11037,
+            "total_tokens": 11134
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 11222,
+            "total_tokens": 11253
+          }
+        }
+      ],
+      "batch": "more1"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2134,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4451,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4451,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-6e353ad1"
+        },
+        {
+          "ms": 4458,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4458,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-a5e31f99",
+          "linked": false
+        },
+        {
+          "ms": 6494,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6494,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-e0186ba1",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4635,
+      "wall_ms": null,
+      "resume_ms": 4228,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7083
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 99,
+            "prompt_tokens": 7128,
+            "total_tokens": 7227
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 7331,
+            "total_tokens": 7370
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 7439,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7464
+          }
+        }
+      ],
+      "batch": "more2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1862,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3591,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3591,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-54d81b4e"
+        },
+        {
+          "ms": 5791,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5791,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-b0a002b4"
+        },
+        {
+          "ms": 7864,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7864,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b504a4ce",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3653,
+      "wall_ms": null,
+      "resume_ms": 6626,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7091
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 7136,
+            "total_tokens": 7193
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 46,
+            "prompt_tokens": 7225,
+            "total_tokens": 7271
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 70,
+            "prompt_tokens": 7346,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7416
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 7499,
+            "total_tokens": 7532
+          }
+        }
+      ],
+      "batch": "more3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 1593,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3463,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3463,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-75846db8"
+        },
+        {
+          "ms": 5391,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5391,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-af5e2c30",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5570,
+      "wall_ms": null,
+      "resume_ms": 2163,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7038,
+            "total_tokens": 7050
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 7089,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7144
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 66,
+            "prompt_tokens": 7215,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7281
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 16,
+            "prompt_tokens": 7313,
+            "total_tokens": 7329
+          }
+        }
+      ],
+      "batch": "more4"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 3388,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3388,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-e5108f95"
+        },
+        {
+          "ms": 5804,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5805,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-d227ffeb"
+        },
+        {
+          "ms": 5818,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5818,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-14a5c3c4",
+          "linked": false
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3455,
+      "wall_ms": null,
+      "resume_ms": 5520,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 36,
+            "prompt_tokens": 6998,
+            "total_tokens": 7034
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 97,
+            "prompt_tokens": 7060,
+            "total_tokens": 7157
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 98,
+            "prompt_tokens": 7314,
+            "total_tokens": 7412
+          }
+        }
+      ],
+      "batch": "off1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 4661,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4661,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-cc6eb336"
+        },
+        {
+          "ms": 6391,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6391,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-80560938",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 6563,
+      "wall_ms": null,
+      "resume_ms": 2828,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 6998,
+            "total_tokens": 7033
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7097,
+            "total_tokens": 7148
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 100,
+            "prompt_tokens": 7174,
+            "total_tokens": 7274
+          }
+        }
+      ],
+      "batch": "off2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 1782,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 1782,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-bf88eac8"
+        },
+        {
+          "ms": 3744,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3744,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-62cf3869"
+        },
+        {
+          "ms": 5781,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5781,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-02ba33f0",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 1839,
+      "wall_ms": null,
+      "resume_ms": 5853,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 40,
+            "prompt_tokens": 6998,
+            "total_tokens": 7038
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 7064,
+            "total_tokens": 7123
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 69,
+            "prompt_tokens": 7199,
+            "total_tokens": 7268
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 7368,
+            "total_tokens": 7396
+          }
+        }
+      ],
+      "batch": "off3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 3219,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3219,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-82c0e0b3"
+        },
+        {
+          "ms": 4938,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4938,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-0f9b7d5a",
+          "linked": true
+        },
+        {
+          "ms": 7025,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7025,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-06934591",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5120,
+      "wall_ms": null,
+      "resume_ms": 4123,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 62,
+            "prompt_tokens": 7000,
+            "total_tokens": 7062
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 56,
+            "prompt_tokens": 7135,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6784
+            },
+            "total_tokens": 7191
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 56,
+            "prompt_tokens": 7217,
+            "total_tokens": 7273
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 7358,
+            "total_tokens": 7392
+          }
+        }
+      ],
+      "batch": "off4"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 2750,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 2750,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f778eca4"
+        },
+        {
+          "ms": 4522,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4522,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-53fcac8b"
+        },
+        {
+          "ms": 6571,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6571,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-78d80ca6",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 2818,
+      "wall_ms": null,
+      "resume_ms": 5854,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 6998,
+            "total_tokens": 7058
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 7091,
+            "total_tokens": 7144
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 75,
+            "prompt_tokens": 7215,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6784
+            },
+            "total_tokens": 7290
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7383,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6784
+            },
+            "total_tokens": 7434
+          }
+        }
+      ],
+      "batch": "off5"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 1898,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 1898,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-dd3d85f2"
+        },
+        {
+          "ms": 3784,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 3784,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-c8fc3e45",
+          "linked": true
+        },
+        {
+          "ms": 7514,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7514,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-789317aa",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3961,
+      "wall_ms": null,
+      "resume_ms": 5730,
+      "provider_calls": [
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 6998,
+            "total_tokens": 7058
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 7130,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6784
+            },
+            "total_tokens": 7189
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 10917,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6784
+            },
+            "total_tokens": 10976
+          }
+        },
+        {
+          "tools": [
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 27,
+            "prompt_tokens": 11064,
+            "total_tokens": 11091
+          }
+        }
+      ],
+      "batch": "off6"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2624,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4564,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4564,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-2325d100"
+        },
+        {
+          "ms": 6408,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6408,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-2325d100"
+        },
+        {
+          "ms": 8304,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8304,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-3ee7f18f",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 4631,
+      "wall_ms": null,
+      "resume_ms": 6438,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7040,
+            "total_tokens": 7052
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 104,
+            "prompt_tokens": 7091,
+            "total_tokens": 7195
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 7250,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7302
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 58,
+            "prompt_tokens": 7373,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7431
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 7514,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7540
+          }
+        }
+      ],
+      "batch": "safe1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3679,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 6913,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6913,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-e1dd71af"
+        },
+        {
+          "ms": 6919,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6919,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-dd52edd8",
+          "linked": false
+        },
+        {
+          "ms": 9625,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9625,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-dd52edd8"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 7086,
+      "wall_ms": null,
+      "resume_ms": 4957,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7036,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7087
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 151,
+            "prompt_tokens": 7132,
+            "total_tokens": 7283
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 106,
+            "prompt_tokens": 7388,
+            "total_tokens": 7494
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 7612,
+            "total_tokens": 7645
+          }
+        }
+      ],
+      "batch": "safe2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3151,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4843,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4843,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-084ec4c5"
+        },
+        {
+          "ms": 7169,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7169,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-084ec4c5"
+        },
+        {
+          "ms": 9245,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9246,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-ec056723",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 4903,
+      "wall_ms": null,
+      "resume_ms": 6212,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 46,
+            "prompt_tokens": 7038,
+            "total_tokens": 7084
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 63,
+            "prompt_tokens": 7129,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7192
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 46,
+            "prompt_tokens": 7224,
+            "total_tokens": 7270
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 79,
+            "prompt_tokens": 7350,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7429
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 40,
+            "prompt_tokens": 7518,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 7008
+            },
+            "total_tokens": 7558
+          }
+        }
+      ],
+      "batch": "safe3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2185,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4985,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4985,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-869faa4e"
+        },
+        {
+          "ms": 4992,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4993,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-34eee52e",
+          "linked": false
+        },
+        {
+          "ms": 7749,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7749,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-34eee52e"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 5176,
+      "wall_ms": null,
+      "resume_ms": 5112,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 7040,
+            "total_tokens": 7084
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 126,
+            "prompt_tokens": 7129,
+            "total_tokens": 7255
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 87,
+            "prompt_tokens": 7349,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7436
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 7522,
+            "total_tokens": 7570
+          }
+        }
+      ],
+      "batch": "safe4"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "email"
+      ],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2460,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4223,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4223,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-5db4a970"
+        },
+        {
+          "ms": 5974,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5974,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-5db4a970"
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 4281,
+      "wall_ms": null,
+      "resume_ms": 3611,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 40,
+            "prompt_tokens": 7040,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7080
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 50,
+            "prompt_tokens": 7125,
+            "total_tokens": 7175
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 45,
+            "prompt_tokens": 7207,
+            "total_tokens": 7252
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 20,
+            "prompt_tokens": 7324,
+            "total_tokens": 7344
+          }
+        }
+      ],
+      "batch": "safe5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 5227,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 7982,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7982,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f1d051cd"
+        },
+        {
+          "ms": 9486,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9486,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-6ae5211f",
+          "linked": true
+        },
+        {
+          "ms": 11739,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 11739,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-6ae5211f"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "codex",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 9674,
+      "wall_ms": null,
+      "resume_ms": 4598,
+      "provider_calls": [
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 7038,
+            "total_tokens": 7050
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 7089,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7140
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 7210,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7259
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 76,
+            "prompt_tokens": 7285,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7361
+          }
+        },
+        {
+          "tools": [
+            "check_status",
+            "open_ticket",
+            "send_update"
+          ],
+          "model": "moonshotai.kimi-k2.5",
+          "usage": {
+            "completion_tokens": 75,
+            "prompt_tokens": 7448,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 6848
+            },
+            "total_tokens": 7523
+          }
+        }
+      ],
+      "batch": "safe6"
+    }
+  ]
+}

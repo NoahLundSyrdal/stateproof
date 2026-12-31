@@ -1,0 +1,66 @@
+name: StateProof recovery check
+description: Run all five crash recovery scenarios for one explicitly selected adapter.
+inputs:
+  adapter:
+    description: Name registered by a built-in or installed StateProof adapter.
+    required: true
+outputs:
+  report-dir:
+    description: Runner-local directory containing matrix.json and matrix.md after a scored run.
+    value: ${{ steps.check.outputs.report-dir }}
+runs:
+  using: composite
+  steps:
+    - name: Install the selected revision of StateProof
+      shell: bash
+      env:
+        ADAPTER: ${{ inputs.adapter }}
+      run: |
+        set -euo pipefail
+        if [[ ! "$ADAPTER" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ || "$ADAPTER" == all ]]; then
+          echo '::error::Select a single adapter by name.'
+          exit 2
+        fi
+        cd "$GITHUB_ACTION_PATH"
+        python -I -m pip install --disable-pip-version-check .
+        python -I -m pip check
+    - name: Check recovery and summarize the evidence
+      id: check
+      shell: bash
+      env:
+        ADAPTER: ${{ inputs.adapter }}
+      run: |
+        set -euo pipefail
+        cd "$GITHUB_ACTION_PATH"
+        report=$(mktemp -d "$RUNNER_TEMP/stateproof.XXXXXXXX")
+        printf 'report-dir=%s\n' "$report" >> "$GITHUB_OUTPUT"
+        python - "$ADAPTER" "$report" <<'PY'
+        import json
+        import os
+        from collections import Counter
+        from pathlib import Path
+        import sys
+
+        from stateproof_kit.cli import main
+        from stateproof_kit.verifier import SCENARIOS
+
+        adapter, report = sys.argv[1:]
+        status = main(["run", "--adapters", adapter, "--scenarios", "all", "--out", report])
+        rows = json.loads((Path(report) / "matrix.json").read_text())["results"]
+        expected = {sid.value: Counter(p.value for p in spec.properties) for sid, spec in SCENARIOS.items()}
+        if Counter(row["scenario_id"] for row in rows) != Counter(expected.keys()):
+            raise SystemExit("Incomplete or duplicate scenario results")
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+            print(f"### StateProof · `{adapter}`\n", file=summary)
+            print("| Scenario | Passed / required | Result |\n|---|---|---|", file=summary)
+            for row in rows:
+                sid = row["scenario_id"]
+                passed = Counter(c["property_id"] for c in row["checks"] if c["passed"] is True)
+                ok = (row["adapter"] == adapter and row["error"] is None and row["passed"] is True
+                      and len(row["checks"]) == sum(expected[sid].values()) and passed == expected[sid])
+                label = "PASS" if ok else "ERROR" if row["error"] else "FAIL"
+                print(f"| {sid} | {sum(passed.values())} / {sum(expected[sid].values())} | {label} |", file=summary)
+                if not ok:
+                    status = 1
+        raise SystemExit(status)
+        PY

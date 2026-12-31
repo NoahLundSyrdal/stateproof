@@ -1,0 +1,102 @@
+{
+  "agent": "opencode",
+  "version": "1.19.6",
+  "rows": [
+    {
+      "repeat": 1,
+      "case": "plain",
+      "session": "ses_d3fa28bd7ffeUtNA7JjQG5NFFm",
+      "source": "colour = \"blue\"",
+      "output": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "literal",
+      "session": "ses_d3fa27bb8ffeZVoa3Y24imrSYW",
+      "source": "marker = \"<!-- next-release -->\"",
+      "output": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "body",
+      "session": "ses_d3fa26f66ffesHdPaGQGj2OOTA",
+      "source": "    amount = price + 1\n    return amount",
+      "output": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "emoji",
+      "session": "ses_d3fa26260ffeLUtEVLoH7FMuIy",
+      "source": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "newline",
+      "session": "ses_d3fa24f79ffe66ZqGpvNk5Huh2",
+      "source": "alpha\n",
+      "output": "alpha\n",
+      "replayed": [
+        "alpha\n"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "markdown",
+      "session": "ses_d3fa2406cffeBvX4SQyKTgqBPK",
+      "source": "One  \nTwo\n",
+      "output": "One  \nTwo\n",
+      "replayed": [
+        "One  \nTwo\n"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "prefix",
+      "session": "ses_d3fa230a2ffea5QJCueLkNyRnb",
+      "source": "Hello, ",
+      "output": "Hello, ",
+      "replayed": [
+        "Hello, "
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "crlf",
+      "session": "ses_d3fa2220dffeXelQMfcbrzO11j",
+      "source": "alpha\r\nbeta",
+      "output": "alpha\r\nbeta",
+      "replayed": [
+        "alpha\r\nbeta"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

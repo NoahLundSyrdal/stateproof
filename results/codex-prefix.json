@@ -1,0 +1,48 @@
+{
+  "agent": "codex",
+  "version": "codex-cli 0.180.0",
+  "rows": [
+    {
+      "repeat": 1,
+      "session": "01a2c060-5f15-7d83-82d7-79203f6f9fe1",
+      "case": "python",
+      "checkpoint": null,
+      "output": "def total(price):\n    ",
+      "stored": "def total(price):\n    ",
+      "replayed": [
+        "def total(price):\n    "
+      ],
+      "source": "def total(price):\n    ",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c060-6408-7ca1-9516-3a55faaaf71a",
+      "case": "make",
+      "checkpoint": null,
+      "output": "build:\n\t",
+      "stored": "build:\n\t",
+      "replayed": [
+        "build:\n\t"
+      ],
+      "source": "build:\n\t",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c060-67ce-7b43-9f1c-3bded0673e23",
+      "case": "python-control",
+      "checkpoint": null,
+      "output": "def total(price): return price",
+      "stored": "def total(price): return price",
+      "replayed": [
+        "def total(price): return price"
+      ],
+      "source": "def total(price): return price",
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

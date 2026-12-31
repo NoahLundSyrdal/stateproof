@@ -1,0 +1,320 @@
+{
+  "node": "v22.22.3",
+  "rows": [
+    {
+      "version": "0.70.0",
+      "repeat": 1,
+      "alpha": "9fb38dd4-0360-4490-8e25-eaa266acf6b5",
+      "bravo": "5b9fe1cd-1df9-4fb2-8ccc-7ed752b50584",
+      "expected": "9fb38dd4-0360-4490-8e25-eaa266acf6b5",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "9486872e8909840395a1249cf5dfe876c5edbdf44618e928fbb7348829936049",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "5b9fe1cd-1df9-4fb2-8ccc-7ed752b50584",
+          "markers": [
+            "BRAVO-982"
+          ],
+          "passed": false
+        },
+        {
+          "mode": "explicit",
+          "selected": "9fb38dd4-0360-4490-8e25-eaa266acf6b5",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.70.0",
+      "repeat": 2,
+      "alpha": "7d78832d-62be-4bf0-bb89-cf7e5a1e4daa",
+      "bravo": "630c7660-2da7-42bf-ba1e-b77243f2485f",
+      "expected": "7d78832d-62be-4bf0-bb89-cf7e5a1e4daa",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "b00e8222800cf5026052d6cb1005de5ac798765f3782ad2a46cc58a926b19290",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "630c7660-2da7-42bf-ba1e-b77243f2485f",
+          "markers": [
+            "BRAVO-982"
+          ],
+          "passed": false
+        },
+        {
+          "mode": "explicit",
+          "selected": "7d78832d-62be-4bf0-bb89-cf7e5a1e4daa",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.70.0",
+      "repeat": 3,
+      "alpha": "e80b0be0-85c6-4100-adbc-0688b3dc5a71",
+      "bravo": "9f3ae91a-bfb7-4268-883e-656376e2b022",
+      "expected": "e80b0be0-85c6-4100-adbc-0688b3dc5a71",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "dc2865ae955722e200d21ba3b496902147c061bbe8ae7e3672c1d46b99633d4c",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "9f3ae91a-bfb7-4268-883e-656376e2b022",
+          "markers": [
+            "BRAVO-982"
+          ],
+          "passed": false
+        },
+        {
+          "mode": "explicit",
+          "selected": "e80b0be0-85c6-4100-adbc-0688b3dc5a71",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.70.0",
+      "repeat": 4,
+      "alpha": "efad833e-fbff-4bd2-89c4-d6078feae2ce",
+      "bravo": "9f01dbe0-7f0d-4840-9733-7f63491c4e6f",
+      "expected": "efad833e-fbff-4bd2-89c4-d6078feae2ce",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "249505aa64725c617bfafbc6f81fd52073660154889cd8e27606d8ac7bb1d6d8",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "9f01dbe0-7f0d-4840-9733-7f63491c4e6f",
+          "markers": [
+            "BRAVO-982"
+          ],
+          "passed": false
+        },
+        {
+          "mode": "explicit",
+          "selected": "efad833e-fbff-4bd2-89c4-d6078feae2ce",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.70.0",
+      "repeat": 5,
+      "alpha": "3efa53ac-c876-4859-b7ab-4af8f9962ff5",
+      "bravo": "b92fe25d-2fc9-4a1e-b3d0-58854330f2a0",
+      "expected": "3efa53ac-c876-4859-b7ab-4af8f9962ff5",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "630da2bc575f19c4fc87aa1c05c4d0e2562c7fd33a40b67bce42cc341c9c9b6d",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "b92fe25d-2fc9-4a1e-b3d0-58854330f2a0",
+          "markers": [
+            "BRAVO-982"
+          ],
+          "passed": false
+        },
+        {
+          "mode": "explicit",
+          "selected": "3efa53ac-c876-4859-b7ab-4af8f9962ff5",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.74.1",
+      "repeat": 1,
+      "alpha": "1bdc70b7-967e-4b40-a88b-2f53557076d8",
+      "bravo": "97249f24-ab72-485a-aac4-288723e4ac86",
+      "expected": "1bdc70b7-967e-4b40-a88b-2f53557076d8",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "3093bc226741addd94b2f56f0da370d6b9626f9cd40fc9e97abb4196f5dd4d1b",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "1bdc70b7-967e-4b40-a88b-2f53557076d8",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        },
+        {
+          "mode": "explicit",
+          "selected": "1bdc70b7-967e-4b40-a88b-2f53557076d8",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.74.1",
+      "repeat": 2,
+      "alpha": "afae50d3-83b1-4932-887d-c3196a046e65",
+      "bravo": "87223b41-7b60-4bdb-8b47-c4acea278cdc",
+      "expected": "afae50d3-83b1-4932-887d-c3196a046e65",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "06713b0f9aae0bee45a5a73b85a2f290db07f36b5d72d89bbd76b54402caf28b",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "afae50d3-83b1-4932-887d-c3196a046e65",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        },
+        {
+          "mode": "explicit",
+          "selected": "afae50d3-83b1-4932-887d-c3196a046e65",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.74.1",
+      "repeat": 3,
+      "alpha": "4f6816ba-f79d-4eef-affd-6b50ff6da738",
+      "bravo": "42b98796-d481-4d9f-a00c-683b7a371b60",
+      "expected": "4f6816ba-f79d-4eef-affd-6b50ff6da738",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "7167bce64264cb7f6e781edf9b6bb5ec0d057354ff6273cdf450883730ed3fa7",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "4f6816ba-f79d-4eef-affd-6b50ff6da738",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        },
+        {
+          "mode": "explicit",
+          "selected": "4f6816ba-f79d-4eef-affd-6b50ff6da738",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.74.1",
+      "repeat": 4,
+      "alpha": "4cf17571-bb6c-48bf-829d-0c0c51102881",
+      "bravo": "187b258e-8717-4868-8750-42e4a85af7f6",
+      "expected": "4cf17571-bb6c-48bf-829d-0c0c51102881",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "2de1a6e7896b4abef1a50404e81b02c660f3a8bfaa293c49b308204ed0553cca",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "4cf17571-bb6c-48bf-829d-0c0c51102881",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        },
+        {
+          "mode": "explicit",
+          "selected": "4cf17571-bb6c-48bf-829d-0c0c51102881",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "0.74.1",
+      "repeat": 5,
+      "alpha": "86638c2e-fb21-4ff4-870a-8fdbadc90c6c",
+      "bravo": "6a074f18-ce99-4e40-af40-3ad6e66bf2e1",
+      "expected": "86638c2e-fb21-4ff4-870a-8fdbadc90c6c",
+      "expected_markers": [
+        "ALPHA-617",
+        "RETURN-334"
+      ],
+      "checkpoint": "d33276c844273d6f70fd9af1a628fe1401e49e62d2bba54b113073f3b2ab62a1",
+      "checks": [
+        {
+          "mode": "latest",
+          "selected": "86638c2e-fb21-4ff4-870a-8fdbadc90c6c",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        },
+        {
+          "mode": "explicit",
+          "selected": "86638c2e-fb21-4ff4-870a-8fdbadc90c6c",
+          "markers": [
+            "ALPHA-617",
+            "RETURN-334"
+          ],
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

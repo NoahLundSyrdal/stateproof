@@ -1,0 +1,740 @@
+{
+  "version": "codex-cli 0.180.0",
+  "rows": [
+    {
+      "repeat": 1,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_0d12a34056ef42b9ba151844ef38e003",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_1853e6a31e8f48a2b5532feb3d9c7db5"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_ae66f6c1-c384-5881-89a4-7b0a9b4f88e9",
+          "call_id": "call_0d12a34056ef42b9ba151844ef38e003",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-f4db-72c0-a0a3-6813d47198bc",
+      "call": "call_0d12a34056ef42b9ba151844ef38e003",
+      "receipts": [
+        "note_1853e6a31e8f48a2b5532feb3d9c7db5"
+      ],
+      "after": [
+        "note_1853e6a31e8f48a2b5532feb3d9c7db5"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 2,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_03a16934e0b247eab85b7be4ee677c0a",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_461a6861ee154eb3a3bea258e0a643f1"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_c6c79981-3fc8-51dc-8552-d25e4db96177",
+          "call_id": "call_03a16934e0b247eab85b7be4ee677c0a",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-f80d-77f3-bfd3-ef6e2374f055",
+      "call": "call_03a16934e0b247eab85b7be4ee677c0a",
+      "receipts": [
+        "note_461a6861ee154eb3a3bea258e0a643f1"
+      ],
+      "after": [
+        "note_461a6861ee154eb3a3bea258e0a643f1"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 3,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_e33302574ac545ae995e34617cfe8180",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_be48bc5f13f1443da7c7ce3cb44b4691"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_ec5b0abf-1247-5c46-ab0c-fb679b7d40f8",
+          "call_id": "call_e33302574ac545ae995e34617cfe8180",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-fae6-7250-833d-cad6673c6364",
+      "call": "call_e33302574ac545ae995e34617cfe8180",
+      "receipts": [
+        "note_be48bc5f13f1443da7c7ce3cb44b4691"
+      ],
+      "after": [
+        "note_be48bc5f13f1443da7c7ce3cb44b4691"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 4,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_6400392613114e558ec8a503b1136bb9",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_43db8c5958c04e8fbc53ee33911ef8ee"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_ee83110f-ce94-5794-82d2-6210c4c73717",
+          "call_id": "call_6400392613114e558ec8a503b1136bb9",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-fda2-74b3-bd2d-56331a51f78c",
+      "call": "call_6400392613114e558ec8a503b1136bb9",
+      "receipts": [
+        "note_43db8c5958c04e8fbc53ee33911ef8ee"
+      ],
+      "after": [
+        "note_43db8c5958c04e8fbc53ee33911ef8ee"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 5,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_899cc558536045eb93edfeb9f9d31ec2",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_a4075042926d4321af187c33e518ac19"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_697db2d4-1dfb-5181-aeda-b3f13ab2ec62",
+          "call_id": "call_899cc558536045eb93edfeb9f9d31ec2",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c080-004b-7440-b9d7-edc48cd56c37",
+      "call": "call_899cc558536045eb93edfeb9f9d31ec2",
+      "receipts": [
+        "note_a4075042926d4321af187c33e518ac19"
+      ],
+      "after": [
+        "note_a4075042926d4321af187c33e518ac19"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 1,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_805c017e2ad841a793ccad8147310f87",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        },
+        {
+          "kind": "response_item",
+          "type": "function_call_output",
+          "call": "call_805c017e2ad841a793ccad8147310f87",
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "received",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_3b3e06ebbfed401ba636097322cc8a4c"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_01a2c080-025c-7ba2-94bc-2f79a94cf470",
+          "call_id": "call_805c017e2ad841a793ccad8147310f87",
+          "output": [
+            {
+              "type": "input_text",
+              "text": "Wall time: 0.0009 seconds\nOutput:"
+            },
+            {
+              "type": "input_text",
+              "text": "note_3b3e06ebbfed401ba636097322cc8a4c"
+            }
+          ]
+        }
+      ],
+      "session": "01a2c080-0206-7b91-8586-4cee0176abd3",
+      "call": "call_805c017e2ad841a793ccad8147310f87",
+      "receipts": [
+        "note_3b3e06ebbfed401ba636097322cc8a4c"
+      ],
+      "after": [
+        "note_3b3e06ebbfed401ba636097322cc8a4c"
+      ],
+      "exit": -9,
+      "requests": 2,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": true
+    },
+    {
+      "repeat": 2,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_9941f69007564e23b880402d0922070f",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        },
+        {
+          "kind": "response_item",
+          "type": "function_call_output",
+          "call": "call_9941f69007564e23b880402d0922070f",
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "received",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_aa72f1a6814547759e65629ec1e5b30a"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_01a2c080-0411-7de1-9448-3fdd5a56d9f7",
+          "call_id": "call_9941f69007564e23b880402d0922070f",
+          "output": [
+            {
+              "type": "input_text",
+              "text": "Wall time: 0.0009 seconds\nOutput:"
+            },
+            {
+              "type": "input_text",
+              "text": "note_aa72f1a6814547759e65629ec1e5b30a"
+            }
+          ]
+        }
+      ],
+      "session": "01a2c080-03ca-7893-898a-6e83d63ab1d5",
+      "call": "call_9941f69007564e23b880402d0922070f",
+      "receipts": [
+        "note_aa72f1a6814547759e65629ec1e5b30a"
+      ],
+      "after": [
+        "note_aa72f1a6814547759e65629ec1e5b30a"
+      ],
+      "exit": -9,
+      "requests": 2,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": true
+    },
+    {
+      "repeat": 3,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_905a7bdafdbd475c9df686eb95186973",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        },
+        {
+          "kind": "response_item",
+          "type": "function_call_output",
+          "call": "call_905a7bdafdbd475c9df686eb95186973",
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "received",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_fbdfcde893de43b4991944a055e12776"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_01a2c080-05ca-7273-8b7b-0ff17aed254c",
+          "call_id": "call_905a7bdafdbd475c9df686eb95186973",
+          "output": [
+            {
+              "type": "input_text",
+              "text": "Wall time: 0.0010 seconds\nOutput:"
+            },
+            {
+              "type": "input_text",
+              "text": "note_fbdfcde893de43b4991944a055e12776"
+            }
+          ]
+        }
+      ],
+      "session": "01a2c080-0588-7e93-bae3-a9bf30a186e2",
+      "call": "call_905a7bdafdbd475c9df686eb95186973",
+      "receipts": [
+        "note_fbdfcde893de43b4991944a055e12776"
+      ],
+      "after": [
+        "note_fbdfcde893de43b4991944a055e12776"
+      ],
+      "exit": -9,
+      "requests": 2,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": true
+    },
+    {
+      "repeat": 4,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_8d09b142fb4348889a19d3f1503c0733",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        },
+        {
+          "kind": "response_item",
+          "type": "function_call_output",
+          "call": "call_8d09b142fb4348889a19d3f1503c0733",
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "received",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_fa4f861b79434d8590d21dbf3ce5fda6"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_01a2c080-07a5-7153-b049-032e6cddf4b8",
+          "call_id": "call_8d09b142fb4348889a19d3f1503c0733",
+          "output": [
+            {
+              "type": "input_text",
+              "text": "Wall time: 0.0009 seconds\nOutput:"
+            },
+            {
+              "type": "input_text",
+              "text": "note_fa4f861b79434d8590d21dbf3ce5fda6"
+            }
+          ]
+        }
+      ],
+      "session": "01a2c080-0760-7e51-b671-11c89c27c167",
+      "call": "call_8d09b142fb4348889a19d3f1503c0733",
+      "receipts": [
+        "note_fa4f861b79434d8590d21dbf3ce5fda6"
+      ],
+      "after": [
+        "note_fa4f861b79434d8590d21dbf3ce5fda6"
+      ],
+      "exit": -9,
+      "requests": 2,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": true
+    },
+    {
+      "repeat": 5,
+      "matching_log_events": [
+        {
+          "kind": "response_item",
+          "type": "function_call",
+          "call": "call_bdab9e6cc47f4e1d905069c16ac8e432",
+          "includes_receipt": false
+        },
+        {
+          "kind": "event_msg",
+          "type": "item_completed",
+          "call": null,
+          "includes_receipt": true
+        },
+        {
+          "kind": "response_item",
+          "type": "function_call_output",
+          "call": "call_bdab9e6cc47f4e1d905069c16ac8e432",
+          "includes_receipt": true
+        }
+      ],
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "received",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_b61f67f934fd49f2919f5771fdd483f9"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_01a2c080-09bf-7931-8e3e-9e20950b3953",
+          "call_id": "call_bdab9e6cc47f4e1d905069c16ac8e432",
+          "output": [
+            {
+              "type": "input_text",
+              "text": "Wall time: 0.0010 seconds\nOutput:"
+            },
+            {
+              "type": "input_text",
+              "text": "note_b61f67f934fd49f2919f5771fdd483f9"
+            }
+          ]
+        }
+      ],
+      "session": "01a2c080-097b-7942-9f19-3aaec77f9762",
+      "call": "call_bdab9e6cc47f4e1d905069c16ac8e432",
+      "receipts": [
+        "note_b61f67f934fd49f2919f5771fdd483f9"
+      ],
+      "after": [
+        "note_b61f67f934fd49f2919f5771fdd483f9"
+      ],
+      "exit": -9,
+      "requests": 2,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": true
+    }
+  ]
+}

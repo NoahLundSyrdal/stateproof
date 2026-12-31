@@ -1,0 +1,102 @@
+{
+  "agent": "openclaw",
+  "version": "OpenClaw 2026.12.22 (4c846a0)",
+  "rows": [
+    {
+      "repeat": 1,
+      "case": "plain",
+      "session": "21cb4751-8307-4519-a87d-eefc2d35595a",
+      "source": "colour = \"blue\"",
+      "output": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "literal",
+      "session": "713a5070-4cd1-41ec-9319-167934901225",
+      "source": "marker = \"<!-- next-release -->\"",
+      "output": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "body",
+      "session": "e798024b-f0d3-450b-a2aa-03e3f1157d26",
+      "source": "    amount = price + 1\n    return amount",
+      "output": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "emoji",
+      "session": "788a909a-1785-4f82-a782-3146707bee64",
+      "source": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "newline",
+      "session": "36887f2a-bfff-4ce0-b705-fb60e7a1acc6",
+      "source": "alpha\n",
+      "output": "alpha",
+      "replayed": [
+        "alpha"
+      ],
+      "output_exact": false,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "markdown",
+      "session": "916d194a-2b25-4cb1-aa1f-ee5f7a456129",
+      "source": "One  \nTwo\n",
+      "output": "One  \nTwo",
+      "replayed": [
+        "One  \nTwo"
+      ],
+      "output_exact": false,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "prefix",
+      "session": "3d586b88-b897-413d-a9b5-4b5b824b6c36",
+      "source": "Hello, ",
+      "output": "Hello,",
+      "replayed": [
+        "Hello,"
+      ],
+      "output_exact": false,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "crlf",
+      "session": "18bd0022-4ede-46e3-a08b-6b5e3f97d8ad",
+      "source": "alpha\r\nbeta",
+      "output": "alpha\r\nbeta",
+      "replayed": [
+        "alpha\r\nbeta"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

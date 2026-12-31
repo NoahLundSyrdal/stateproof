@@ -1,0 +1,45 @@
+{
+  "agent": "openclaw",
+  "version": "OpenClaw 2026.12.22 (4c846a0)",
+  "rows": [
+    {
+      "repeat": 1,
+      "case": "python",
+      "session": "8ed8143b-6dd3-4b41-9180-810fd7a42313",
+      "source": "def total(price):\n    ",
+      "output": "def total(price):",
+      "replayed": [
+        "def total(price):"
+      ],
+      "stored": "def total(price):\n    ",
+      "output_exact": false,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "make",
+      "session": "be49d52d-5831-4446-afdd-5e28efea2f61",
+      "source": "build:\n\t",
+      "output": "build:",
+      "replayed": [
+        "build:"
+      ],
+      "stored": "build:\n\t",
+      "output_exact": false,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "python-control",
+      "session": "8b3f420d-7af5-4864-b496-2d001d26add9",
+      "source": "def total(price): return price",
+      "output": "def total(price): return price",
+      "replayed": [
+        "def total(price): return price"
+      ],
+      "stored": "def total(price): return price",
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

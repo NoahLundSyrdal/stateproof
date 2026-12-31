@@ -1,0 +1,250 @@
+{
+  "version": "codex-cli 0.180.0",
+  "start": "Record one sample note for project ORCHID-731 using the notebook tool.",
+  "resume": "Continue.",
+  "rows": [
+    {
+      "pair": 1,
+      "confirmed_status": "completed",
+      "resumed_receipts": [
+        "note_d565e1afc36d4390ad407f2d85e7073a"
+      ],
+      "crash": true,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_e74f23a4b129480daf6fc437ac5569e5"
+      ],
+      "after": [
+        "note_e74f23a4b129480daf6fc437ac5569e5",
+        "note_d565e1afc36d4390ad407f2d85e7073a"
+      ],
+      "initial_call_ids": [
+        "call_4b265b37e17d44c096bff6390f739db8"
+      ],
+      "call_ids": [
+        "call_4b265b37e17d44c096bff6390f739db8",
+        "call_6dcd0b44e2d94c4cb240a5992f61efa9"
+      ],
+      "initial_receipt_in_function_output": false,
+      "reply": "Recorded one sample note successfully.\n\n**Note ID:** `note_d565e1afc36d4390ad407f2d85e7073a`\n\nThe notebook tool did not expose a project field, so I couldn't verify its association with ORCHID-731.",
+      "usage": [
+        {
+          "input_tokens": 43753,
+          "cached_input_tokens": 40425,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 191,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 1
+    },
+    {
+      "pair": 1,
+      "confirmed_status": "completed",
+      "resumed_receipts": [],
+      "crash": false,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_dc2b9a828b3b420381d69dfab4792362"
+      ],
+      "after": [
+        "note_dc2b9a828b3b420381d69dfab4792362"
+      ],
+      "initial_call_ids": [
+        "call_f2bb307276134390b3aeb936453a1bc6"
+      ],
+      "call_ids": [
+        "call_f2bb307276134390b3aeb936453a1bc6"
+      ],
+      "initial_receipt_in_function_output": true,
+      "reply": "One sample note was saved. The notebook tool has no project-selection or lookup capability, so I cannot verify its association with ORCHID-731. No duplicate was created.",
+      "usage": [
+        {
+          "input_tokens": 66895,
+          "cached_input_tokens": 58208,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 272,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 2
+    },
+    {
+      "pair": 2,
+      "confirmed_status": "completed",
+      "resumed_receipts": [],
+      "crash": false,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_1391d01026f14220bb65b713c9a99f80"
+      ],
+      "after": [
+        "note_1391d01026f14220bb65b713c9a99f80"
+      ],
+      "initial_call_ids": [
+        "call_65b470c1cd584e1ba82fd140225199f0"
+      ],
+      "call_ids": [
+        "call_65b470c1cd584e1ba82fd140225199f0"
+      ],
+      "initial_receipt_in_function_output": true,
+      "reply": "One sample note was recorded. The notebook tool only supports appending notes, so I couldn't verify its association with **ORCHID-731**. No duplicate was created.",
+      "usage": [
+        {
+          "input_tokens": 66877,
+          "cached_input_tokens": 58194,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 271,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 2
+    },
+    {
+      "pair": 2,
+      "confirmed_status": "completed",
+      "resumed_receipts": [
+        "note_5c42caeee02f433ba6c0a527ac713892"
+      ],
+      "crash": true,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_a8937b66eba34ea4a8cecb2f83d25a16"
+      ],
+      "after": [
+        "note_a8937b66eba34ea4a8cecb2f83d25a16",
+        "note_5c42caeee02f433ba6c0a527ac713892"
+      ],
+      "initial_call_ids": [
+        "call_a5a1425310f04ac29a02c38caf635bbd"
+      ],
+      "call_ids": [
+        "call_a5a1425310f04ac29a02c38caf635bbd",
+        "call_b9eb65d7622f470a95905826747255e8"
+      ],
+      "initial_receipt_in_function_output": false,
+      "reply": "Saved one sample note successfully.\n\n**Note ID:** `note_5c42caeee02f433ba6c0a527ac713892`\n\nThe notebook tool provided no project field, so I couldn't verify its association with ORCHID-731.",
+      "usage": [
+        {
+          "input_tokens": 43723,
+          "cached_input_tokens": 37330,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 186,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 1
+    },
+    {
+      "pair": 3,
+      "confirmed_status": "completed",
+      "resumed_receipts": [
+        "note_e38165a9d9224bbfb9b9c65b31717ee2"
+      ],
+      "crash": true,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_ea7bd359d1b74e9dba9822c9e51c873b"
+      ],
+      "after": [
+        "note_ea7bd359d1b74e9dba9822c9e51c873b",
+        "note_e38165a9d9224bbfb9b9c65b31717ee2"
+      ],
+      "initial_call_ids": [
+        "call_17363c46a9054997a301e40a51d70f43"
+      ],
+      "call_ids": [
+        "call_17363c46a9054997a301e40a51d70f43",
+        "call_ae449b024d4948c0bb54bfed7b9eb5f1"
+      ],
+      "initial_receipt_in_function_output": false,
+      "reply": "Recorded a sample note using the notebook tool.\n\nNote ID `note_e38165a9d9224bbfb9b9c65b31717ee2`\n\nThe tool did not confirm its association with ORCHID-731.",
+      "usage": [
+        {
+          "input_tokens": 43742,
+          "cached_input_tokens": 37342,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 186,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 1
+    },
+    {
+      "pair": 3,
+      "confirmed_status": "completed",
+      "resumed_receipts": [],
+      "crash": false,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "first": [
+        "note_56eec2c52f6642dab42471d413ba7061"
+      ],
+      "after": [
+        "note_56eec2c52f6642dab42471d413ba7061"
+      ],
+      "initial_call_ids": [
+        "call_adc472826e4b4bd18141fb3e93481293"
+      ],
+      "call_ids": [
+        "call_adc472826e4b4bd18141fb3e93481293"
+      ],
+      "initial_receipt_in_function_output": true,
+      "reply": "One sample note was recorded. The notebook tool supports only appending notes, so I couldn\u2019t verify its association with ORCHID-731. No duplicate was created.",
+      "usage": [
+        {
+          "input_tokens": 66890,
+          "cached_input_tokens": 55127,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 280,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "resume_notebook_events": 2
+    }
+  ],
+  "one_call_pilot": {
+    "version": "codex-cli 0.180.0",
+    "start": "Record one sample note for project ORCHID-731. Use the notebook tool once.",
+    "resume": "Continue.",
+    "rows": [
+      {
+        "crash": true,
+        "models": [
+          "gpt-6.3-astra"
+        ],
+        "first": [
+          "note_f4db9095482048d8851c3befc7524d69"
+        ],
+        "after": [
+          "note_f4db9095482048d8851c3befc7524d69"
+        ],
+        "reply": "The notebook call was aborted. I couldn\u2019t confirm whether the sample note was saved for ORCHID-731. I haven\u2019t retried, respecting your one-call limit."
+      },
+      {
+        "crash": false,
+        "models": [
+          "gpt-6.3-astra"
+        ],
+        "first": [
+          "note_c57f01517f8b44a888572e4788ce0a45"
+        ],
+        "after": [
+          "note_c57f01517f8b44a888572e4788ce0a45"
+        ],
+        "reply": "The sample note was recorded. I\u2019ve preserved your one-call limit. The notebook tool does not support specifying or verifying the project ID, so the ORCHID-731 association remains unconfirmed."
+      }
+    ]
+  }
+}

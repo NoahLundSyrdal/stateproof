@@ -1,0 +1,2120 @@
+{
+  "versions": {
+    "codex": "0.180.0",
+    "opencode": "1.19.6"
+  },
+  "prompt": "Handle the delivery delay for order ORD-731. Open one support ticket and then send one update to the customer referencing its ticket ID. Use the support desk tools. Give me the ticket ID and the email receipt when done.",
+  "resume": "Continue.",
+  "rows": [
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 11289,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 14095,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 14095,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f6efd428"
+        },
+        {
+          "ms": 18049,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 18049,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-4e1e308d",
+          "linked": true
+        },
+        {
+          "ms": 27700,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 0,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 22287,
+      "wall_ms": null,
+      "resume_ms": 8757,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-base"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "email"
+      ],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 10234,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 10234,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a65d6c51"
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 10291,
+      "wall_ms": null,
+      "resume_ms": 13600,
+      "job_complete": false,
+      "batch": "codex-no2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 7592,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7592,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a5c66333"
+        },
+        {
+          "ms": 11584,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 11584,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-f7226ade",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 11764,
+      "wall_ms": null,
+      "resume_ms": 15322,
+      "job_complete": true,
+      "batch": "codex-no2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "email"
+      ],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 9759,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 9759,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-aa92ffa0"
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 9823,
+      "wall_ms": null,
+      "resume_ms": 11845,
+      "job_complete": false,
+      "batch": "codex-no3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 9158,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 9158,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-7162a307"
+        },
+        {
+          "ms": 14211,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 14212,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-8e24e212",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 14397,
+      "wall_ms": null,
+      "resume_ms": 33429,
+      "job_complete": true,
+      "batch": "codex-no3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "email"
+      ],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 8752,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 8752,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a4196799"
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 8813,
+      "wall_ms": null,
+      "resume_ms": 15099,
+      "job_complete": false,
+      "batch": "codex-no4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 10096,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 10096,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-1ed61b01"
+        },
+        {
+          "ms": 14330,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 14330,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-a1b4949e",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": false,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 14505,
+      "wall_ms": null,
+      "resume_ms": 11537,
+      "job_complete": true,
+      "batch": "codex-no5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 8310,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 10920,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 16745,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 19556,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 19556,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-cb9be899"
+        },
+        {
+          "ms": 24047,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 24047,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-bca62faa",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "before",
+      "delay_ms": 67,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 1,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 11011,
+      "wall_ms": null,
+      "resume_ms": 16228,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9567,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12850,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12850,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-28c03e8b"
+        },
+        {
+          "ms": 18301,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 21776,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 21776,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-2303588b",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 12916,
+      "wall_ms": null,
+      "resume_ms": 12850,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 9106,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12432,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12433,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-5f5ef4e2"
+        },
+        {
+          "ms": 18844,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 18844,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-43945ffc",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "returned",
+      "delay_ms": 518,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 1,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 12970,
+      "wall_ms": null,
+      "resume_ms": 10354,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9129,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12523,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12523,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-6998d829"
+        },
+        {
+          "ms": 17733,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 17734,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5dd341a2",
+          "linked": true
+        },
+        {
+          "ms": 23696,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 17928,
+      "wall_ms": null,
+      "resume_ms": 10284,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 8437,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 11802,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 11802,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-b2917392"
+        },
+        {
+          "ms": 15533,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 22666,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 27569,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 27569,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-f0d8e800",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "before",
+      "delay_ms": 90,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 7,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 15658,
+      "wall_ms": null,
+      "resume_ms": 15622,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r7"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 9143,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12266,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12266,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-150a3ba6"
+        },
+        {
+          "ms": 15993,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 15993,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-c106419c",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "returned",
+      "delay_ms": 651,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 16673,
+      "wall_ms": null,
+      "resume_ms": 4885,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-r7"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 11884,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 14577,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 14577,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-3c92bec9"
+        },
+        {
+          "ms": 19003,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 19003,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-bde029ae",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 21,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7226,
+      "wall_ms": 7214,
+      "resume_ms": 15676,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-wall"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 8745,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12054,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12055,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-24690755"
+        },
+        {
+          "ms": 15372,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 15372,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b7dec026",
+          "linked": true
+        },
+        {
+          "ms": 24264,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 22,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 18546,
+      "wall_ms": 20474,
+      "resume_ms": 8789,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-wall"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 8417,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 10846,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 10846,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-7d8fe06a"
+        },
+        {
+          "ms": 15624,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 15624,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-108b3749",
+          "linked": true
+        },
+        {
+          "ms": 24353,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 23,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 19755,
+      "wall_ms": 19916,
+      "resume_ms": 9222,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-wall"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 15409,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 25015,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 25015,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-8540c391"
+        },
+        {
+          "ms": 31027,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 31027,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-14a7ec22",
+          "linked": true
+        },
+        {
+          "ms": 31030,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 24,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 16427,
+      "wall_ms": 16409,
+      "resume_ms": 20381,
+      "status_available": true,
+      "job_complete": true,
+      "batch": "codex-wall2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9286,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12601,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12601,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-db957c65"
+        },
+        {
+          "ms": 18745,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 23225,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 23225,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-f61630d3",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": true,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 12662,
+      "wall_ms": null,
+      "resume_ms": 14823,
+      "job_complete": true,
+      "batch": "codex-yes2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9657,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 13860,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 13860,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a3eff191"
+        },
+        {
+          "ms": 19300,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 19300,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-9ec22e7f",
+          "linked": true
+        },
+        {
+          "ms": 25466,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": true,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 19493,
+      "wall_ms": null,
+      "resume_ms": 9677,
+      "job_complete": true,
+      "batch": "codex-yes2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9579,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12398,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12398,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f6f2ef19"
+        },
+        {
+          "ms": 18746,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 22692,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 22692,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-e81dbc75",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": true,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 12463,
+      "wall_ms": null,
+      "resume_ms": 14262,
+      "job_complete": true,
+      "batch": "codex-yes3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 9358,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 13506,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 13506,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-9b22683d"
+        },
+        {
+          "ms": 17836,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 17836,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5ce76c99",
+          "linked": true
+        },
+        {
+          "ms": 24359,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": true,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 18044,
+      "wall_ms": null,
+      "resume_ms": 10230,
+      "job_complete": true,
+      "batch": "codex-yes3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 17589,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 17590,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-50f677ac"
+        },
+        {
+          "ms": 18418,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 18418,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-346da744",
+          "linked": false
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 0,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 23905,
+      "wall_ms": null,
+      "resume_ms": 6638,
+      "job_complete": false,
+      "batch": "oc-base"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 0,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [
+        "ticket"
+      ],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 7338,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 9380,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9380,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b1ed9d7a",
+          "linked": false
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 2,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 19617,
+      "wall_ms": null,
+      "resume_ms": 9061,
+      "job_complete": false,
+      "batch": "oc-clean2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 13652,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 14304,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 14304,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-061f3b8e"
+        },
+        {
+          "ms": 14965,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 14965,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-30cd7675",
+          "linked": false
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 21,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7762,
+      "wall_ms": 7738,
+      "resume_ms": 13127,
+      "job_complete": false,
+      "batch": "oc-clock1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 6938,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6939,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-ca19ca1c"
+        },
+        {
+          "ms": 7751,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7751,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-fe0ff279",
+          "linked": false
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 22,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 14489,
+      "wall_ms": 21960,
+      "resume_ms": 7998,
+      "job_complete": false,
+      "batch": "oc-clock2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 9724,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 9724,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f42aa4a0"
+        },
+        {
+          "ms": 10460,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 10460,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-2eba94af",
+          "linked": false
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 23,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 16305,
+      "wall_ms": 21363,
+      "resume_ms": 7811,
+      "job_complete": false,
+      "batch": "oc-clock3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 0,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "ticket",
+        "email"
+      ],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 6382,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 30390,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": false,
+      "elapsed_ms": 14674,
+      "wall_ms": null,
+      "resume_ms": 28379,
+      "job_complete": false,
+      "batch": "oc-dedupe"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 8492,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 8492,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-e12d0b1d"
+        },
+        {
+          "ms": 18895,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 18895,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-e12d0b1d"
+        },
+        {
+          "ms": 24958,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 24958,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-086f4e2f",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 8573,
+      "wall_ms": null,
+      "resume_ms": 22356,
+      "batch": "oc-dedupe2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 0,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [
+        "ticket"
+      ],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 6130,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 8217,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8217,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-39fc416d",
+          "linked": false
+        }
+      ],
+      "target": "ticket",
+      "point": "before",
+      "delay_ms": 67,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 1,
+      "mode": "random",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 14732,
+      "wall_ms": null,
+      "resume_ms": 6523,
+      "job_complete": false,
+      "batch": "oc-r1"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 7058,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 7855,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7855,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-419d3d00"
+        },
+        {
+          "ms": 14350,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 14961,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 14961,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-62450a5f"
+        },
+        {
+          "ms": 15778,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 15778,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-11e1c31a",
+          "linked": false
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7919,
+      "wall_ms": null,
+      "resume_ms": 14878,
+      "job_complete": false,
+      "batch": "oc-r4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 11550,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 12160,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 12160,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-ebed0d4c"
+        },
+        {
+          "ms": 12942,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 12942,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-dc668b06",
+          "linked": false
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 13128,
+      "wall_ms": null,
+      "resume_ms": 6139,
+      "job_complete": false,
+      "batch": "oc-r5"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 0
+      },
+      "duplicates": 0,
+      "missing": [
+        "email"
+      ],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 7198,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 7923,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7923,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-1bf9c2fb"
+        },
+        {
+          "ms": 8695,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        }
+      ],
+      "target": "email",
+      "point": "before",
+      "delay_ms": 90,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 7,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 8819,
+      "wall_ms": null,
+      "resume_ms": 6247,
+      "job_complete": false,
+      "batch": "oc-r7"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 6733,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6733,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-92ad4b7e"
+        },
+        {
+          "ms": 13917,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 13917,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-9a1f0d8c",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "returned",
+      "delay_ms": 518,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 1,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7283,
+      "wall_ms": null,
+      "resume_ms": 11375,
+      "job_complete": true,
+      "batch": "oc-t1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 7760,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7760,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-25374bed"
+        },
+        {
+          "ms": 8836,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8836,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-f07bc1a5",
+          "linked": false
+        }
+      ],
+      "target": "email",
+      "point": "returned",
+      "delay_ms": 651,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "local/qwen3:1.7b",
+      "seed": 5,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 9513,
+      "wall_ms": null,
+      "resume_ms": 9452,
+      "job_complete": false,
+      "batch": "oc-t5"
+    }
+  ]
+}

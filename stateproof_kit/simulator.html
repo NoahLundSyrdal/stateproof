@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Crash simulator · StateProof</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5f0;--ink:#14242b;--dim:#535f64;--line:#d7dbd6;--fire:#ff7347;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,header,footer{width:min(1080px,92%);margin:auto}
+header,footer,.brand,.right,.status,.controls,button,.method,.stat,.receipt-count,.buttons{display:flex;align-items:center}
+header,footer,.stat,.method,.controls{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:21px 0}
+.brand{gap:10px;font-weight:700;letter-spacing:-.7px;font-size:21px}
+.brand svg{width:30px;height:32px}
+.brand span{margin-left:8px;padding-left:17px;border-left:1px solid #c5cac8;color:var(--dim);font-size:14px;letter-spacing:0;font-weight:500}
+.right{gap:23px}
+.status,.kicker,.flag,.endpoint,.ticket-label,.receipt-count,.step,.tag{font:600 11px/1.35 var(--mono);letter-spacing:1.15px;text-transform:uppercase}
+.status{gap:7px;color:#485b58}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#008467}
+button,summary{cursor:pointer}
+button{font-family:inherit;font-size:15px;font-weight:600;line-height:1.2;gap:9px;justify-content:center;border:1px solid transparent;border-radius:7px;min-height:46px;padding:12px 18px;transition:background .15s}
+button svg{width:18px;height:18px;flex-shrink:0}
+button:focus-visible,summary:focus-visible{outline:3px solid #008dc3;outline-offset:4px}
+.reset{background:transparent;color:var(--ink);font-size:14px;min-height:40px;padding:0 11px;border-color:#c7ceca}
+.reset:hover{background:#e7e9e3}
+.intro{margin:32px 0 26px}
+h1,h2,p{margin:0}
+h1{font:normal clamp(40px,5.2vw,68px)/1.09 Georgia,"Times New Roman",serif;letter-spacing:-.047em}
+h1 em{color:#455d64}
+.intro p{margin-top:10px;color:var(--dim);font-size:17px}
+.console{background:#12262e;color:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 12px #14242b0d}
+.diagram{display:grid;grid-template-columns:220px 1fr;align-items:center;gap:clamp(30px,5vw,78px);padding:32px 42px;min-height:198px;background-image:radial-gradient(#ffffff13 1px,transparent 1px);background-size:15px 15px}
+.ticket{background:#fffdf4;color:var(--ink);padding:14px 18px 15px;position:relative;transform:rotate(-3deg);box-shadow:1px 4px 4px #0003;isolation:isolate;border-radius:3px}
+.ticket:before,.ticket:after{position:absolute;content:"";inset:auto 0 -5px;height:6px;background:linear-gradient(135deg,#fffdf4 48%,transparent 50%) left top/10px 100%,linear-gradient(-135deg,#fffdf4 48%,transparent 50%) right top/10px 100%}
+.ticket:before{top:-5px;bottom:auto;transform:rotate(180deg)}
+.ticket-label{display:flex;justify-content:space-between;color:#485659}
+.ticket strong{display:block;font:normal 36px/1.32 Georgia,serif;letter-spacing:-1.2px;font-variant-numeric:tabular-nums}
+.barcode{padding-top:10px;border-top:1px dashed #afb5ad;margin-top:4px}
+.barcode:before{display:block;content:"";height:18px;background:repeating-linear-gradient(to right,#24343b 0 2px,transparent 2px 4px,#24343b 4px 5px,transparent 5px 7px,#24343b 7px 11px,transparent 11px 13px,#24343b 13px 14px,transparent 14px 18px,#24343b 18px 21px,transparent 21px 22px)}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);position:relative;min-width:0}
+.node{text-align:center;position:relative;min-width:0}
+.node:not(.reply):before{content:"";position:absolute;top:22px;left:50%;width:100%;height:2px;background:#7ad3b1}
+.node.commit:before{background:repeating-linear-gradient(to right,#70858a 0 6px,transparent 6px 11px)}
+.symbol{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;margin:auto;background:#163f40;color:#97edc8;border:1px solid #70cda9;position:relative;box-shadow:0 0 0 7px #12262e}
+.symbol svg{width:23px;height:23px}
+.reply .symbol{background:#1e3640;color:#bccdd1;border-color:#70858a}
+.endpoint{display:block;margin-top:18px;color:#a8bec4}
+.node b{display:block;font-size:15px;line-height:1.3;font-weight:500;margin-top:4px}
+.flag{position:absolute;z-index:1;left:66.666%;top:23px;transform:translate(-50%,-50%);background:#392e2a;border:1px solid #bf6544;border-radius:5px;width:32px;height:32px;display:grid;place-items:center;color:#ff996e;box-shadow:0 0 0 5px #12262e}
+.flag svg{width:16px}
+.controls{border-top:1px solid #36505b;gap:20px;padding:20px 28px;background:#1b333d}
+.kicker{color:#ff9f78;display:block;margin-bottom:5px}
+.prompt{font-size:16px;max-width:525px;line-height:1.44}
+.buttons{gap:10px;flex-shrink:0;flex-wrap:wrap}
+.primary{background:var(--fire);color:#24190f}
+.primary:hover{background:#ff966e}
+.secondary{background:transparent;color:white;border-color:#73898d}
+.secondary:hover{background:#324d57}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.card{background:#fff;border:1px solid var(--line);padding:21px 24px;border-radius:13px;min-width:0}
+.method{gap:10px}
+h2{font-size:19px;line-height:1.2;font-weight:650;letter-spacing:-.45px}
+.tag{color:#4c6069;background:#edf1f1;border-radius:4px;padding:5px 8px;white-space:nowrap;font-size:10px;letter-spacing:.8px}
+.stat{margin:17px 0 14px;gap:10px}
+.total{font:500 clamp(35px,3.7vw,48px)/1.12 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+.receipt-count{color:var(--dim);gap:6px;letter-spacing:.4px;text-transform:none;font-size:12px;white-space:nowrap}
+
+.trail{border-top:1px solid #e4e6e2;padding-top:14px;font:12px/1.5 var(--mono);display:flex;gap:8px;color:#4f5e63;align-items:baseline;overflow-wrap:anywhere}
+.trail .step{font-size:10px;letter-spacing:.4px;white-space:nowrap;color:#6b7678}
+.card p{margin-top:9px;color:var(--dim);font-size:15px;line-height:1.4}
+.bad .tag{background:#ffe6df;color:#9e2c0e}
+.bad .total{color:#b23715}
+.bad{border-color:#e2b2a4}
+.good .tag{background:#def6e9;color:#086440}
+.good .total{color:#006645}
+.good{border-color:#9fccb6}
+footer{flex-wrap:wrap;align-items:baseline;gap:14px;padding:20px 0 25px;color:var(--dim);font-size:13px}
+details{max-width:100%}
+summary{color:#304e59;font-weight:600}
+details p{margin-top:10px;max-width:700px;font-size:15px}
+[hidden]{display:none!important}
+[data-state=crashed] .reply .symbol{color:#ff9266;background:#472e2a;border-color:#e28766}
+[data-state=crashed] .commit:before{background:repeating-linear-gradient(to right,#e28766 0 5px,transparent 5px 11px)}
+.done .reply .symbol{color:#97edc8;border-color:#70cda9;background:#163f40}
+.done .commit:before{background:#7ad3b1}
+.done .flag{display:none}
+.done .kicker{color:#97edc8}
+@keyframes reveal{from{opacity:.45;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){.done .total,[data-state=crashed] .reply .symbol{animation:reveal .3s ease-out}}
+@media(max-width:950px){
+.diagram{grid-template-columns:182px 1fr;gap:30px;padding:26px 27px;min-height:auto}
+.ticket strong{font-size:30px}
+.controls{align-items:flex-start;flex-direction:column;gap:14px}
+.prompt{max-width:none}
+.card{padding:18px}
+.method{align-items:flex-start;flex-wrap:wrap}
+}
+@media(max-width:720px){
+header{padding:12px 0}.brand{font-size:18px;gap:6px}.brand svg{width:24px}.brand span{display:none}.right{gap:10px}.status{font-size:10px;letter-spacing:.5px}
+.intro{margin:19px 0 16px}.intro p{font-size:15px;margin-top:8px}
+h1{font-size:clamp(32px,7vw,44px)}
+.diagram{display:block;padding:17px 10px 18px}
+.ticket{display:flex;justify-content:center;align-items:center;gap:12px;transform:none;margin:0 auto 20px;width:max-content;padding:3px 14px}
+.ticket-label{gap:5px;font-size:10px}.ticket strong{font-size:20px;letter-spacing:-.5px}.barcode{display:none}
+.symbol{width:36px;height:36px;box-shadow:0 0 0 4px #12262e}.symbol svg{width:18px;height:18px}.node:not(.reply):before{top:17px}
+.flag{width:23px;height:23px;top:18px;box-shadow:0 0 0 3px #12262e}.flag svg{width:13px}
+.endpoint{margin-top:10px;font-size:9px;letter-spacing:.65px}.node b{font-size:13px;margin-top:2px}
+.controls{padding:16px;gap:12px}.prompt{font-size:15px}.buttons{width:100%;gap:8px}.buttons button{padding:11px 8px;flex:1 1 auto;font-size:14px;gap:5px}
+.ledger{gap:9px;margin-top:12px}.card{padding:14px 12px}.method,.stat{flex-direction:column;align-items:flex-start;gap:7px}
+h2{font-size:16px}.stat{margin:11px 0}.total{font-size:clamp(25px,7vw,38px);letter-spacing:-1px}.receipt-count{font-size:11px}
+.trail{display:block;font-size:11px;padding-top:10px}.trail .step{display:block;margin-bottom:2px}.card p{font-size:13px}.tag{font-size:9px}.kicker{font-size:10px}
+footer{padding-top:15px;gap:9px}
+}
+@media(max-width:420px){h1 em{display:block}.reset{padding:0 7px;min-height:36px}.node b{font-size:12px}.buttons button{font-size:13px}.card{padding:12px 10px}.buttons .primary svg{display:none}}
+@media(max-width:359px){.status{display:none}.buttons button{font-size:12px}.card h2{font-size:14px}.tag{letter-spacing:.3px}.diagram{padding-inline:4px}.endpoint{font-size:8px}}
+</style>
+</head>
+<body data-state="paused">
+<header>
+  <div class="brand"><svg viewBox="0 0 32 34" fill="none" aria-hidden="true"><path fill="#17313b" d="M16 0 31 5v11c0 9-8 15-15 18C9 31 1 25 1 16V5z"/><path d="m8 16 5 5L24 10" stroke="#ff9065" stroke-width="4"/></svg>StateProof<span>Crash simulator</span></div>
+  <div class="right"><span class="status">Simulation</span><button class="reset" id="reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></svg>Reset</button></div>
+</header>
+<main>
+  <div class="intro">
+    <h1>One invoice. <em>Two ways to retry.</em></h1>
+    <p>Two workers, each in a separate simulation. What if the payment reply never arrives?</p>
+  </div>
+  <section class="console" aria-label="Payment timeline and crash controls">
+    <div class="diagram">
+      <div class="ticket">
+        <div class="ticket-label"><span>Invoice</span><span>#0042</span></div>
+        <strong>$10,000</strong>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+      <div class="flow">
+        <div class="node">
+          <span class="symbol"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M4 17h16M4 12h16M4 7h16M8 4v16M16 4v16" opacity=".25"/><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+          <span class="endpoint">Worker</span><b id="sent">Request sent</b>
+        </div>
+        <div class="node commit">
+          <span class="symbol"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3.4"/><path d="M4 6v12c0 4.5 16 4.5 16 0V6M4 12c0 4.5 16 4.5 16 0"/></svg></span>
+          <span class="endpoint">Service</span><b id="stored">Charge saved</b>
+        </div>
+        <div class="node reply">
+          <span class="symbol"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path id="replyIcon" d="M12 6v6l4 3M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0"/></svg></span>
+          <span class="endpoint">Worker</span><b id="reply">Reply pending</b>
+        </div>
+        <span class="flag" aria-hidden="true"><svg viewBox="0 0 16 20" fill="currentColor"><path d="M10 0 1 12h6l-1 8 9-12H9z"/></svg></span>
+      </div>
+    </div>
+    <div class="controls">
+      <div role="status" aria-live="polite" aria-atomic="true">
+        <span class="kicker" id="phase">Paused before reply</span>
+        <p class="prompt" id="prompt">The service has saved the charge. Crash both workers before they can record the receipt.</p>
+      </div>
+      <div class="buttons">
+        <button class="primary" id="advance"><svg viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path id="actionIcon" d="M12 2 3 12h6l-1 6 9-10h-6z"/></svg><span id="label">Crash workers</span></button>
+        <button class="secondary" id="normal">Run normally</button>
+      </div>
+    </div>
+  </section>
+  <section class="ledger" aria-label="Independent service ledgers">
+    <article class="card">
+      <div class="method"><h2>Naive retry</h2><span class="tag"></span></div>
+      <div class="stat"><strong class="total"></strong><span class="receipt-count"></span></div>
+      <div class="trail"><span class="step"></span> <span class="keys"></span></div>
+      <p></p>
+    </article>
+    <article class="card">
+      <div class="method"><h2>Stable key</h2><span class="tag"></span></div>
+      <div class="stat"><strong class="total"></strong><span class="receipt-count"></span></div>
+      <div class="trail"><span class="step"></span> <span class="keys"></span></div>
+      <p></p>
+    </article>
+  </section>
+</main>
+<footer>
+  <p>Offline simulation · Fictional amounts · No real payments</p>
+  <details>
+    <summary>How does the stable key work?</summary>
+    <p>The worker saves one idempotency key for the intended payment before sending it. The service stores that key and its receipt together. When a retry presents the same key, the service returns the first receipt. A new payment needs a new key.</p>
+    <p>This model assumes the service honors the key and keeps it through the retry window. If it cannot, reconcile the payment against a service ledger before trying again. Restoring a file checkpoint alone cannot prevent a second charge.</p>
+  </details>
+</footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const cards = [...document.querySelectorAll('.card')];
+const invoice = {id:'inv-0042', amount:10000};
+const money = amount => '$' + amount.toLocaleString('en-US');
+const retryIcon = 'M4 10a6 6 0 1 1 1 4M4 4v6h6';
+const bolt = 'M12 2 3 12h6l-1 6 9-10h-6z';
+const clock = 'M12 6v6l4 3M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0';
+const states = {
+  paused:['Paused before reply','The service has saved the charge. Crash both workers before they can record the receipt.','Crash workers',bolt,'Reply pending',clock],
+  crashed:['Workers offline','The charge survived. Neither worker knows it succeeded. Restart them to retry the payment.','Restart & retry','M5 3v14l12-7z','Reply lost','M5 5l14 14M19 5 5 19'],
+  retried:['Recovery complete','The naive retry charged $20,000 in total. The stable key kept the total at $10,000.','Run again',retryIcon,'Reply received','M3 12l6 6L21 6'],
+  normal:['Normal run complete','Both workers recorded their receipts. Each service charged $10,000 once.','Try a crash',retryIcon,'Reply received','M3 12l6 6L21 6']
+};
+let workers;
+function send(worker) {
+  const key = worker.savedKey || 'attempt-' + (worker.keys.length + 1);
+  worker.keys.push(key);
+  // Model the service's atomic lookup and commit before delivering the reply.
+  if (!worker.ledger.has(key)) worker.ledger.set(key, {amount:invoice.amount});
+  worker.inFlight = worker.ledger.get(key);
+}
+function start() {
+  workers = [null,invoice.id].map(savedKey => ({savedKey,keys:[],ledger:new Map()}));
+  workers.forEach(send);
+  render('paused');
+}
+function finish(retry) {
+  for (const worker of workers) {
+    if (retry) send(worker);
+    worker.recorded = worker.inFlight;
+    worker.inFlight = null;
+  }
+  render(retry ? 'retried' : 'normal');
+}
+function render(state) {
+  const [phase,prompt,label,icon,reply,replyIcon] = states[state];
+  const done = state === 'retried' || state === 'normal';
+  document.body.dataset.state = state;
+  document.body.classList.toggle('done',done);
+  byId('reply').textContent = reply;
+  byId('replyIcon').setAttribute('d',replyIcon);
+  byId('sent').textContent = state === 'retried' ? 'Retry sent' : 'Request sent';
+  byId('stored').textContent = state === 'retried' ? 'Retry handled' : 'Charge saved';
+  byId('label').textContent = label;
+  byId('actionIcon').setAttribute('d',icon);
+  byId('normal').hidden = state !== 'paused';
+  cards.forEach((card,i) => {
+    const w = workers[i], count = w.ledger.size;
+    const total = [...w.ledger.values()].reduce((sum,r) => sum + r.amount,0);
+    const duplicate = count > 1;
+    card.className = 'card' + (duplicate ? ' bad' : done ? ' good' : '');
+    card.querySelector('.total').textContent = money(total);
+    card.querySelector('.receipt-count').textContent = count + (count===1 ? ' receipt' : ' receipts');
+    card.querySelector('.tag').textContent = duplicate ? 'Double charge' : done ? 'Charged once' : state==='crashed' ? 'No reply' : 'Pending reply';
+    card.querySelector('.step').textContent = w.keys.length===1 ? 'Key' : 'Keys';
+    card.querySelector('.keys').textContent = w.keys.join(' → ');
+    card.querySelector('p').textContent = state === 'retried'
+      ? (i ? 'The service recognized the key and returned the original receipt.' : 'The new key looked like a new payment. The service charged the invoice again.')
+      : state === 'normal' ? 'The worker received the first receipt. No retry was needed.'
+      : (i ? 'The worker saves one key per invoice and reuses it on every retry.' : 'The worker generates a new key for every attempt, even on the same invoice.');
+  });
+  byId('phase').textContent = phase;
+  byId('prompt').textContent = prompt;
+}
+byId('reset').addEventListener('click', start);
+byId('advance').addEventListener('click', () => {
+  if (document.body.dataset.state === 'paused') {
+    workers.forEach(w => { w.inFlight = null; });
+    render('crashed');
+  } else if (document.body.dataset.state === 'crashed') finish(true);
+  else start();
+});
+byId('normal').addEventListener('click', () => { finish(false); byId('advance').focus(); });
+start();
+</script>
+</body>
+</html>

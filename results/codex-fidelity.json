@@ -1,0 +1,198 @@
+{
+  "agent": "codex",
+  "version": "codex-cli 0.180.0",
+  "rows": [
+    {
+      "repeat": 1,
+      "session": "01a2c053-0593-7c63-865a-9f76f2aa8c9d",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c053-0dd9-7082-92f4-3a4d394bbf22",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c053-1421-7e11-9924-a9ca8431291f",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c053-1ce0-77a1-ab0a-095e36225ae2",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "01a2c053-22b2-7200-ab1d-35daaa6b576c",
+      "case": "plain",
+      "checkpoint": "fd91c897127bdf8e51079c47d486c721a4af58406e336bcafce9319cee7869ab",
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "01a2c053-2882-7112-96f0-0028696c75cb",
+      "case": "literal",
+      "checkpoint": "62bfe20c6215fef685d18b8c0e641c05cb49f1c6821c99793cf9a3c4d97599ec",
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "01a2c053-2e12-7661-869d-2ecfd8061018",
+      "case": "body",
+      "checkpoint": "108e5427d506e20e4ce0ef34e9514fe5703cb23b418432a7998c478f4de3a043",
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "01a2c053-3382-77d3-9128-ec57299d53e1",
+      "case": "emoji",
+      "checkpoint": "120a234229fccbc00a9d28d2ee96d5f76750ee2468dfee968a37b732eade4615",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "session": "01a2c053-3ad2-76d0-a7c1-37bf21279743",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "session": "01a2c053-424f-7562-b2e5-e8c94c786a7c",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "session": "01a2c053-47fe-7d21-8f26-b033fefee0f6",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "session": "01a2c053-5028-7262-b4c2-87dfbafe61a7",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 4,
+      "session": "01a2c053-568a-7ef2-be79-c7d8570c1617",
+      "case": "plain",
+      "checkpoint": "cc9bbf71c2abeca45f23350f2f520360b7a679d5823546e9334720a9c83b9113",
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 4,
+      "session": "01a2c053-5a4f-7a11-bfdf-7cac8bac370c",
+      "case": "literal",
+      "checkpoint": "fe8a72218b2d805f77d511b4424a2af7cbdb140e20f6b21dab4ae1ef49921cf2",
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 4,
+      "session": "01a2c053-60a0-7092-b1f0-718d54de70ca",
+      "case": "body",
+      "checkpoint": "e19efa4d416a6361bb15ef6c63548d34a428d8a38fc3e273733aa284534938cc",
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 4,
+      "session": "01a2c053-6762-7101-9eaa-d4590f718e85",
+      "case": "emoji",
+      "checkpoint": "77ec814de82bd4f02d8b04c31098ea7223469584ee961edd9de7a3c872f200cd",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "passed": true
+    }
+  ]
+}

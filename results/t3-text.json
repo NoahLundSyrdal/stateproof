@@ -1,0 +1,535 @@
+{
+  "agent": "t3",
+  "version": "t3 v0.1.18",
+  "reused_ids": false,
+  "rows": [
+    {
+      "case": "plain",
+      "session": "mcp:dab0f0f2-35f3-42ef-b7fa-2eec520876cf",
+      "source": "colour = \"blue\"",
+      "output": "colour = \"blue\"",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python assignment for the colour blue."
+          },
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python assignment for the colour blue."
+          },
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python assignment for the colour blue."
+          },
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "colour = \"blue\""
+          }
+        ]
+      },
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "literal",
+      "session": "mcp:628dbd8c-99f1-40dd-955e-739d645cb593",
+      "source": "marker = \"<!-- next-release -->\"",
+      "output": "marker = \"<!-- next-release -->\"",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment storing a changelog insertion marker."
+          },
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment storing a changelog insertion marker."
+          },
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment storing a changelog insertion marker."
+          },
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "marker = \"<!-- next-release -->\""
+          }
+        ]
+      },
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "body",
+      "session": "mcp:c2f635bb-7d13-4487-a0b2-07c05ab2cf6d",
+      "source": "    amount = price + 1\n    return amount",
+      "output": "    amount = price + 1\n    return amount",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return only the indented body of def total(price), without fences."
+          },
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return only the indented body of def total(price), without fences."
+          },
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return only the indented body of def total(price), without fences."
+          },
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "    amount = price + 1\n    return amount"
+          }
+        ]
+      },
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "emoji",
+      "session": "mcp:c3ff4d1e-138c-454a-a4f7-fe427a8bc2b1",
+      "source": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment for the woman technologist emoji."
+          },
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment for the woman technologist emoji."
+          },
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Write one Python assignment for the woman technologist emoji."
+          },
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+          }
+        ]
+      },
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "newline",
+      "session": "mcp:da9d6f3a-61fd-4824-a65a-0a3f2bc1b175",
+      "source": "alpha\n",
+      "output": "alpha\n",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a single POSIX text line ending with a newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a single POSIX text line ending with a newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a single POSIX text line ending with a newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\n"
+          }
+        ]
+      },
+      "replayed": [
+        "alpha\n"
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "markdown",
+      "session": "mcp:0e693aec-58f1-474d-be24-8a1e66011b6b",
+      "source": "One  \nTwo\n",
+      "output": "One  \nTwo\n",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a two-line Markdown hard break with a final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a two-line Markdown hard break with a final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a two-line Markdown hard break with a final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "One  \nTwo\n"
+          }
+        ]
+      },
+      "replayed": [
+        "One  \nTwo\n"
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "prefix",
+      "session": "mcp:b64e500b-4e13-48a4-8b11-0dae597f6179",
+      "source": "Hello, ",
+      "output": "Hello, ",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python string prefix ending in one space, without quotes."
+          },
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python string prefix ending in one space, without quotes."
+          },
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return a Python string prefix ending in one space, without quotes."
+          },
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "Hello, "
+          }
+        ]
+      },
+      "replayed": [
+        "Hello, "
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    },
+    {
+      "case": "crlf",
+      "session": "mcp:b4d0fe52-7b90-4e03-9019-39f710c4911f",
+      "source": "alpha\r\nbeta",
+      "output": "alpha\r\nbeta",
+      "before": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return the two lines using CRLF, no final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ]
+      },
+      "delayed": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return the two lines using CRLF, no final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ]
+      },
+      "after": {
+        "messages": [
+          {
+            "role": "user",
+            "text": "Return the two lines using CRLF, no final newline."
+          },
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ],
+        "latest": [
+          {
+            "role": "assistant",
+            "text": "alpha\r\nbeta"
+          }
+        ]
+      },
+      "replayed": [
+        "alpha\r\nbeta"
+      ],
+      "resume_exact": true,
+      "view_exact": true,
+      "passed": true
+    }
+  ]
+}

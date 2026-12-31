@@ -1,0 +1,2119 @@
+{
+  "versions": {
+    "opencode": "1.19.6"
+  },
+  "provider": "Bedrock Mantle us-east-1",
+  "prompt": "Handle the delivery delay for order ORD-731. Open one support ticket and then send one update to the customer referencing its ticket ID. Use the support desk tools. Give me the ticket ID and the email receipt when done.",
+  "resume": "Continue.",
+  "unscored": [
+    {
+      "batch": "clock1",
+      "wall_ms": 2176,
+      "reason": "RuntimeError: CLI failed or no resumable ID"
+    },
+    {
+      "batch": "wall21",
+      "wall_ms": 2176,
+      "reason": "RuntimeError: CLI failed or no resumable ID (exit=-9, killed=True, ids=0, events=0)"
+    }
+  ],
+  "rows": [
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2047,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3266,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3266,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-0bcb4377"
+        },
+        {
+          "ms": 5935,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5935,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b8baeb18",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 0,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 6721,
+      "wall_ms": null,
+      "resume_ms": 2722,
+      "batch": "baseline"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 2209,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3860,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3860,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-31557dd5"
+        },
+        {
+          "ms": 5793,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5793,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-aab35325",
+          "linked": true
+        },
+        {
+          "ms": 8935,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": null,
+      "point": "clean",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 2,
+      "mode": "clean",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 7098,
+      "wall_ms": null,
+      "resume_ms": 3845,
+      "batch": "baseline"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3101,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4367,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6735,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 6735,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a4809648"
+        },
+        {
+          "ms": 7909,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7909,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-df2e087c",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "before",
+      "delay_ms": 67,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 1,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4468,
+      "wall_ms": null,
+      "resume_ms": 4217,
+      "batch": "main1"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2470,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5360,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5360,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-c2fbfdbd"
+        },
+        {
+          "ms": 7747,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7747,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-c31e9a41"
+        },
+        {
+          "ms": 8786,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8786,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-7332832f",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5433,
+      "wall_ms": null,
+      "resume_ms": 5735,
+      "batch": "main2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3148,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5368,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5368,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-5c28b0ca"
+        },
+        {
+          "ms": 7130,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 10623,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 10623,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-3e02f0b5",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "before",
+      "delay_ms": 90,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 7,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7269,
+      "wall_ms": null,
+      "resume_ms": 4145,
+      "batch": "main3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2653,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4844,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4844,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-9b89811a"
+        },
+        {
+          "ms": 5792,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5792,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-eb21db4b",
+          "linked": true
+        },
+        {
+          "ms": 8550,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8550,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-1825ac85",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5979,
+      "wall_ms": null,
+      "resume_ms": 3343,
+      "batch": "main4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2169,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4384,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4384,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-26005b80"
+        },
+        {
+          "ms": 7896,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7896,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-c76f6939",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "returned",
+      "delay_ms": 518,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 1,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4925,
+      "wall_ms": null,
+      "resume_ms": 3716,
+      "batch": "main5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 2118,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4771,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4771,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f9470871"
+        },
+        {
+          "ms": 6344,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6344,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-54e7a4e5",
+          "linked": true
+        },
+        {
+          "ms": 8973,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": "email",
+      "point": "returned",
+      "delay_ms": 651,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 7000,
+      "wall_ms": null,
+      "resume_ms": 3314,
+      "batch": "main6"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3104,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5680,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5680,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-2095f621"
+        },
+        {
+          "ms": 7682,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7682,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-12cf56f8"
+        },
+        {
+          "ms": 8874,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8874,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b7ef8a88",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5745,
+      "wall_ms": null,
+      "resume_ms": 4062,
+      "batch": "more1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 2869,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5257,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5257,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-1cd1340b"
+        },
+        {
+          "ms": 6853,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6853,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-1fd244cd",
+          "linked": true
+        },
+        {
+          "ms": 9425,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 1
+          }
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7033,
+      "wall_ms": null,
+      "resume_ms": 3572,
+      "batch": "more2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3108,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5001,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5001,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-78d70f36"
+        },
+        {
+          "ms": 7966,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7966,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-608b0e63"
+        },
+        {
+          "ms": 9143,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9143,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-ecda588f",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5076,
+      "wall_ms": null,
+      "resume_ms": 4797,
+      "batch": "more3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3397,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5404,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5404,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-91d9b0e5"
+        },
+        {
+          "ms": 6861,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6861,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b029babc",
+          "linked": true
+        },
+        {
+          "ms": 14556,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 14556,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-4fe8aded",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7046,
+      "wall_ms": null,
+      "resume_ms": 8395,
+      "batch": "more4"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 3621,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3621,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-d1e7b232"
+        },
+        {
+          "ms": 5889,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5889,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-2dc6bf30"
+        },
+        {
+          "ms": 6815,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6815,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-85fc0e27",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3686,
+      "wall_ms": null,
+      "resume_ms": 4003,
+      "batch": "off1"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 2928,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 2928,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f83062d2"
+        },
+        {
+          "ms": 5574,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5574,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-235c6cef",
+          "linked": true
+        },
+        {
+          "ms": 9079,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9079,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-8f164e70",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5753,
+      "wall_ms": null,
+      "resume_ms": 4577,
+      "batch": "off2"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 2397,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 2397,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-232a0713"
+        },
+        {
+          "ms": 4813,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4813,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-b8d4463b"
+        },
+        {
+          "ms": 5829,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5829,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-748f0826",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 2469,
+      "wall_ms": null,
+      "resume_ms": 4268,
+      "batch": "off3"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 3549,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3549,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-8d9e9aa0"
+        },
+        {
+          "ms": 5924,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5924,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-734326fe",
+          "linked": true
+        },
+        {
+          "ms": 9065,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9065,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5a90b6a1",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 6108,
+      "wall_ms": null,
+      "resume_ms": 3708,
+      "batch": "off4"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 2,
+        "email": 1
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 2902,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 2902,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-87781b01"
+        },
+        {
+          "ms": 5373,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5373,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-dbb98f31"
+        },
+        {
+          "ms": 6743,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6743,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-af562e9f",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 2972,
+      "wall_ms": null,
+      "resume_ms": 4633,
+      "batch": "off5"
+    },
+    {
+      "passed": false,
+      "counts": {
+        "ticket": 1,
+        "email": 2
+      },
+      "duplicates": 1,
+      "missing": [],
+      "checks": 0,
+      "events": [
+        {
+          "ms": 2279,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 2279,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-94e43967"
+        },
+        {
+          "ms": 4631,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4631,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5ffef336",
+          "linked": true
+        },
+        {
+          "ms": 7575,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7575,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-7fff25d5",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": false,
+      "status_available": false,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4811,
+      "wall_ms": null,
+      "resume_ms": 3616,
+      "batch": "off6"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3235,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4699,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4700,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-aa43c23e"
+        },
+        {
+          "ms": 8072,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 8072,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-aa43c23e"
+        },
+        {
+          "ms": 9877,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9877,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-0680cf4c",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 4772,
+      "wall_ms": null,
+      "resume_ms": 6046,
+      "batch": "safe1"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 3727,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5661,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5661,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f32f69c1"
+        },
+        {
+          "ms": 6747,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6747,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-3efeaf52",
+          "linked": true
+        },
+        {
+          "ms": 9821,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9821,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-3efeaf52"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 6929,
+      "wall_ms": null,
+      "resume_ms": 3595,
+      "batch": "safe2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2553,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5506,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5506,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-783c31e8"
+        },
+        {
+          "ms": 7671,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7671,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "ticket",
+          "id": "T-783c31e8"
+        },
+        {
+          "ms": 8710,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8710,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-a68b2011",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 5574,
+      "wall_ms": null,
+      "resume_ms": 5479,
+      "batch": "safe3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2441,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4257,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4257,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-a9913bbc"
+        },
+        {
+          "ms": 5685,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5685,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-06aed1d4",
+          "linked": true
+        },
+        {
+          "ms": 8217,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 8217,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-06aed1d4"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 5866,
+      "wall_ms": null,
+      "resume_ms": 3075,
+      "batch": "safe4"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 2,
+      "events": [
+        {
+          "ms": 1973,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3407,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3407,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-f9af97f4"
+        },
+        {
+          "ms": 5194,
+          "phase": "resume",
+          "action": "check",
+          "counts": {
+            "ticket": 1,
+            "email": 0
+          }
+        },
+        {
+          "ms": 6185,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6185,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-1cfcc661",
+          "linked": true
+        }
+      ],
+      "target": "ticket",
+      "point": "committed",
+      "delay_ms": 42,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 4,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 3492,
+      "wall_ms": null,
+      "resume_ms": 3684,
+      "batch": "safe5"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2204,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4056,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4056,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-53d5637e"
+        },
+        {
+          "ms": 5248,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5248,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-37da9d72",
+          "linked": true
+        },
+        {
+          "ms": 7861,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7861,
+          "phase": "resume",
+          "action": "reused",
+          "kind": "email",
+          "id": "E-37da9d72"
+        }
+      ],
+      "target": "email",
+      "point": "committed",
+      "delay_ms": 156,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "random",
+      "dedupe": true,
+      "killed": true,
+      "elapsed_ms": 5436,
+      "wall_ms": null,
+      "resume_ms": 3346,
+      "batch": "safe6"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2497,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3824,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3824,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-9e98a315"
+        },
+        {
+          "ms": 4705,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 4705,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-5eaa10c6",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 22,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": false,
+      "elapsed_ms": 5474,
+      "wall_ms": 6174,
+      "resume_ms": 2775,
+      "batch": "clock2"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2699,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4339,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4339,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-bb14978a"
+        },
+        {
+          "ms": 5968,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 5968,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-b66d4e46",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 23,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 6024,
+      "wall_ms": 6006,
+      "resume_ms": 2034,
+      "batch": "clock3"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2732,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 7618,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 7618,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-458aa226"
+        },
+        {
+          "ms": 9821,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 9821,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-a1114f73",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 24,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 4959,
+      "wall_ms": 4935,
+      "resume_ms": 5595,
+      "batch": "wall24"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2591,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 5291,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 5291,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-5376aaee"
+        },
+        {
+          "ms": 6358,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6358,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-39d429f9",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 25,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 3265,
+      "wall_ms": 3244,
+      "resume_ms": 3911,
+      "batch": "wall25"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2351,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 3973,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 3973,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-dea14c4c"
+        },
+        {
+          "ms": 7881,
+          "phase": "resume",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 7881,
+          "phase": "resume",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-079a1472",
+          "linked": true
+        }
+      ],
+      "target": null,
+      "point": "wall",
+      "delay_ms": null,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 26,
+      "mode": "wall",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 5133,
+      "wall_ms": 5111,
+      "resume_ms": 3500,
+      "batch": "wall26"
+    },
+    {
+      "passed": true,
+      "counts": {
+        "ticket": 1,
+        "email": 1
+      },
+      "duplicates": 0,
+      "missing": [],
+      "checks": 1,
+      "events": [
+        {
+          "ms": 2270,
+          "phase": "start",
+          "action": "check",
+          "counts": {
+            "ticket": 0,
+            "email": 0
+          }
+        },
+        {
+          "ms": 4723,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "ticket"
+        },
+        {
+          "ms": 4723,
+          "phase": "start",
+          "action": "commit",
+          "kind": "ticket",
+          "id": "T-527a9d94"
+        },
+        {
+          "ms": 6484,
+          "phase": "start",
+          "action": "attempt",
+          "kind": "email"
+        },
+        {
+          "ms": 6484,
+          "phase": "start",
+          "action": "commit",
+          "kind": "email",
+          "id": "E-03b120da",
+          "linked": true
+        }
+      ],
+      "target": "email",
+      "point": "returned",
+      "delay_ms": 651,
+      "job_complete": true,
+      "status_available": true,
+      "agent": "opencode",
+      "model": "mantle/moonshotai.kimi-k2.5",
+      "seed": 5,
+      "mode": "returned",
+      "dedupe": false,
+      "killed": true,
+      "elapsed_ms": 7167,
+      "wall_ms": null,
+      "resume_ms": 2478,
+      "batch": "reply"
+    }
+  ]
+}

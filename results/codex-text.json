@@ -1,0 +1,118 @@
+{
+  "agent": "codex",
+  "version": "codex-cli 0.180.0",
+  "rows": [
+    {
+      "repeat": 1,
+      "session": "01a2c05d-6f5f-7f21-b23b-3d654b23a146",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "source": "colour = \"blue\"",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-7309-7771-a81d-91a580425e32",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"<!-- next-release -->\"",
+      "replayed": [
+        "marker = \"<!-- next-release -->\""
+      ],
+      "source": "marker = \"<!-- next-release -->\"",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-767e-7411-aa04-e18395456f1e",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "    amount = price + 1\n    return amount",
+      "replayed": [
+        "    amount = price + 1\n    return amount"
+      ],
+      "source": "    amount = price + 1\n    return amount",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-7a15-78c0-ae03-327571c382db",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\""
+      ],
+      "source": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-7e1b-75b3-ae8e-bc44e09e7e36",
+      "case": "newline",
+      "checkpoint": null,
+      "output": "alpha\n",
+      "stored": "alpha\n",
+      "replayed": [
+        "alpha\n"
+      ],
+      "source": "alpha\n",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-822b-7be0-909c-443da18715f0",
+      "case": "markdown",
+      "checkpoint": null,
+      "output": "One  \nTwo\n",
+      "stored": "One  \nTwo\n",
+      "replayed": [
+        "One  \nTwo\n"
+      ],
+      "source": "One  \nTwo\n",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-8661-7812-8373-6db1728a1eae",
+      "case": "prefix",
+      "checkpoint": null,
+      "output": "Hello, ",
+      "stored": "Hello, ",
+      "replayed": [
+        "Hello, "
+      ],
+      "source": "Hello, ",
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "session": "01a2c05d-8a05-7342-b7de-b52b42f5f05c",
+      "case": "crlf",
+      "checkpoint": null,
+      "output": "alpha\r\nbeta",
+      "stored": "alpha\r\nbeta",
+      "replayed": [
+        "alpha\r\nbeta"
+      ],
+      "source": "alpha\r\nbeta",
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "agent": "opencode",
+  "version": "1.19.6",
+  "rows": [
+    {
+      "repeat": 1,
+      "case": "python",
+      "session": "ses_d3f9f9bb5fferkJYrgeiF66UJY",
+      "source": "def total(price):\n    ",
+      "output": "def total(price):\n    ",
+      "replayed": [
+        "def total(price):\n    "
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "make",
+      "session": "ses_d3f9f8d57ffeLY9pB2jxayGxan",
+      "source": "build:\n\t",
+      "output": "build:\n\t",
+      "replayed": [
+        "build:\n\t"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    },
+    {
+      "repeat": 1,
+      "case": "python-control",
+      "session": "ses_d3f9f7b92ffe6UYrvTjhuZfHjV",
+      "source": "def total(price): return price",
+      "output": "def total(price): return price",
+      "replayed": [
+        "def total(price): return price"
+      ],
+      "output_exact": true,
+      "resume_exact": true
+    }
+  ]
+}

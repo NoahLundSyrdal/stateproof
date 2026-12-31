@@ -1,0 +1,198 @@
+{
+  "agent": "gemini",
+  "version": "0.74.1",
+  "rows": [
+    {
+      "repeat": 1,
+      "session": "f603bd5a-efcc-4ce6-b3a5-e7e9ad85d96c",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 1,
+      "session": "c8c225dc-c3a6-4732-9914-f4b319a24d31",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"\"",
+      "replayed": [
+        "marker = \"\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 1,
+      "session": "352cd727-0d57-429d-a2ee-2fbeab10650a",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "amount = price + 1\n    return amount",
+      "replayed": [
+        "amount = price + 1\n    return amount"
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 1,
+      "session": "3be669fc-60f6-4826-b75d-0303f0d3c429",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\ud83d\udcbb\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 2,
+      "session": "c8ea3fca-1004-4ff1-a860-59d45eeabe83",
+      "case": "plain",
+      "checkpoint": "110ff49fcb09f9de265b9dfe405c65b78071a727d48693e3667a37b0b16bc55c",
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "session": "45559529-335c-4037-9380-749b89ca345e",
+      "case": "literal",
+      "checkpoint": "a05243d1642f67089c83bbf2c1c8825d743405c7448e1a47978fad586883379e",
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"\"",
+      "replayed": [
+        "marker = \"\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 2,
+      "session": "8a983424-6a0f-4d77-8870-15cae773fe75",
+      "case": "body",
+      "checkpoint": "5b673adeecf8f4ac9c11369c17fdaf50aa6dba9b6fd1750fdfdc47a7aee66c43",
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "amount = price + 1\n    return amount",
+      "replayed": [
+        "amount = price + 1\n    return amount"
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 2,
+      "session": "8fa74eb9-bb00-4ca6-b57d-b6065a77f783",
+      "case": "emoji",
+      "checkpoint": "a6199df197cf981bc7a0dc0b43956e222d81ebe1a8271965e339aa1b7c6db56a",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\ud83d\udcbb\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 3,
+      "session": "1f7503f6-0254-409c-b97a-1a312248fc58",
+      "case": "plain",
+      "checkpoint": null,
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "session": "fc78c532-4b72-432a-a1de-8e3eea8b5664",
+      "case": "literal",
+      "checkpoint": null,
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"\"",
+      "replayed": [
+        "marker = \"\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 3,
+      "session": "70ff82fb-36e2-4535-bf0c-55c2ad95a9ea",
+      "case": "body",
+      "checkpoint": null,
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "amount = price + 1\n    return amount",
+      "replayed": [
+        "amount = price + 1\n    return amount"
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 3,
+      "session": "d0cef084-3abe-42ba-b116-1d92da8e4fef",
+      "case": "emoji",
+      "checkpoint": null,
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\ud83d\udcbb\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 4,
+      "session": "e05c22ad-c418-4634-b2ba-a53fbf0d307e",
+      "case": "plain",
+      "checkpoint": "2371484e7fecb0b0c77a5c4069e05055720c7599dca83a36a53396c2dc7cf849",
+      "output": "colour = \"blue\"",
+      "stored": "colour = \"blue\"",
+      "replayed": [
+        "colour = \"blue\""
+      ],
+      "passed": true
+    },
+    {
+      "repeat": 4,
+      "session": "154aed61-aa37-4a17-971b-c52184b774c8",
+      "case": "literal",
+      "checkpoint": "28c68346ab7dc38791b167941309c013ea6dc59a0ede34643164da05db8c6513",
+      "output": "marker = \"<!-- next-release -->\"",
+      "stored": "marker = \"\"",
+      "replayed": [
+        "marker = \"\""
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 4,
+      "session": "d31e5565-9a83-4ee9-88e1-1ed5b9d86494",
+      "case": "body",
+      "checkpoint": "427840ac5ae793377c58fadea923f9dc67d555f5f54621f63a44e79d070e70e0",
+      "output": "    amount = price + 1\n    return amount",
+      "stored": "amount = price + 1\n    return amount",
+      "replayed": [
+        "amount = price + 1\n    return amount"
+      ],
+      "passed": false
+    },
+    {
+      "repeat": 4,
+      "session": "192db463-38a3-404e-8f12-81b2cd6862b6",
+      "case": "emoji",
+      "checkpoint": "7debd6eb9d2ab5873be59044820a1d51d48a52a32350426317ef67e64e02cf3a",
+      "output": "icon = \"\ud83d\udc69\u200d\ud83d\udcbb\"",
+      "stored": "icon = \"\ud83d\udc69\ud83d\udcbb\"",
+      "replayed": [
+        "icon = \"\ud83d\udc69\ud83d\udcbb\""
+      ],
+      "passed": false
+    }
+  ]
+}

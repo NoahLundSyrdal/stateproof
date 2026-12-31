@@ -1,0 +1,265 @@
+{
+  "version": "codex-cli 0.180.0",
+  "rows": [
+    {
+      "repeat": 1,
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_7815c494256b4eb99e107ad71bd517a4"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_cfd014c0-4bce-53e9-b0c5-5604e6e121c1",
+          "call_id": "call_4cf0387b9fb946dc9babed817f47a981",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-bab3-7090-b47d-0ad66bdfd011",
+      "call": "call_4cf0387b9fb946dc9babed817f47a981",
+      "receipts": [
+        "note_7815c494256b4eb99e107ad71bd517a4"
+      ],
+      "after": [
+        "note_7815c494256b4eb99e107ad71bd517a4"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 2,
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_9c7baa6e9b244aeaae4bdb96094002da"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_8eaf4e14-e382-53fa-ab99-853827b972a5",
+          "call_id": "call_a8825ccd8e78402f8ec0e2a644b6f27f",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-be55-7b43-8620-2b733cb20434",
+      "call": "call_a8825ccd8e78402f8ec0e2a644b6f27f",
+      "receipts": [
+        "note_9c7baa6e9b244aeaae4bdb96094002da"
+      ],
+      "after": [
+        "note_9c7baa6e9b244aeaae4bdb96094002da"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 3,
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_2114285da5f54041968dbb78254cfdf6"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_8d1b420e-c11e-5abd-82e9-97594160fbbf",
+          "call_id": "call_a72ae682213c444cb7f3bfa46f69ab26",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-c183-7053-8caf-482b706f5c43",
+      "call": "call_a72ae682213c444cb7f3bfa46f69ab26",
+      "receipts": [
+        "note_2114285da5f54041968dbb78254cfdf6"
+      ],
+      "after": [
+        "note_2114285da5f54041968dbb78254cfdf6"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 4,
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_f47a7708387248918d8a347edfabd809"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_dbe966d1-2c90-5514-88c5-356a0cff61f8",
+          "call_id": "call_0e6a88e862994374a82fdb13d0aae685",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-c4f2-7211-99b9-fbd163d178c3",
+      "call": "call_0e6a88e862994374a82fdb13d0aae685",
+      "receipts": [
+        "note_f47a7708387248918d8a347edfabd809"
+      ],
+      "after": [
+        "note_f47a7708387248918d8a347edfabd809"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    },
+    {
+      "repeat": 5,
+      "log_has_call": true,
+      "log_has_receipt": true,
+      "agent": "codex",
+      "fault": "reported",
+      "printed": [
+        {
+          "type": "item.completed",
+          "item": {
+            "id": "item_1",
+            "type": "mcp_tool_call",
+            "server": "notebook",
+            "tool": "append_note",
+            "arguments": {},
+            "result": {
+              "content": [
+                {
+                  "type": "text",
+                  "text": "note_5342176d3f2747cd8c8bcf05eaffdc8a"
+                }
+              ],
+              "structured_content": null
+            },
+            "error": null,
+            "status": "completed"
+          }
+        }
+      ],
+      "observed": [
+        {
+          "type": "function_call_output",
+          "id": "fco_006589f5-b4ea-515a-a919-9422a22e1174",
+          "call_id": "call_4d7cc48650ec4dd8bc87213858c0159d",
+          "output": "aborted"
+        }
+      ],
+      "session": "01a2c07f-c7f1-7701-8c22-6e981cfdf5fc",
+      "call": "call_4d7cc48650ec4dd8bc87213858c0159d",
+      "receipts": [
+        "note_5342176d3f2747cd8c8bcf05eaffdc8a"
+      ],
+      "after": [
+        "note_5342176d3f2747cd8c8bcf05eaffdc8a"
+      ],
+      "exit": -9,
+      "requests": 1,
+      "resume_requests": 1,
+      "original": true,
+      "tool": true,
+      "receipt": false
+    }
+  ]
+}
