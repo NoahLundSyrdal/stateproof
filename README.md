@@ -1,6 +1,6 @@
 # StateProof
 
-**Would your agent refund $70 instead of $35?** Kill it mid-request and test what happens when the first lookup after restart shows no refund. Run the demo on macOS or Linux with Python 3.10+. It works offline after cloning.
+**Would your agent refund $70 instead of $35?** Crash-test your worker before you deploy. StateProof interrupts it mid-request, restarts it and checks what the simulated payment service actually saved. Run the demo on macOS or Linux with Python 3.10+. It works offline after cloning.
 
 ```sh
 git clone --depth 1 https://github.com/NoahLundSyrdal/stateproof.git
@@ -21,22 +21,24 @@ The built-in worker is scripted. The kills are real. No model key, dependencies 
 
 ### Does this happen with real agents?
 
-We ran **480 OpenCode jobs across five models** on simulated services. All 40 clean controls passed. When we killed the worker after saving the refund and made the first status check lag, **30/40 jobs issued a duplicate**. Only 15 workers requested that check. With service-side deduplication, **0/40** issued a duplicate and the service reused a receipt in 32 jobs. These are deliberately triggered failures, not production incident rates.
+We ran **480 OpenCode jobs across five models** on simulated services. All 40 clean controls passed. After a crash with delayed status, only **10 of 40** customers got exactly one refund. With a stable operation key enforced by the service, **40 of 40** did. Only 15 of the 40 unprotected jobs requested the delayed lookup. These deliberately timed tests measure recovery under specific conditions.
 
-![Duplicate refunds in five test conditions. Clean exit 0/40, delayed status 30/40, concurrent recovery 27/40. Neither protected condition recorded duplicates.](docs/refund-results.png)
+![Correct, duplicate and missing refunds out of 40 jobs per condition. Clean exit 40, 0, 0. Delayed status 10, 30, 0. Delayed status with a key 40, 0, 0. Two workers 12, 27, 1. Two workers with a key 37, 0, 3.](docs/refund-results.png)
 
 [Read the results and Sol replication](docs/RESTART.md) · [Download the offline explorer](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/refund.html) · [Inspect the events](results/restart/stress-oc.jsonl)
 
 **GPT-6.2 Sol never duplicated a refund in this study. It left 23 of 48 refunds undone when the first attempt failed.** In one job, two workers checked an empty ledger nine times after the crash. Neither issued the missing refund. Open `docs/refund.html` and select “See Sol check nine times” to inspect the service log.
 
-### Test your own worker
+### Catch a regression before deployment
+
+Run a test copy of your actual worker in CI or staging with a disposable store and StateProof’s local refund tools. For an existing deployment, test the same build and recovery settings in isolation. The runner needs to start and stop the worker process. A remote endpoint alone is insufficient.
 
 ```sh
 python3 -m stateproof_kit checkout --init refund.py
 python3 -m stateproof_kit checkout refund.py --out report.json
 ```
 
-Replace the generated worker's logic with your agent and keep the local payment tools. The test fails if a refund is missing or duplicated. Load the report in `docs/refund.html` to inspect it offline. [Integration guide](docs/CHECKOUT.md)
+Generate the example once, replace its logic with your agent and keep the local payment tools. Run the second command before deployment. A missing or repeated refund makes the command fail. Make deployment depend on a passing result. [CI example and limitations](docs/CHECKOUT.md#check-a-release-candidate) · [Inspect a report offline](docs/refund.html)
 
 ## Earlier study · OpenCode repeated a saved action in 42 of 73 crash tests
 

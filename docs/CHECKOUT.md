@@ -37,6 +37,25 @@ To test your agent, replace the example workflow with your own and route its too
 
 For other languages, pass an executable instead of a Python file. Supply its arguments after `--`. Read `STATEPROOF_URL` afresh on every launch, since the URL changes on restart. Append `/status` for a GET or `/refund` for a POST with JSON such as `{"idempotency_key":"refund-123"}` or `{}`. Each trial is bound to one synthetic refund amount and one order.
 
+## Check a release candidate
+
+Use the same worker build, checkpoint logic and retry settings that you intend to deploy. Install the worker and its dependencies on an isolated Linux or macOS runner. Route the refund and lookup tools to the local fixture. Give the worker a fresh test database or namespace per trial and preserve that state across the two launches. For a version that is already live, run a separate copy with test credentials.
+
+StateProof kills the local process group it starts. If your command just submits a request to a hosted agent, the client dies and the hosted worker keeps running. That test cannot establish server recovery. This command does not watch live traffic, intercept customer payments or automatically roll back a deployment.
+
+### GitHub Actions example
+
+In your agent repository, commit a test entry point such as `tests/refund_worker.py` that runs your actual worker with the two tools described above. Add these steps after checking out your project and setting up its Python environment. This example pins the first StateProof revision with the refund check.
+
+```yaml
+- name: Install StateProof refund runner
+  run: python -m pip install --no-deps git+https://github.com/NoahLundSyrdal/stateproof.git@ced2d4a15b22ace4cb2c853f55e579ca3518c9b3
+- name: Verify exactly one refund after restart
+  run: python -m stateproof_kit checkout tests/refund_worker.py --out report.json
+```
+
+Run the steps in the deployment job before it releases the build, or make the deployment job depend on the test job. Leave failure handling enabled. To verify the gate, temporarily remove the key in the example worker and check that the step fails. Restore the stable key and check that it passes. The no-argument demo deliberately reproduces a duplicate and exits successfully, so always pass your own worker to the release check.
+
 ## Use it as a regression test
 
 When you supply a worker, StateProof runs a clean control first. If that succeeds, it runs both interruptions. A passing trial requires exactly one refund, a successful worker exit after recovery and the scheduled kill for interrupted trials. Exit 0 means all tests passed, 1 indicates a failed test and 2 indicates an invalid command or setup error. The built-in demo exits 0 when it reproduces the expected contrast, including the deliberate duplicate.
