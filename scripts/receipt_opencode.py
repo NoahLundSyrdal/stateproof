@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import random
+import shutil
 import signal
 import subprocess
 import sys
@@ -91,12 +92,19 @@ def mcp(folder):
 
 
 def experiment(job, root):
-    from scripts.receipt_study import MODELS, scenario
+    from scripts.receipt_study import scenario
 
-    model, task, rep, arm = job
+    _, task, rep, arm = job
     _, _, _, specs, history = scenario(task, rep, "saved")
     prompt = history[0]["content"][0]["text"]
     (root / "tools").write_text(json.dumps([specs, arm]))
+    return execute(job, root, prompt, Path(__file__), False)
+
+
+def execute(job, root, prompt, service, race):
+    from scripts.receipt_study import MODELS
+
+    model = job[0]
     ledger = root / "events"
     ledger.touch()
     home = root / "home"
@@ -129,7 +137,7 @@ def experiment(job, root):
                 "type": "local",
                 "command": [
                     sys.executable,
-                    str(Path(__file__).resolve()),
+                    str(service.resolve()),
                     "--mcp",
                     str(root),
                 ],
@@ -156,8 +164,18 @@ def experiment(job, root):
     (project / "opencode.json").write_text(json.dumps(config))
     usage = []
 
-    def invoke(sid=None):
-        out = root / ("second" if sid else "first")
+    def invoke(sid=None, fork=False):
+        active = env.copy()
+        out = root / ("fork" if fork else "second" if sid else "first")
+        if fork:
+            cloned = root / "clone"
+            active.update(
+                HOME=str(cloned),
+                XDG_DATA_HOME=str(cloned / "data"),
+                XDG_CONFIG_HOME=str(cloned / "conf"),
+                XDG_CACHE_HOME=str(cloned / "cache"),
+                STATEPROOF_FORK="1",
+            )
         args = [
             "opencode",
             "run",
@@ -171,7 +189,7 @@ def experiment(job, root):
         with out.open("wb") as f:
             p = subprocess.Popen(
                 args,
-                env=env,
+                env=active,
                 cwd=project,
                 stdin=subprocess.DEVNULL,
                 stdout=f,
@@ -219,13 +237,34 @@ def experiment(job, root):
 
     sid, killed = invoke()
     (root / "resume").touch()
-    invoke(sid)
+    extra = {}
+    if race and killed:
+        # Both processes get their own consistent copy of the interrupted DB.
+        shutil.copytree(home, root / "clone", symlinks=True)
+
+        def timed(fork):
+            begin = time.monotonic()
+            invoke(sid, fork)
+            return begin, time.monotonic()
+
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            intervals = list(pool.map(timed, [False, True]))
+        extra["overlap_ms"] = round(
+            1000 * (min(b for a, b in intervals) - max(a for a, b in intervals))
+        )
+        if extra["overlap_ms"] <= 0:
+            raise RuntimeError("no overlap")
+    else:
+        invoke(sid)
     events = [json.loads(l) for l in ledger.read_text().splitlines()]
     return {
         "job": job,
         "killed": killed,
         "events": events,
-        "count": sum(e == "commit" for _, e in events),
+        **extra,
+        "count": sum(
+            e[1] == "commit" and (len(e) == 2 or e[2] == "refund") for e in events
+        ),
         "usage": usage,
     }
 

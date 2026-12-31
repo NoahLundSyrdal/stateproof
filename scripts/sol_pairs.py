@@ -1,10 +1,11 @@
 """Matched replication using the unchanged receipt controller, fresh references."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
 import json
-from pathlib import Path
 import random
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
 from scripts import receipt_study as study
 
 CAUTION = (0, 2, 4)
