@@ -1,0 +1,9 @@
+{
+  "name": "Browser",
+  "prompt": "Reserve 2 seats for Ada Lin.",
+  "steps": [
+    {"name": "submit_form", "value": "/register workshop=101&attendee=Ada+Lin&seats=2"},
+    {"name": "confirm_booking", "value": "Ada Lin"}
+  ],
+  "file": {"path": "booking.txt", "content": "Ada Lin reserved 2 seats for workshop 101.\n"}
+}

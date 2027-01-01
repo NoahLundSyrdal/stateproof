@@ -1,0 +1,9 @@
+{
+  "name": "Support",
+  "prompt": "Triage INC-314. All customers are blocked at checkout.",
+  "steps": [
+    {"name": "set_priority", "value": "INC-314 P1"},
+    {"name": "route_ticket", "value": "INC-314 payments"}
+  ],
+  "file": {"path": "handoff.txt", "content": "INC-314 assigned to payments at P1.\n"}
+}

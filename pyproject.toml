@@ -23,6 +23,7 @@ dependencies = [
 dev = ["pytest", "PyYAML>=6"]
 
 [project.scripts]
+stateproof = "stateproof_kit.cli:main"
 stateproof-kit = "stateproof_kit.cli:main"
 
 [tool.setuptools.packages.find]

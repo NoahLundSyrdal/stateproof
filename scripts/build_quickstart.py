@@ -20,8 +20,8 @@ def main():
 from stateproof_kit.cli import main
 if len(sys.argv) == 1:
     sys.argv.append("quickstart")
-if sys.argv[1] not in ("quickstart", "test", "checkout", "desk-mcp"):
-    print("Run: python3 stateproof.pyz  or  python3 stateproof.pyz checkout  or  python3 stateproof.pyz test --help")
+if sys.argv[1] not in ("quickstart", "init", "check", "test", "checkout", "desk-mcp"):
+    print("Run: python3 stateproof.pyz  or  python3 stateproof.pyz check --demo  or  python3 stateproof.pyz checkout  or  python3 stateproof.pyz test --help")
     sys.exit(0 if sys.argv[1:] in ([],["--help"],["-h"]) else 2)
 raise SystemExit(main())
 """,

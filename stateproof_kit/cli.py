@@ -63,13 +63,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="stateproof-kit", description="Agent runtime recovery conformance kit")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("quickstart", help="compare a lost email receipt with and without deduplication")
+    commands.add_parser("init", help="generate a workflow contract and a test worker")
+    commands.add_parser("check", help="run the readiness suite or --demo")
     checkout = commands.add_parser("checkout", help="crash-test a $35 refund when the first status lookup is stale")
     checkout.add_argument("agent", nargs="?", help="worker executable or .py file (defaults to offline demo)")
     checkout.add_argument("--init", type=Path, metavar="FILE.py", help="create an editable refund worker")
     checkout.add_argument("--out", type=Path, help="save service events and outcomes to JSON")
     checkout.add_argument("--timeout", type=float, default=120, help="seconds per worker process")
     checkout.add_argument("--verbose", action="store_true", help="show potentially sensitive worker output")
-    test = commands.add_parser("test", help="crash-test your own command with a local ticket and email service")
+    test = commands.add_parser("test", help="run readiness checks with -- COMMAND, or a legacy desk test",
+        epilog="Run stateproof test in a configured project, or use -- COMMAND for another worker.")
     test.add_argument("agent", nargs="?", help="executable or Python file (put its arguments after --)")
     test.add_argument("--demo", action="store_true", help="run a working offline example")
     test.add_argument("--init", type=Path, metavar="FILE.py", help="create an editable Python example")
@@ -100,6 +103,23 @@ def main(argv: Sequence[str] | None = None) -> int:
         if name == "restore":
             action.add_argument("--ref", help="specific snapshot ID (default: latest)")
     argv = list(sys.argv[1:] if argv is None else argv)
+    # Keep the original desk syntax (test worker.py -- args) working.
+    if argv and argv[0] in ("init", "test", "check"):
+        before = argv[1:argv.index("--")] if "--" in argv else argv[1:]
+        desk_flags = {"--demo", "--init", "--trials", "--wall-ms", "--require-link", "--dedupe", "--seed"}
+        suite_flags = {"--workflow", "--scenario", "--repeats", "--verify", "--html", "--junit", "--ci"}
+        flags = {opt.partition("=")[0] for opt in before}
+        ready = argv[0] != "test" or bool(flags & suite_flags)
+        if not ready and not flags & desk_flags:
+            # Legacy desk tests supply a positional worker before the separator.
+            ready = bool(flags & {"--help", "-h"}) or test.parse_args(before).agent is None
+        if ready:
+            from .readiness_run import init, run as check
+
+            try:
+                return init(argv[1:]) if argv[0] == "init" else check(argv[1:], argv[0])
+            except (OSError, ValueError, RuntimeError) as exc:
+                parser.error(str(exc))
     worker_args = []
     if argv[:1] in (["test"], ["checkout"]) and "--" in argv:
         end = argv.index("--")

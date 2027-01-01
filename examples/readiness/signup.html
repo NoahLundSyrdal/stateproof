@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<title>Workshop sign-up</title>
+<form method="post" action="/register">
+  <input type="hidden" name="workshop" value="101">
+  <label>Attendee <input required name="attendee"></label>
+  <label>Seats <input required type="number" name="seats" min="1" max="4"></label>
+  <button>Reserve seats</button>
+</form>
+</html>

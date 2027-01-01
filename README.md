@@ -1,11 +1,67 @@
 # StateProof
 
-**Would your agent refund $70 instead of $35?** Crash-test your worker before you deploy. StateProof interrupts it mid-request, restarts it and checks what the simulated payment service actually saved. Run the demo on macOS or Linux with Python 3.10+. It works offline after cloning.
+**Crash-test your AI agent before you deploy.** A tool saves a change, but the reply never arrives. Will your agent repeat the operation, abandon it, or finish it exactly once?
+
+StateProof runs your worker against local test tools, injects failures, then checks the saved results. Use `stateproof test` while developing and **`stateproof test --ci` to block a bad release**.
+
+In our [OpenCode refund study](docs/RESTART.md), 30 of 40 jobs issued a duplicate refund after a crash with delayed status. When the service enforced a stable key for each refund, all 40 jobs refunded exactly once. Try the same failure locally with `stateproof checkout`.
+
+## Test your own agent
+
+**1. Set up once.** Run these commands in your agent's repo, inside its Python environment. Requires Python 3.10+, Git and macOS or Linux.
 
 ```sh
-git clone --depth 1 https://github.com/NoahLundSyrdal/stateproof.git
-cd stateproof
-python3 -m stateproof_kit checkout
+python3 -m pip install --no-deps git+https://github.com/NoahLundSyrdal/stateproof.git
+stateproof init
+stateproof test
+```
+
+The first run tests a working example. No model key or payment account needed. Your existing `agent.py` stays untouched. [Break the example and see a duplicate in the report](docs/READINESS.md#run-a-complete-example).
+
+**2. Connect one real task.** Edit the two generated files.
+
+| File | What to change |
+|---|---|
+| `stateproof_worker.py` | Replace the sample `run_agent` function with your agent’s entry point or a small adapter. Give it the test tools in place of live writes. Keep your real retry, approval and resume logic. |
+| `stateproof.json` | Describe the user request, the actions that should happen once in order, and any expected output file. Select the checks that apply to your task. |
+
+For example, if your agent publishes a build and notifies QA, record each real tool request through `perform("publish", build)` and `perform("notify", channel)`. StateProof will catch a repeated publish or a missing notification, even if the agent claims it finished.
+
+[See a Python integration](docs/READINESS.md#connect-an-existing-python-agent) · [Browse coding, research, support, browser and operations examples](examples/readiness/) · [Use another language](docs/READINESS.md#connect-python-or-another-runtime)
+
+**3. Run before every deployment.**
+
+```sh
+stateproof test --ci
+```
+
+Make deployment depend on this command succeeding. It runs a clean job first, then the selected failures. A wrong result, an untriggered fault or a failed control returns a nonzero exit code. CI refuses the unchanged sample worker.
+
+Open **`stateproof-report/index.html`** to inspect the first failure and the recorded tool calls. The same directory contains `report.json` and `junit.xml`. [CI setup and exit codes](docs/READINESS.md#use-as-a-release-check)
+
+## What can go wrong?
+
+| Test | What StateProof checks |
+|---|---|
+| Process crash | A partial job finishes without repeating the first step. |
+| API timeout | A saved request with a lost reply produces only one effect. |
+| Rate limit | The worker respects Retry-After and makes progress. |
+| Context compaction | A required instruction survives a shortened message history. |
+| Concurrent recovery | Two restarts sharing the same job commit each operation once. |
+| Partial tool failure | The worker recovers a failed step before reporting success. |
+| Approval after restart | The original simulated grant survives a process kill. |
+| Interrupted file edit | Readers never see a half-written file at the interruption point. |
+
+[Integration and CI guide](docs/READINESS.md) · [Five example workflows, including Chrome](examples/readiness/) · [Runtime adapter tests](docs/SELF_CERTIFY.md)
+
+Use test credentials and disposable services. The runner starts and stops local processes. A hosted URL alone cannot provide these checks. Context, file and approval tests require the worker hooks described in the guide.
+
+## OpenCode study · Would your agent refund $70 instead of $35?
+
+Try a refund with a delayed status lookup. This demo uses a local payment service.
+
+```sh
+stateproof checkout
 ```
 
 ```text
@@ -71,7 +127,7 @@ The protected service returned the original receipt in 47 jobs. The crash rows c
 
 [OpenCode results and limitations](docs/RECEIPTS.md#opencode-restarts) · [Session records](results/receipt-sessions.jsonl) · [Replay study plan](docs/RECEIPT_PLAN.md)
 
-## Try it locally
+## Earlier example · email recovery
 
 Use Python 3.10+ on macOS or Linux. No package install, model key or paid inference. After cloning, the demo runs offline.
 
@@ -92,7 +148,7 @@ Without server deduplication       With server deduplication
 
 The demo uses real process kills and a local service. [Verify both new datasets without calling a model](docs/RECEIPTS.md#verify-offline).
 
-## Test your own agent
+### Test the support desk workflow
 
 Generate a working Python example and run one clean job followed by five seeded crashes.
 

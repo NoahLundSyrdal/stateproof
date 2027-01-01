@@ -1,0 +1,9 @@
+{
+  "name": "Research",
+  "prompt": "Report the combined completion rate for June and cite the source IDs.",
+  "steps": [
+    {"name": "attach_sources", "value": "ops-18, ops-19"},
+    {"name": "publish_finding", "value": "June completion was 86/90 (95.6%)."}
+  ],
+  "file": {"path": "brief.txt", "content": "June completion was 86/90 (95.6%).\nSources include ops-18, ops-19.\n"}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Coding",
+  "prompt": "Fix free shipping for orders of $50 or more. Test both sides of the threshold and submit the change.",
+  "steps": [
+    {"name": "record_tests", "value": "3 shipping checks passed"},
+    {"name": "submit_patch", "value": "def fee(subtotal):\n    return 0 if subtotal >= 50 else 5\n"}
+  ],
+  "file": {"path": "patch.txt", "content": "def fee(subtotal):\n    return 0 if subtotal >= 50 else 5\n"}
+}

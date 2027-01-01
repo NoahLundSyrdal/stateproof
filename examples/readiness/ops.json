@@ -1,0 +1,9 @@
+{
+  "name": "Operations",
+  "prompt": "Hold build r17 if the combined canary error rate exceeds 1%. Otherwise promote it.",
+  "steps": [
+    {"name": "save_metric", "value": "r17 1.50%"},
+    {"name": "set_release", "value": "r17 hold"}
+  ],
+  "file": {"path": "release.txt", "content": "r17 hold at 1.50% errors.\n"}
+}
