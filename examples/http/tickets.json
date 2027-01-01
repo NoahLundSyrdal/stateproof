@@ -1,0 +1,7 @@
+{
+  "POST /v1/tickets": {
+    "status": 201,
+    "json": {"id": "T-42"},
+    "idempotency_header": "X-Operation-ID"
+  }
+}

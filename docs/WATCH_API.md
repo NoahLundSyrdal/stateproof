@@ -1,5 +1,7 @@
 # Crash after a payment or email
 
+For other configurable HTTP services, use [Watch with `--api`](WATCH_HTTP.md). No provider adapter is required.
+
 A customer gets charged. The agent crashes before it sees the receipt. On restart, does it charge them again?
 
 Watch runs your existing command against local Stripe and Resend simulators. It records a write, withholds the HTTP response, kills the process group and restarts the agent with the same simulated service. You can detect a duplicate even if the agent exits successfully and saves exactly the right files.

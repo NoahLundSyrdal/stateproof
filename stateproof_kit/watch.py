@@ -17,6 +17,7 @@ from time import monotonic, sleep
 
 from .readiness_report import render_html, render_junit
 from .watch_api import Simulator, configure
+from .watch_http import services as http_services
 
 SKIP = {
     ".git",
@@ -103,6 +104,8 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
     """Supervise the command and its children. A missed kill cannot count as a pass."""
     trial["events"].append({"worker": phase, "event": "started"})
     stream = None if args.verbose else subprocess.DEVNULL
+    for name in args.http:
+        command = [token.replace("{" + name + "}", env[name]) for token in command]
     if args.stripe:
         command = configure(command)
     started = monotonic()
@@ -370,6 +373,19 @@ def run(argv):
         epilog="Example: stateproof watch -- python agent.py",
     )
     parser.add_argument(
+        "--api",
+        dest="endpoints",
+        action="append",
+        default=[],
+        metavar="NAME[=JSON]",
+        help="point a base URL variable at a local HTTP simulator, optionally using a fixture file (repeatable)",
+    )
+    parser.add_argument(
+        "--dedupe-header",
+        metavar="HEADER",
+        help="simulate deduplication for generic APIs by this request header",
+    )
+    parser.add_argument(
         "--stripe",
         action="store_true",
         help="simulate Stripe payments and refunds locally",
@@ -433,11 +449,14 @@ def run(argv):
         "command", nargs=argparse.REMAINDER, help="-- COMMAND [ARG ...]"
     )
     args = parser.parse_args(argv)
-    args.api = args.stripe or args.resend
+    args.http = http_services(args)
+    args.api = args.stripe or args.resend or bool(args.http)
     if args.api and args.after:
         parser.error("choose an API crash or a file trigger, not both")
     if args.crash_on is not None and (not args.api or args.crash_on < 1):
-        parser.error("--crash-on requires --stripe or --resend and a positive index")
+        parser.error(
+            "--crash-on requires --api, --stripe or --resend and a positive index"
+        )
     args.crash_on = args.crash_on or 1
     if os.name != "posix":
         parser.error("watch needs macOS or Linux process groups")
@@ -457,7 +476,7 @@ def run(argv):
             setattr(args, key, parts)
     if any(k not in os.environ for k in args.env):
         parser.error("a variable requested with --env is missing")
-    checks = []
+    checks = [f"simulated {name}" for name in args.http]
     if args.stripe:
         checks.append("simulated Stripe")
     if args.resend:
@@ -488,6 +507,20 @@ def run(argv):
             label=f"Crash after API commit {args.crash_on}",
             hint="Persist a stable idempotency key per action and reuse it on retry. Check that every selected SDK uses the local service.",
         )
+        if args.http:
+            policy = (
+                f"deduplicate by {args.dedupe_header}"
+                if args.dedupe_header
+                else "count each write"
+            )
+            report["scenarios"][0]["hint"] = (
+                "Check the retry policy and the real service’s deduplication rules before modeling key reuse."
+            )
+            report["workflow"] += f" · HTTP default: {policy}"
+            print(
+                f"Generic HTTP default: {policy}. Fixture rules can override it.",
+                flush=True,
+            )
         print(
             "Using local API simulators. Only configured calls are covered.", flush=True
         )

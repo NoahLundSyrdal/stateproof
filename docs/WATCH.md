@@ -1,5 +1,7 @@
 # Crash-test an existing command
 
+For other configurable HTTP services, use [Watch with `--api`](WATCH_HTTP.md). No provider adapter is required.
+
 Run StateProof from the directory where you normally start your agent. Pick a noninteractive task that finishes on its own. No imports, worker adapter or configuration file are required.
 
 For payments and emails, use [the local Stripe and Resend simulators](WATCH_API.md) to check committed API writes without changing supported agents.

@@ -1,13 +1,16 @@
-"""Loopback-only payment and email fixtures for unmodified Watch commands."""
+"""Loopback-only service simulators with a shared commit order across services."""
 
 import hashlib
 import json
 import re
 from collections import Counter
+from contextlib import ExitStack
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Event, Lock, Thread
 from urllib.parse import parse_qs, urlsplit
+
+from . import watch_http
 
 # A Python script or module runs in its own interpreter. Configure the SDK
 # before importing the application. Never edit installed packages or TLS settings.
@@ -102,32 +105,42 @@ class _Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass  # No URLs, headers, or payloads in output.
 
-    def do_POST(self):
+    def dispatch(self):
         api = self.server.api
         try:
             size = int(self.headers.get("Content-Length", "0"))
-            if not 0 < size <= 1024 * 1024:
+            if not 0 <= size <= 1024 * 1024 or "Transfer-Encoding" in self.headers:
                 raise ValueError
             self.connection.settimeout(5)
-            data = _payload(self.headers.get_content_type(), self.rfile.read(size))
-            result, hold = api.commit(
-                urlsplit(self.path).path, data, self.headers.get("Idempotency-Key")
-            )
+            raw = self.rfile.read(size)
+            if len(raw) != size:
+                raise ValueError
+            path = urlsplit(self.path).path
+            if self.server.name is not None:
+                return watch_http.handle(self, path, raw)
+            if self.command == "GET":
+                with api.lock:
+                    result = api.receipts.get(path)
+                if result is None:
+                    raise ValueError
+                return self.respond(200, result)
+            if self.command != "POST":
+                raise ValueError
+            data = _payload(self.headers.get_content_type(), raw)
+            result, hold = api.commit(path, data, self.headers.get("Idempotency-Key"))
         except (ValueError, TypeError, OSError, OverflowError, RecursionError):
             return self.reject()
         if hold:
-            # The runner releases us only after the interrupted process has died.
             api.release.wait()
             return
         self.respond(200, result)
 
-    def do_GET(self):
-        api = self.server.api
-        with api.lock:
-            response = api.receipts.get(urlsplit(self.path).path)
-        if response is None:
-            return self.reject()
-        self.respond(200, response)
+    do_POST = do_PUT = do_PATCH = do_DELETE = do_GET = do_HEAD = do_OPTIONS = dispatch
+
+    def send_error(self, code, message=None, explain=None):
+        # BaseHTTPRequestHandler rejects unsupported HTTP verbs before dispatch.
+        self.server.api.invalid.set()
+        super().send_error(code, message, explain)
 
     def reject(self):
         self.server.api.invalid.set()
@@ -139,16 +152,17 @@ class _Handler(BaseHTTPRequestHandler):
             },
         )
 
-    do_PUT = do_PATCH = do_DELETE = do_HEAD = do_OPTIONS = reject
-
     def respond(self, code, data):
-        raw = json.dumps(data).encode()
+        self.send_body(code, "application/json", json.dumps(data).encode())
+
+    def send_body(self, code, kind, raw):
         try:
             self.send_response(code)
-            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Type", kind)
             self.send_header("Content-Length", str(len(raw)))
             self.end_headers()
-            self.wfile.write(raw)
+            if self.command != "HEAD":
+                self.wfile.write(raw)
         except OSError:
             pass
 
@@ -170,34 +184,51 @@ class Simulator:
         self.effects = []
         self.keys = {}
         self.receipts = {}
-        self.server = ThreadingHTTPServer(("127.0.0.1", 0), _Handler)
-        self.server.api = self
-        self.thread = Thread(
-            target=self.server.serve_forever, args=(0.02,), daemon=True
+        self.args = args
+        self.env = env
+        self.servers = ExitStack()
+
+    def _listen(self, name=None, rules=None):
+        server = self.servers.enter_context(
+            ThreadingHTTPServer(("127.0.0.1", 0), _Handler)
         )
-        base = f"http://127.0.0.1:{self.server.server_port}"
-        if args.stripe:
-            env.update(
-                STRIPE_API_BASE=base,
-                STRIPE_API_KEY="sk_test_stateproof",
-                STRIPE_SECRET_KEY="sk_test_stateproof",
-            )
-        if args.resend:
-            env.update(
-                RESEND_API_URL=base,
-                RESEND_BASE_URL=base,
-                RESEND_API_KEY="re_stateproof",
-            )
-        env["NO_PROXY"] = env["no_proxy"] = "127.0.0.1,localhost"
+        server.api = self
+        server.name = name
+        server.rules = rules
+        server.header = self.args.dedupe_header
+        thread = Thread(target=server.serve_forever, args=(0.02,), daemon=True)
+        thread.start()
+        self.servers.callback(server.shutdown)
+        return f"http://127.0.0.1:{server.server_port}"
 
     def __enter__(self):
-        self.thread.start()
+        with ExitStack() as cleanup:
+            cleanup.callback(self.servers.close)
+            args, env = self.args, self.env
+            if self.providers:
+                base = self._listen()
+                if args.stripe:
+                    env.update(
+                        STRIPE_API_BASE=base,
+                        STRIPE_API_KEY="sk_test_stateproof",
+                        STRIPE_SECRET_KEY="sk_test_stateproof",
+                    )
+                if args.resend:
+                    env.update(
+                        RESEND_API_URL=base,
+                        RESEND_BASE_URL=base,
+                        RESEND_API_KEY="re_stateproof",
+                    )
+            for name, rules in args.http.items():
+                env[name] = self._listen(name, rules)
+                self.providers.add(name)
+            env["NO_PROXY"] = env["no_proxy"] = "127.0.0.1,localhost"
+            cleanup.pop_all()
         return self
 
     def __exit__(self, *exc):
         self.release.set()
-        self.server.shutdown()
-        self.server.server_close()
+        self.servers.close()
 
     def commit(self, path, data, key):
         if path not in ROUTES or ROUTES[path][0] not in self.providers:
@@ -206,28 +237,39 @@ class Simulator:
         fingerprint = hashlib.sha256(
             json.dumps(data, sort_keys=True, allow_nan=False).encode()
         ).digest()
+
+        def reply(number):
+            response = _receipt(path, data, number)
+            self.receipts[path + "/" + response["id"]] = response
+            return response
+
+        return self.record(provider, operation, fingerprint, key, reply)
+
+    def record(self, provider, operation, fingerprint, key, reply):
+        effect = (provider, operation, fingerprint)
         with self.lock:
             phase = self.phase
             if phase == "finished":
                 raise ValueError
             event = {"worker": phase, "step": f"{provider} {operation}"}
             if key and (provider, key) in self.keys:
-                prior, response = self.keys[provider, key]
-                if prior != (path, fingerprint):
+                prior, response, original = self.keys[provider, key]
+                if prior != effect:
                     self.trial["errors"].append(
                         "An idempotency key was reused for a different request."
                     )
                     raise ValueError
-                self.trial["events"].append({**event, "event": "receipt reused"})
+                self.trial["events"].append(
+                    {**event, "event": "receipt reused", "commit": original}
+                )
                 return response, False
             number = len(self.effects) + 1
-            response = _receipt(path, data, number)
-            self.effects.append((path, fingerprint))
-            self.receipts[path + "/" + response["id"]] = response
+            response = reply(number)
+            self.effects.append(effect)
             if key:
-                self.keys[provider, key] = ((path, fingerprint), response)
+                self.keys[provider, key] = (effect, response, number)
             self.trial["events"].append(
-                {**event, "event": "committed", "keyed": bool(key)}
+                {**event, "event": "committed", "commit": number, "keyed": bool(key)}
             )
             hold = phase == "start" and number == self.target
             if hold:
@@ -252,7 +294,7 @@ class Simulator:
                 "Invalid or unsupported simulated API request. Check the supported routes and idempotency keys."
             )
         if reference is None:
-            missing = self.providers - {ROUTES[path][0] for path, _ in effects}
+            missing = self.providers - {provider for provider, _, _ in effects}
             if missing:
                 raise RuntimeError(
                     f"No simulated {' or '.join(sorted(missing))} write. Check the SDK and test base URL."
@@ -265,16 +307,18 @@ class Simulator:
             extra = Counter(effects) - Counter(reference)
             missing = Counter(reference) - Counter(effects)
             for changed, label in ((extra, "Unexpected"), (missing, "Missing")):
-                for path, signature in changed:
-                    provider, operation, _ = ROUTES[path]
+                for provider, operation, signature in changed:
                     kind = (
                         "Duplicate"
-                        if changed is extra and (path, signature) in reference
+                        if changed is extra
+                        and (provider, operation, signature) in reference
                         else label
                     )
-                    self.trial["errors"].append(
-                        f"{kind} simulated {provider} {operation} after restart."
-                    )
+                    message = f"{kind} simulated {provider} {operation} after restart."
+                    if provider in self.args.http and kind == "Duplicate":
+                        index = reference.index((provider, operation, signature)) + 1
+                        message = f"Repeated {provider} {operation} after restart (matches clean write #{index})."
+                    self.trial["errors"].append(message)
             if not extra and not missing:
                 self.trial["errors"].append(
                     "Simulated operations committed in a different order."

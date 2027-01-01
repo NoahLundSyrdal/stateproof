@@ -27,6 +27,20 @@ stateproof watch --ci --verify 'npm test' -- node agent.js
 
 [Try the offline duplicate-reply example](docs/WATCH.md#see-a-duplicate-in-under-a-minute) · [Choose a checkpoint, resume command or output file](docs/WATCH.md#use-your-own-command)
 
+## Test an HTTP API without a provider adapter
+
+If your agent already reads its service URL from `ORDERS_URL`, give Watch that variable name. It starts a local service, records a write and kills the agent before it receives the reply.
+
+```sh
+stateproof watch --api ORDERS_URL -- python3 agent.py
+```
+
+Watch reports repeated, missing or changed writes after restart. By default it counts every write, even if the client sends an idempotency key. A repeated request alone cannot prove the live service created a duplicate.
+
+[Try it with curl](docs/WATCH_HTTP.md#try-a-retry-with-curl) · [Use a URL argument or several services](docs/WATCH_HTTP.md#point-an-existing-command-at-the-simulator) · [Customize responses and deduplication](docs/WATCH_HTTP.md#return-the-response-your-client-expects)
+
+Use test credentials. A hardcoded endpoint can still reach a live service.
+
 ## Would your agent charge a customer or send an email twice?
 
 Run the same command with **`--stripe`** or **`--resend`**. StateProof saves the simulated request, kills the agent before it sees the receipt, then checks what the restart actually committed. Supported clients need no code changes.
