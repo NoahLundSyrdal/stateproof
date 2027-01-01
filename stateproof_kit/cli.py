@@ -62,6 +62,7 @@ def run_scenario(adapter: RuntimeAdapter, scenario: ScenarioId) -> ScenarioResul
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="stateproof-kit", description="Agent runtime recovery conformance kit")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("watch", help="crash-test an existing command without editing the agent")
     commands.add_parser("quickstart", help="compare a lost email receipt with and without deduplication")
     commands.add_parser("init", help="generate a workflow contract and a test worker")
     commands.add_parser("check", help="run the readiness suite or --demo")
@@ -103,6 +104,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         if name == "restore":
             action.add_argument("--ref", help="specific snapshot ID (default: latest)")
     argv = list(sys.argv[1:] if argv is None else argv)
+    if argv[:1] == ["watch"]:
+        from .watch import run as watch
+
+        try:
+            return watch(argv[1:])
+        except (OSError, ValueError, RuntimeError) as exc:
+            parser.error(str(exc))
     # Keep the original desk syntax (test worker.py -- args) working.
     if argv and argv[0] in ("init", "test", "check"):
         before = argv[1:argv.index("--")] if "--" in argv else argv[1:]

@@ -11,3 +11,4 @@ runs/
 .env.*
 /build/
 /dist/
+stateproof-report/

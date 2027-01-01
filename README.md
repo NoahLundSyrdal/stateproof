@@ -2,16 +2,40 @@
 
 **Crash-test your AI agent before you deploy.** A tool saves a change, but the reply never arrives. Will your agent repeat the operation, abandon it, or finish it exactly once?
 
-StateProof runs your worker against local test tools, injects failures, then checks the saved results. Use `stateproof test` while developing and **`stateproof test --ci` to block a bad release**.
+## Test your own agent
+
+Put **`stateproof watch --`** in front of the command you already run. No code changes or configuration files required.
+
+Use a disposable local task with test credentials. The command can run three times and make real network calls. From your agent's project directory on macOS or Linux, with Python 3.10+ and Git installed, run this in your virtual environment.
+
+```sh
+python3 -m pip install --force-reinstall --no-deps git+https://github.com/NoahLundSyrdal/stateproof.git
+stateproof watch -- python3 agent.py
+```
+
+StateProof runs a clean copy, kills a second copy mid-task, then restarts it. It compares the files left behind. A worker can exit successfully both times and still produce this failure.
+
+```text
+Duplicate output in outbox.txt. Found two exact copies of the clean result.
+```
+
+**Outputs vary between runs?** Use your existing tests to judge the result. Add `--ci` for HTML, JSON and JUnit reports and require exit 0 before deployment.
+
+```sh
+stateproof watch --ci --verify 'npm test' -- node agent.js
+```
+
+[Try the offline duplicate-reply example](docs/WATCH.md#see-a-duplicate-in-under-a-minute) · [Choose a checkpoint, resume command or output file](docs/WATCH.md#use-your-own-command)
+
+The quick check covers observable results of one local restart. To catch duplicate external actions such as refunds, connect your test tools below.
 
 In our [OpenCode refund study](docs/RESTART.md), 30 of 40 jobs issued a duplicate refund after a crash with delayed status. When the service enforced a stable key for each refund, all 40 jobs refunded exactly once. Try the same failure locally with `stateproof checkout`.
 
-## Test your own agent
+## Test tool calls and eight failure scenarios
 
-**1. Set up once.** Run these commands in your agent's repo, inside its Python environment. Requires Python 3.10+, Git and macOS or Linux.
+**1. Set up once.** After installing StateProof, run these commands in your agent's repo.
 
 ```sh
-python3 -m pip install --no-deps git+https://github.com/NoahLundSyrdal/stateproof.git
 stateproof init
 stateproof test
 ```
