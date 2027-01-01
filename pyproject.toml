@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "PyYAML>=6"]
+dev = ["pytest", "PyYAML>=6", "stripe==17.2.0", "resend==2.61.3"]
 
 [project.scripts]
 stateproof = "stateproof_kit.cli:main"

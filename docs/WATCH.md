@@ -2,6 +2,8 @@
 
 Run StateProof from the directory where you normally start your agent. Pick a noninteractive task that finishes on its own. No imports, worker adapter or configuration file are required.
 
+For payments and emails, use [the local Stripe and Resend simulators](WATCH_API.md) to check committed API writes without changing supported agents.
+
 **Use a test account and disposable services.** StateProof makes two project copies. The command can run three times, incur model charges and repeat external actions. A copy is not a sandbox. Absolute paths, credentials stored in project files, external databases and network calls can still reach real systems. Use relative project paths and trusted commands.
 
 ## See a duplicate in under a minute

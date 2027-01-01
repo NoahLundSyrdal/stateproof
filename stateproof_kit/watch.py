@@ -10,11 +10,13 @@ import shutil
 import signal
 import stat
 import subprocess
+from contextlib import ExitStack
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from time import monotonic, sleep
 
 from .readiness_report import render_html, render_junit
+from .watch_api import Simulator, configure
 
 SKIP = {
     ".git",
@@ -101,6 +103,8 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
     """Supervise the command and its children. A missed kill cannot count as a pass."""
     trial["events"].append({"worker": phase, "event": "started"})
     stream = None if args.verbose else subprocess.DEVNULL
+    if args.stripe:
+        command = configure(command)
     started = monotonic()
     capture = args.stdout and phase in ("clean", "resume")
     output = (cwd.parent / "stdout").open("xb") if capture else None
@@ -149,6 +153,10 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
         if proc.returncode:
             raise RuntimeError(
                 f"{phase} exited with code {proc.returncode}. Try --verbose."
+            )
+        if trigger and args.api:
+            raise RuntimeError(
+                "No crash injected. The worker exited before the selected simulated API write."
             )
         if trigger:
             raise RuntimeError(
@@ -233,7 +241,7 @@ def _trial(scenario):
     }
 
 
-def _compare(args, command, root, report):
+def _compare(args, command, root, report, services):
     source = Path.cwd().resolve()
     if root.is_relative_to(source):
         raise ValueError(
@@ -248,7 +256,15 @@ def _compare(args, command, root, report):
     start = monotonic()
     try:
         env = _environment(clean.parent, args.env)
+        if args.api:
+            api = services.enter_context(Simulator(args, trial, env))
         duration = _launch(command, clean, env, args, trial, "clean")
+        if args.api:
+            control = api.finish()
+            print(
+                f"Clean run committed {len(control)} simulated API operation(s).",
+                flush=True,
+            )
         reference = _snapshot(clean)
         changed = _changes(before, reference)
         if args.expect:
@@ -259,11 +275,13 @@ def _compare(args, command, root, report):
             stdout = _digest(clean.parent / "stdout")
             if not stdout[0]:
                 raise RuntimeError("Clean run produced no stdout.")
-        if not changed and not args.verify and not args.stdout:
+        if not changed and not args.verify and not args.stdout and not args.api:
             raise RuntimeError(
                 "No observable file changes. Use --stdout for deterministic text or --verify with an existing test command."
             )
-        compare = args.expect or ([] if args.verify or args.stdout else changed)
+        compare = args.expect or (
+            [] if args.verify or args.stdout or args.api else changed
+        )
         for name in compare:
             trial["events"].append(
                 {"worker": "clean", "event": "changed", "step": name}
@@ -280,9 +298,21 @@ def _compare(args, command, root, report):
         report["trials"].append(trial)
         start = monotonic()
         env = _environment(restart.parent, args.env)
-        trigger = _trigger(restart, before, changed, args.after, duration)
+        if args.api:
+            api = services.enter_context(Simulator(args, trial, env))
+            trigger = api.trigger
+        else:
+            trigger = _trigger(restart, before, changed, args.after, duration)
         _launch(command, restart, env, args, trial, "start", trigger)
+        if args.api:
+            api.resume()
         _launch(args.resume or command, restart, env, args, trial, "resume")
+        if args.api:
+            effects = api.finish(control)
+            print(
+                f"Simulated commits: {len(control)} clean, {len(effects)} with restart.",
+                flush=True,
+            )
         if args.stdout:
             if _digest(restart.parent / "stdout") != stdout:
                 trial["errors"].append("Restart stdout differed from the clean result.")
@@ -340,6 +370,20 @@ def run(argv):
         epilog="Example: stateproof watch -- python agent.py",
     )
     parser.add_argument(
+        "--stripe",
+        action="store_true",
+        help="simulate Stripe payments and refunds locally",
+    )
+    parser.add_argument(
+        "--resend", action="store_true", help="simulate Resend email locally"
+    )
+    parser.add_argument(
+        "--crash-on",
+        type=int,
+        metavar="N",
+        help="kill after simulated API commit N, before its reply (default 1)",
+    )
+    parser.add_argument(
         "--after",
         type=_path,
         metavar="FILE",
@@ -389,6 +433,12 @@ def run(argv):
         "command", nargs=argparse.REMAINDER, help="-- COMMAND [ARG ...]"
     )
     args = parser.parse_args(argv)
+    args.api = args.stripe or args.resend
+    if args.api and args.after:
+        parser.error("choose an API crash or a file trigger, not both")
+    if args.crash_on is not None and (not args.api or args.crash_on < 1):
+        parser.error("--crash-on requires --stripe or --resend and a positive index")
+    args.crash_on = args.crash_on or 1
     if os.name != "posix":
         parser.error("watch needs macOS or Linux process groups")
     if not math.isfinite(args.timeout) or args.timeout <= 0:
@@ -408,6 +458,10 @@ def run(argv):
     if any(k not in os.environ for k in args.env):
         parser.error("a variable requested with --env is missing")
     checks = []
+    if args.stripe:
+        checks.append("simulated Stripe")
+    if args.resend:
+        checks.append("simulated Resend")
     if args.expect:
         checks.append("selected files")
     if args.verify:
@@ -429,12 +483,23 @@ def run(argv):
         ],
         "trials": [],
     }
+    if args.api:
+        report["scenarios"][0].update(
+            label=f"Crash after API commit {args.crash_on}",
+            hint="Persist a stable idempotency key per action and reuse it on retry. Check that every selected SDK uses the local service.",
+        )
+        print(
+            "Using local API simulators. Only configured calls are covered.", flush=True
+        )
     print(
         "Testing in project copies. Commands can make real external calls. Use test services only.",
         flush=True,
     )
-    with TemporaryDirectory(prefix="stateproof-watch-") as folder:
-        _compare(args, command, Path(folder).resolve(), report)
+    with (
+        TemporaryDirectory(prefix="stateproof-watch-") as folder,
+        ExitStack() as services,
+    ):
+        _compare(args, command, Path(folder).resolve(), report, services)
     if args.ci:
         base = Path("stateproof-report")
         base.mkdir(exist_ok=True)
@@ -450,7 +515,7 @@ def run(argv):
         print(f"Report saved to {base / 'index.html'}")
     if report["passed"]:
         print(
-            f"PASS · Clean and restarted runs passed ({scope}). External effects are unverified."
+            f"PASS · Clean and restarted runs passed ({scope}). Live services are unverified."
         )
         return 0
     print("FAIL · Recovery was not verified.")

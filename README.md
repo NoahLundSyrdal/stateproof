@@ -27,7 +27,18 @@ stateproof watch --ci --verify 'npm test' -- node agent.js
 
 [Try the offline duplicate-reply example](docs/WATCH.md#see-a-duplicate-in-under-a-minute) · [Choose a checkpoint, resume command or output file](docs/WATCH.md#use-your-own-command)
 
-The quick check covers observable results of one local restart. To catch duplicate external actions such as refunds, connect your test tools below.
+## Would your agent charge a customer or send an email twice?
+
+Run the same command with **`--stripe`** or **`--resend`**. StateProof saves the simulated request, kills the agent before it sees the receipt, then checks what the restart actually committed. Supported clients need no code changes.
+
+```sh
+stateproof watch --stripe -- python3 agent.py
+stateproof watch --resend -- node agent.js
+```
+
+In the [two-step order example](docs/WATCH_API.md#try-it-without-an-account), a crash after the email produced **two charges and two emails**. With a stable key per operation, the same restart produced **one of each**.
+
+Use test inputs only. These local simulators cover Stripe Python and Resend Python or Node. Hardcoded endpoints and unsupported clients can still reach live services. [Check compatibility and try both services together](docs/WATCH_API.md).
 
 In our [OpenCode refund study](docs/RESTART.md), 30 of 40 jobs issued a duplicate refund after a crash with delayed status. When the service enforced a stable key for each refund, all 40 jobs refunded exactly once. Try the same failure locally with `stateproof checkout`.
 
