@@ -30,7 +30,7 @@ stateproof-kit = "stateproof_kit.cli:main"
 include = ["stateproof_kit", "stateproof_kit.*"]
 
 [tool.setuptools.package-data]
-stateproof_kit = ["simulator.html"]
+stateproof_kit = ["simulator.html", "watch_fetch.cjs"]
 
 [project.urls]
 Repository = "https://github.com/NoahLundSyrdal/stateproof"

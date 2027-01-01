@@ -202,6 +202,9 @@ class Simulator:
         return f"http://127.0.0.1:{server.server_port}"
 
     def __enter__(self):
+        if self.args.offline:
+            self.args.offline.simulator = self
+            return self
         with ExitStack() as cleanup:
             cleanup.callback(self.servers.close)
             args, env = self.args, self.env
@@ -315,7 +318,9 @@ class Simulator:
                         else label
                     )
                     message = f"{kind} simulated {provider} {operation} after restart."
-                    if provider in self.args.http and kind == "Duplicate":
+                    if (
+                        provider in self.args.http or self.args.offline
+                    ) and kind == "Duplicate":
                         index = reference.index((provider, operation, signature)) + 1
                         message = f"Repeated {provider} {operation} after restart (matches clean write #{index})."
                     self.trial["errors"].append(message)

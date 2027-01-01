@@ -4,12 +4,37 @@
 
 ## Test your own agent
 
-Put **`stateproof watch --`** in front of the command you already run. No code changes or configuration files required.
+**Start with your existing Python or Node command.** Watch can find HTTP calls even when the URLs are hardcoded. No base URL settings or agent edits required.
 
-Use a disposable local task with test credentials. The command can run three times and make real network calls. From your agent's project directory on macOS or Linux, with Python 3.10+ and Git installed, run this in your virtual environment.
+Install in your project's virtual environment with Python 3.10+ and Git.
 
 ```sh
 python3 -m pip install --force-reinstall --no-deps git+https://github.com/NoahLundSyrdal/stateproof.git
+```
+
+**1. See which APIs your agent calls.** Run once with synthetic replies.
+
+```sh
+stateproof watch --discover -- python3 agent.py
+```
+
+**2. Crash after a write.** Watch records a simulated write, kills the agent before it gets the reply and checks whether the restart repeats or loses the action.
+
+```sh
+stateproof watch --auto --ci -- python3 agent.py
+```
+
+For Node, replace `python3 agent.py` with `node agent.js`. Open `stateproof-report/index.html` for the timeline.
+
+These offline modes cover Python's urllib, Requests, HTTPX and Node's built-in fetch on the paths actually executed. They require macOS with sandbox-exec or Linux with libseccomp. Use synthetic test data. If your agent needs a specific API or model reply to continue, provide a JSON response file.
+
+[Try the hardcoded order example](docs/WATCH_AUTO.md#try-it-offline) · [Supported clients and limits](docs/WATCH_AUTO.md#compatibility-and-limits)
+
+## Check files with any local command
+
+Run in a disposable environment with test credentials. Plain Watch can execute your command three times and make real network calls.
+
+```sh
 stateproof watch -- python3 agent.py
 ```
 

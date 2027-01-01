@@ -1,5 +1,7 @@
 # Test an HTTP API without a provider adapter
 
+For hardcoded URLs in supported Python and Node clients, [discover calls and test restarts offline](WATCH_AUTO.md).
+
 Use this when your agent already accepts a service URL through an environment variable or a command-line option. StateProof supplies a local HTTP server, records a write, kills the agent before it receives the reply and compares the restarted job with a clean run.
 
 **Use synthetic data and test credentials.** The simulated servers listen on loopback and never forward requests. The worker can still reach other services. A client that ignores the supplied URL could call a live system three times. Use an isolated environment with outside network access disabled if you need to prevent that. See the [workspace and environment rules](WATCH.md#workspace-and-privacy).

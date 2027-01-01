@@ -76,8 +76,8 @@ def services(args):
     """Map each test setting to a strict route table or a catch-all service."""
     header = args.dedupe_header
     if header is not None:
-        if not args.endpoints:
-            raise ValueError("--dedupe-header requires --api")
+        if not args.endpoints and not args.offline:
+            raise ValueError("--dedupe-header requires --api or --auto")
         _header(header)
     endpoints = {}
     taken = {

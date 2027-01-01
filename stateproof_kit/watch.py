@@ -108,6 +108,8 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
         command = [token.replace("{" + name + "}", env[name]) for token in command]
     if args.stripe:
         command = configure(command)
+    if args.offline:
+        command = args.offline.launch(command, cwd.parent, env, phase)
     started = monotonic()
     capture = args.stdout and phase in ("clean", "resume")
     output = (cwd.parent / "stdout").open("xb") if capture else None
@@ -129,6 +131,8 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
             elapsed = monotonic() - started
             if elapsed >= args.timeout:
                 raise RuntimeError(f"{phase} timed out after {args.timeout:g}s.")
+            if args.offline:
+                args.offline.poll()
             if trigger:
                 reason = trigger(elapsed)
                 if reason:
@@ -153,6 +157,8 @@ def _launch(command, cwd, env, args, trial, phase, trigger=None):
                         return elapsed
                     break
             sleep(0.005)
+        if args.offline:
+            args.offline.poll()
         if proc.returncode:
             raise RuntimeError(
                 f"{phase} exited with code {proc.returncode}. Try --verbose."
@@ -262,6 +268,17 @@ def _compare(args, command, root, report, services):
         if args.api:
             api = services.enter_context(Simulator(args, trial, env))
         duration = _launch(command, clean, env, args, trial, "clean")
+        if args.discover:
+            if not args.offline.routes:
+                raise RuntimeError(
+                    "No supported HTTP calls observed. Check the client and task."
+                )
+            trial["passed"] = report["passed"] = True
+            return
+        if args.offline and not api.effects:
+            raise RuntimeError(
+                "No simulated write observed. There is no crash point to test."
+            )
         if args.api:
             control = api.finish()
             print(
@@ -372,6 +389,22 @@ def run(argv):
         description="Crash and restart a local command in copies of this project. Use only disposable test services. Network calls may repeat.",
         epilog="Example: stateproof watch -- python agent.py",
     )
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--auto",
+        action="store_true",
+        help="mock supported Python HTTP clients and Node fetch offline, then crash and restart",
+    )
+    mode.add_argument(
+        "--discover",
+        action="store_true",
+        help="list observed HTTP calls in a single offline run, without a recovery verdict",
+    )
+    parser.add_argument(
+        "--responses",
+        type=Path,
+        help="offline JSON responses keyed by METHOD and full URL",
+    )
     parser.add_argument(
         "--api",
         dest="endpoints",
@@ -449,13 +482,33 @@ def run(argv):
         "command", nargs=argparse.REMAINDER, help="-- COMMAND [ARG ...]"
     )
     args = parser.parse_args(argv)
+    args.offline = None
+    if args.auto or args.discover:
+        from .watch_auto import Offline
+
+        if args.stripe or args.resend or args.endpoints:
+            parser.error("offline mocks and local API servers must run separately")
+        if args.discover and (
+            args.ci
+            or args.verify
+            or args.expect
+            or args.resume
+            or args.stdout
+            or args.crash_on is not None
+        ):
+            parser.error(
+                "--discover lists calls only. Use --auto for recovery checks and CI"
+            )
+        args.offline = Offline(args)
+    elif args.responses:
+        parser.error("--responses requires --auto or --discover")
     args.http = http_services(args)
-    args.api = args.stripe or args.resend or bool(args.http)
+    args.api = args.stripe or args.resend or bool(args.http) or bool(args.offline)
     if args.api and args.after:
         parser.error("choose an API crash or a file trigger, not both")
     if args.crash_on is not None and (not args.api or args.crash_on < 1):
         parser.error(
-            "--crash-on requires --api, --stripe or --resend and a positive index"
+            "--crash-on requires --auto, --api, --stripe or --resend and a positive index"
         )
     args.crash_on = args.crash_on or 1
     if os.name != "posix":
@@ -477,6 +530,8 @@ def run(argv):
     if any(k not in os.environ for k in args.env):
         parser.error("a variable requested with --env is missing")
     checks = [f"simulated {name}" for name in args.http]
+    if args.offline:
+        checks.append("offline HTTP mocks")
     if args.stripe:
         checks.append("simulated Stripe")
     if args.resend:
@@ -507,7 +562,7 @@ def run(argv):
             label=f"Crash after API commit {args.crash_on}",
             hint="Persist a stable idempotency key per action and reuse it on retry. Check that every selected SDK uses the local service.",
         )
-        if args.http:
+        if args.http or args.offline:
             policy = (
                 f"deduplicate by {args.dedupe_header}"
                 if args.dedupe_header
@@ -521,18 +576,31 @@ def run(argv):
                 f"Generic HTTP default: {policy}. Fixture rules can override it.",
                 flush=True,
             )
+        if not args.offline:
+            print(
+                "Using local API simulators. Only configured calls are covered.",
+                flush=True,
+            )
+    if args.offline:
         print(
-            "Using local API simulators. Only configured calls are covered.", flush=True
+            "Offline test. Only calls made through supported clients on this run are visible.",
+            flush=True,
         )
-    print(
-        "Testing in project copies. Commands can make real external calls. Use test services only.",
-        flush=True,
-    )
+    else:
+        print(
+            "Testing in project copies. Commands can make real external calls. Use test services only.",
+            flush=True,
+        )
     with (
         TemporaryDirectory(prefix="stateproof-watch-") as folder,
         ExitStack() as services,
     ):
         _compare(args, command, Path(folder).resolve(), report, services)
+    if args.discover:
+        print(
+            f"{len(args.offline.routes)} distinct HTTP routes observed. No recovery test run."
+        )
+        return 0 if report["passed"] else 1
     if args.ci:
         base = Path("stateproof-report")
         base.mkdir(exist_ok=True)

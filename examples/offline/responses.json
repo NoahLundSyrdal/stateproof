@@ -1,0 +1,10 @@
+{
+  "GET https://inventory.invalid/v1/books": {
+    "json": {"ok": true, "remaining": 3}
+  },
+  "POST https://orders.invalid/v1/orders": {
+    "status": 201,
+    "json": {"id": "order-42"},
+    "idempotency_header": "Idempotency-Key"
+  }
+}

@@ -13,6 +13,7 @@ def main():
     with ZipFile(args.out, "w", compression=ZIP_DEFLATED) as z:
         for file in sorted((root / "stateproof_kit").glob("*.py")):
             z.write(file, file.relative_to(root))
+        z.write(root / "stateproof_kit/watch_fetch.cjs", "stateproof_kit/watch_fetch.cjs")
         z.write(root / "LICENSE", "LICENSE")
         z.writestr(
             "__main__.py",
