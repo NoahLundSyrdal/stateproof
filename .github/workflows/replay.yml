@@ -1,10 +1,17 @@
-name: Publish LibreDesk replay
+name: Publish StateProof site
 
 on:
   push:
     branches: [main]
     paths:
+      - web/home/**
       - docs/libredesk.html
+      - docs/libredesk-preview.png
+      - scripts/build_site.py
+      - scripts/build_quickstart.py
+      - stateproof_kit/**
+      - examples/offline/agent.py
+      - LICENSE
       - .github/workflows/replay.yml
   workflow_dispatch:
 
@@ -23,10 +30,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Stage the standalone replay only
-        run: |
-          mkdir _site
-          cp docs/libredesk.html _site/index.html
+      - name: Build the site and verify both recovery examples
+        run: python3 scripts/build_site.py _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site

@@ -4,17 +4,17 @@ A customer had a $7 credit toward a promised $15 refund. They asked for the rema
 
 After restart, health checks passed for more than five minutes. A new customer got a credit, a receipt and a reply. **The first customer was still waiting.** Their conversation was open and assigned, the credit was in the test ledger, and the test inbox was empty.
 
-[Replay the tickets](https://noahlundsyrdal.github.io/stateproof/) · [Results](#what-we-measured) · [Practical fixes](#how-to-protect-your-agent) · [Evidence and offline audit](../results/libredesk/)
+[Replay the tickets](https://noahlundsyrdal.github.io/stateproof/libredesk/) · [Results](#what-we-measured) · [Practical fixes](#how-to-protect-your-agent) · [Evidence and offline audit](../results/libredesk/)
 
 ## Replay the tickets
 
-[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Choose a conversation, then press **Replay** or drag the slider to an event. Chat bubbles show the original messages. Internal events show when LibreDesk stopped, restarted and checked the refund. Expand a payment to see when it was saved and whether a receipt went out. On a phone, tap **Chats** to switch tickets and the refunded amount to see the payment history.
+[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/libredesk/). Choose a conversation, then press **Replay** or drag the slider to an event. Chat bubbles show the original messages. Internal events show when LibreDesk stopped, restarted and checked the refund. Expand a payment to see when it was saved and whether a receipt went out. On a phone, tap **Chats** to switch tickets and the refunded amount to see the payment history.
 
-[![Reconstructed support inbox showing the $8 refund, server restart and missing reply](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
+[![Reconstructed support inbox showing the $8 refund, server restart and missing reply](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/libredesk/)
 
 For offline use, [download the ZIP](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html`. A repository checkout includes [the same file](libredesk.html).
 
-Each replay shows a different order. Choose [no follow-up](https://noahlundsyrdal.github.io/stateproof/#restart), [current lookup](https://noahlundsyrdal.github.io/stateproof/#current), [injected stale read](https://noahlundsyrdal.github.io/stateproof/#stale) or [Stripe sandbox](https://noahlundsyrdal.github.io/stateproof/#stripe). You can also expand the records below.
+Each replay shows a different order. Choose [no follow-up](https://noahlundsyrdal.github.io/stateproof/libredesk/#restart), [current lookup](https://noahlundsyrdal.github.io/stateproof/libredesk/#current), [injected stale read](https://noahlundsyrdal.github.io/stateproof/libredesk/#stale) or [Stripe sandbox](https://noahlundsyrdal.github.io/stateproof/libredesk/#stripe). You can also expand the records below.
 
 <details>
 <summary><strong>NB-33325 · No follow-up</strong> — Will the server finish the job on its own?</summary>

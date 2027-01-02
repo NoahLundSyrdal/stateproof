@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StateProof — Crash-test your AI agent before deployment</title>
+  <meta name="description" content="Find duplicate orders, repeated refunds and missed steps after a restart. Test your Python or Node agent locally with simulated APIs, without editing its code.">
+  <script>
+    function oldReplay() {
+      if (['#stale', '#stripe', '#current', '#restart'].includes(location.hash))
+        location.replace('./libredesk/' + location.hash);
+    }
+    oldReplay();
+    addEventListener('hashchange', oldReplay);
+  </script>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="26" height="26">StateProof</a>
+    <a href="./libredesk/">Case study</a>
+    <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/GUIDE.md">Docs</a>
+    <a href="https://github.com/NoahLundSyrdal/stateproof">GitHub ↗</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" id="test">
+    <div class="intro">
+      <h1>Crash-test your agent before you deploy.</h1>
+      <p>The order went through. Your agent crashed before it got the receipt. <strong>Will it place the order twice?</strong></p>
+      <p>StateProof runs your agent normally, then kills and restarts it after a simulated API write. Compare the two runs to spot repeated actions and missing steps.</p>
+      <a href="#example">See a duplicate order ↓</a>
+    </div>
+    <div class="builder">
+      <div class="heading">
+        <h2>Test your agent</h2>
+        <div class="presets" role="group" aria-label="Example commands">
+          <button type="button" id="python" aria-pressed="true">Python</button>
+          <button type="button" id="node" aria-pressed="false">Node.js</button>
+        </div>
+      </div>
+      <label for="agent">How do you start your agent?</label>
+      <input type="text" id="agent" spellcheck="false" autocomplete="off" autocapitalize="off" value="python3 agent.py" aria-describedby="hint error">
+      <p id="hint">Pick a trusted task that writes to an API and exits. Use test data. No code changes or pip install needed.</p>
+      <p id="error" role="alert" hidden></p>
+      <details id="settings">
+        <summary>Test options and model replies</summary>
+        <label><input type="checkbox" id="installed"> I already have the StateProof CLI</label>
+        <label><input type="checkbox" id="discover"> Only list API calls on the first run</label>
+        <label><input type="checkbox" id="responses"> Use responses.json for model and API calls</label>
+        <label><input type="checkbox" id="dedupe"> My API honors Idempotency-Key</label>
+        <label>Crash after write number <input id="write" type="number" min="1" max="999" value="1" required></label>
+        <p>Calling a model? Provide a sample reply and mark the model request as <code>"effect": false</code> so the test interrupts the business action. <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/WATCH_AUTO.md#try-it-offline">Response file guide ↗</a></p>
+      </details>
+      <pre><code id="command">curl -fsSLO https://noahlundsyrdal.github.io/stateproof/stateproof.pyz &amp;&amp;
+python3 stateproof.pyz watch --auto --ci -- python3 agent.py</code></pre>
+      <button type="button" class="copy" id="copy">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2h1"/></svg>
+        <span aria-live="polite">Copy test commands</span>
+      </button>
+      <p class="next">Paste into a terminal in your agent’s project folder. <span id="after">Then open <code>stateproof-report/index.html</code>.</span><span id="inventory" hidden>Review the calls in your terminal, then turn off listing to run the crash test.</span></p>
+    </div>
+  </section>
+  <details class="support">
+    <summary>Will it work with my agent?<span>Python 3.10+ · Node.js 18+ · macOS or Linux</span></summary>
+    <div>
+      <p><strong>Run locally.</strong> Activate your agent’s environment. Python 3.10+ is required even for Node. The download saves <code>stateproof.pyz</code> in your current directory. No agent edits or package install needed. Your command stays in this browser.</p>
+      <p><strong>Use a test task.</strong> The runner uses project copies and blocks network access with macOS sandbox-exec or Linux libseccomp. Absolute file paths can still reach local data. Only run trusted code.</p>
+      <p><strong>Simulate your APIs.</strong> Python urllib, Requests, HTTPX and Node’s built-in fetch get synthetic replies. POST, PUT, PATCH and DELETE count as writes. For LLM calls, set <code>"effect": false</code> in a <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/WATCH_AUTO.md#try-it-offline">response file</a> so the crash hits the business action.</p>
+      <p><strong>Check the scope.</strong> A pass covers only the paths taken with these replies. It cannot confirm how a live provider handles retries or restart a hosted URL. <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/GUIDE.md">Other runtimes and file checks ↗</a></p>
+    </div>
+  </details>
+  <section class="example" id="example">
+    <div class="heading">
+      <h2>One order. Two successful exits.</h2>
+      <label class="toggle"><input type="checkbox" role="switch" id="honor">Honor Idempotency-Key</label>
+    </div>
+    <p>These runs use the <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/examples/offline/agent.py">same order script</a>. Change how the simulated API handles a retry.</p>
+    <div class="trace">
+      <div class="track"><strong>Normal run</strong><span>Order saved</span><span class="quiet">Receipt returned</span><span>Exit 0</span><b>1 order</b></div>
+      <div class="track"><strong>With restart</strong><span>Order saved</span><span class="kill">Crash before reply</span><span id="retry">Order saved again</span><b id="total">2 orders</b></div>
+    </div>
+    <div class="outcome" aria-live="polite">
+      <p id="finding">The restarted agent exited normally, but its retry created a second order.</p>
+      <a id="report" href="./reports/duplicate/">View failed report →</a>
+    </div>
+  </section>
+  <section class="study">
+    <a href="./libredesk/" tabindex="-1" aria-hidden="true"><img src="libredesk-preview.png" loading="lazy" alt=""></a>
+    <div>
+      <small>Case study / LibreDesk</small>
+      <h2>The server came back. Ten tickets stayed unanswered.</h2>
+      <p>A refund was saved, but the customer never got a reply. Across three crashes, none of the ten interrupted conversations resumed while we watched. The restarted server handled a new ticket.</p>
+      <a href="./libredesk/">Replay the support inbox →</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a href="#test">Test your agent ↑</a><a href="https://github.com/NoahLundSyrdal/stateproof#make-it-a-deployment-check">Use in CI</a><a href="https://github.com/NoahLundSyrdal/stateproof">Source ↗</a></footer>
+</body>
+</html>

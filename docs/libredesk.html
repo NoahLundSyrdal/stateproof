@@ -493,12 +493,13 @@ SOFTWARE.
 </symbol>
 </defs></svg>
 <header class="row topbar">
-  <a class="brand" href="https://github.com/NoahLundSyrdal/stateproof">
+  <a class="brand" href="https://noahlundsyrdal.github.io/stateproof/">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 3h22l-5 5H1zm0 7h17l5 5H6zm5 7h17l-5 5H1z"/></svg>StateProof
   </a>
   <span class="slash">/</span>
   <span class="context">LibreDesk replay</span>
   <span class="spacer"></span>
+  <a class="jump" href="https://noahlundsyrdal.github.io/stateproof/#test">Test your agent</a>
   <a class="jump" href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/LIBREDESK.md">Case study <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
   <a class="jump" href="https://github.com/NoahLundSyrdal/stateproof/tree/main/results/libredesk">Evidence <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
   <button class="tool only-small" id="mobileAbout" aria-label="About these replays"><svg><use href="#i-info"/></svg></button>
@@ -585,6 +586,7 @@ SOFTWARE.
   <p>The chat bubbles contain the original text. Internal events appear between them. We used the dropped connection to mark the crash, a health check to mark recovery, and the final database snapshot to confirm replies. All times are UTC.</p>
   <p>The player advances by event and skips idle time. Use Space to play or pause, and ← or → to step. Expand a refund to see receipt times or a tool call to see its inputs.</p>
   <p>We used LibreDesk 19c40ed with GPT-6.2 Sol in one deployment. The store hid one refund for one read in the stale test. Stripe sandbox reads had no added delay.</p>
+  <p><a href="https://noahlundsyrdal.github.io/stateproof/#test">Crash-test your own agent</a></p>
   <a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/LIBREDESK.md">Case study and practical fixes</a> · <a href="https://github.com/NoahLundSyrdal/stateproof/tree/main/results/libredesk">Evidence</a>
 </dialog>
 <div role="status" class="sr" id="status"></div>
@@ -1229,7 +1231,7 @@ function about() {
 }
 let copyTimeout;
 $("copy").onclick=async()=>{
-  const url="https://noahlundsyrdal.github.io/stateproof/#"+cases[selected].id;
+  const url="https://noahlundsyrdal.github.io/stateproof/libredesk/#"+cases[selected].id;
   try {
     await navigator.clipboard.writeText(url);
     $("copy").replaceChildren(icon("check"),node("span","","Copied"));
