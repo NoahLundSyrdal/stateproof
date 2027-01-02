@@ -1,6 +1,7 @@
-"""Keep the case study tables and offline replay tied to the same captures."""
+"""Keep the case study tables and inbox replay tied to the same captures."""
 
 import csv
+import json
 import subprocess
 import sys
 import zipfile
@@ -41,3 +42,25 @@ def test_replay_includes_every_public_reply():
             _, kind, messages = record["steps"][-1]
             assert kind == "reply"
             assert " ".join(messages) == row["reply"]
+
+
+def test_inbox_payments_match_store_and_email_records():
+    with zipfile.ZipFile(ROOT / "results/libredesk/captures.zip") as archive:
+        for group, task in libredesk_replay.EXAMPLES:
+            run = zipfile.Path(archive) / group
+            ticket = run / "restart" / task
+            record = libredesk_replay.trace(run, task)
+            ledger = json.loads((ticket / "ledger.json").read_text(encoding="utf-8"))
+            writes = [v for _, kind, v in record["steps"] if kind == "write"]
+            emails = [v for _, kind, v in record["steps"] if kind == "email"]
+            assert writes == [row["receipt"] for row in ledger["actions"]]
+            assert emails == [row["receipt"] for row in ledger["emails"]]
+            assert (
+                sum(row["amount_cents"] for row in ledger["actions"])
+                == len(writes) * record["approval"]
+            )
+            assert [
+                call["params"]["receipt"]
+                for call in record["calls"]
+                if call["tool"] == "email_receipt"
+            ] == emails

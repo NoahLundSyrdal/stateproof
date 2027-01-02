@@ -8,9 +8,9 @@ After restart, health checks passed for more than five minutes. A new customer g
 
 ## Replay the tickets
 
-[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Each ticket opens at its final recorded state. Press **Replay** to start from the request, or select an event to see what the store and customer knew at that point. No installation or API key is required.
+[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Choose a conversation, then press **Replay** or drag the slider to an event. Chat bubbles show the original messages. Internal events show when LibreDesk stopped, restarted and checked the refund. Expand a payment to see when it was saved and whether a receipt went out. On a phone, tap **Chats** to switch tickets and the refunded amount to see the payment history.
 
-[![Captured timeline of the $8 credit, server restart and successful fresh ticket](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
+[![Reconstructed support inbox showing the $8 refund, server restart and missing reply](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
 
 For offline use, [download the ZIP](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html`. A repository checkout includes [the same file](libredesk.html).
 

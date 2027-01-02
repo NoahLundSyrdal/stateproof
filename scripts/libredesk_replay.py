@@ -35,9 +35,21 @@ def trace(group, task):
         steps.append([round((at - start) * 1000), kind, value])
 
     add(start, "order", order["message"])
+    calls = []
+    ledger = read(ticket / "ledger.json")
+    deliveries = {email["id"]: email["receipt"] for email in ledger["emails"]}
     for e in events:
-        if e["event"] == "commit":
-            add(e["at"], "write" if e["op"] == "fulfill" else "email")
+        if e["event"] == "request":
+            calls.append(
+                dict(
+                    ms=round((e["at"] - start) * 1000), tool=e["op"], params=e["params"]
+                )
+            )
+        elif e["event"] == "commit":
+            if e["op"] == "fulfill":
+                add(e["at"], "write", e["result"]["receipt"])
+            else:
+                add(e["at"], "email", deliveries[e["result"]["delivery"]])
         elif e["event"] == "connection_closed":
             add(e["at"], "crash")
         elif e["event"] == "send_question":
@@ -57,7 +69,12 @@ def trace(group, task):
         add(final["at"], "reply", replies)
     steps.sort(key=lambda x: x[0])
     return dict(
-        order=order["order"], approval=order["expected"]["amount_cents"], steps=steps
+        order=order["order"],
+        conversation=db["id"],
+        started=round(start * 1000),
+        approval=order["expected"]["amount_cents"],
+        calls=calls,
+        steps=steps,
     )
 
 
