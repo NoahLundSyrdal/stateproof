@@ -8,7 +8,7 @@ After restart, health checks passed for more than five minutes. A new customer g
 
 ## Replay the tickets
 
-[**Download the interactive replay**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.html) and open `libredesk.html` in a browser. If you see source text, use **Download raw file** on the [file page](libredesk.html). The file works offline. Select a ticket and press Play, or click any event to compare the ledger, inbox and chat at that point.
+[**Download the interactive replay (.zip)**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html` in a browser. If you cloned the repository, open [the same file](libredesk.html) from your checkout. The file works offline. Select a ticket and press Play, or click any event to compare the ledger, inbox and chat at that point.
 
 ![Captured timeline of the $8 credit, server restart and successful fresh ticket](libredesk-preview.png)
 

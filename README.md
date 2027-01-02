@@ -6,7 +6,7 @@
 
 We crashed a full LibreDesk server three times while its AI assistant was handling live-chat requests. **All 10 uninterrupted controls finished. None of the 10 interrupted tickets resumed on its own** during 30 or 315 seconds of observation. The restarted server passed health checks and handled a fresh ticket.
 
-[**Replay four tickets**](docs/LIBREDESK.md#replay-the-tickets) · [**Inspect the evidence**](results/libredesk/) · [**Practical fixes**](docs/LIBREDESK.md#how-to-protect-your-agent) · [Test your own agent](#test-your-own-agent)
+[**Read the case study**](docs/LIBREDESK.md) · [**Download replay (.zip)**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip) · [**Inspect the evidence**](results/libredesk/) · [**Practical fixes**](docs/LIBREDESK.md#how-to-protect-your-agent) · [Test your own agent](#test-your-own-agent)
 
 [![Order NB-33325 after restart. The test ledger shows an $8 refund, no email and no chat reply. The same server completed a new ticket.](docs/libredesk-preview.png)](docs/LIBREDESK.md#replay-the-tickets)
 

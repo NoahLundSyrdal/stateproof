@@ -72,4 +72,11 @@ def render():
 
 
 if __name__ == "__main__":
-    PAGE.write_text(render(), encoding="utf-8")
+    page = render().encode("utf-8")
+    PAGE.write_bytes(page)
+    with zipfile.ZipFile(PAGE.with_suffix(".zip"), "w") as archive:
+        archive.writestr(
+            zipfile.ZipInfo(PAGE.name, (2027, 1, 1, 0, 0, 0)),
+            page,
+            compress_type=zipfile.ZIP_DEFLATED,
+        )
