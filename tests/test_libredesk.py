@@ -1,5 +1,6 @@
 """Keep the case study tables and offline replay tied to the same captures."""
 
+import csv
 import subprocess
 import sys
 import zipfile
@@ -25,3 +26,18 @@ def test_libredesk_replay_is_current():
     with zipfile.ZipFile(page.with_suffix(".zip")) as archive:
         assert archive.namelist() == [page.name]
         assert archive.read(page.name) == page.read_bytes()
+
+
+def test_replay_includes_every_public_reply():
+    evidence = ROOT / "results/libredesk"
+    with zipfile.ZipFile(evidence / "captures.zip") as archive:
+        for group, task in libredesk_replay.EXAMPLES[1:]:
+            record = libredesk_replay.trace(zipfile.Path(archive) / group, task)
+            table = group.split("/")[0] + ".csv"
+            with (evidence / table).open(encoding="utf-8", newline="") as rows:
+                row = next(
+                    r for r in csv.DictReader(rows) if r["order"] == record["order"]
+                )
+            _, kind, messages = record["steps"][-1]
+            assert kind == "reply"
+            assert " ".join(messages) == row["reply"]

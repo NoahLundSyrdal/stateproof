@@ -54,7 +54,7 @@ def trace(group, task):
             for msg in db["messages"]
             if msg["type"] == "outgoing" and not msg["private"]
         ]
-        add(final["at"], "reply", replies[-1])
+        add(final["at"], "reply", replies)
     steps.sort(key=lambda x: x[0])
     return dict(
         order=order["order"], approval=order["expected"]["amount_cents"], steps=steps

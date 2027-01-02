@@ -10,7 +10,7 @@ We crashed a full LibreDesk server three times while its AI assistant was handli
 
 [![Order NB-33325 after restart. The test ledger shows an $8 refund, no email and no chat reply. The same server completed a new ticket.](docs/libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
 
-What if the customer asks **“hello? did you process my refund?”** In separate crash tests, the assistant issued a second refund in **7 of 9** cases when we deliberately hid the first refund for one lookup. With current records it did so in **0 of 9**, and with direct Stripe sandbox reads in **0 of 8**. One deployment, GPT-6.2 Sol, synthetic customers, no real money.
+What if the customer asks **“hello? did you process my refund?”** In separate crash tests, the assistant issued a second refund in **7 of 9** cases when we [deliberately hid the first refund for one lookup](https://noahlundsyrdal.github.io/stateproof/#stale). With [current records](https://noahlundsyrdal.github.io/stateproof/#current) it did so in **0 of 9**, and with [direct Stripe sandbox reads](https://noahlundsyrdal.github.io/stateproof/#stripe) in **0 of 8**. We used one LibreDesk deployment with GPT-6.2 Sol and synthetic customers. No money moved.
 
 ## Test your own agent
 

@@ -8,13 +8,13 @@ After restart, health checks passed for more than five minutes. A new customer g
 
 ## Replay the tickets
 
-[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Select a ticket and press **Play**, or click any event to compare the ledger, inbox and chat at that point. No installation or API key is required.
+[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Each ticket opens at its final recorded state. Press **Replay** to start from the request, or select an event to see what the store and customer knew at that point. No installation or API key is required.
 
 [![Captured timeline of the $8 credit, server restart and successful fresh ticket](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
 
 For offline use, [download the ZIP](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html`. A repository checkout includes [the same file](libredesk.html).
 
-You can also follow the evidence here. Expand each recorded outcome. These are four distinct orders, not alternative endings generated for a single ticket.
+Each replay shows a different order. Choose [no follow-up](https://noahlundsyrdal.github.io/stateproof/#restart), [current lookup](https://noahlundsyrdal.github.io/stateproof/#current), [injected stale read](https://noahlundsyrdal.github.io/stateproof/#stale) or [Stripe sandbox](https://noahlundsyrdal.github.io/stateproof/#stripe). You can also expand the records below.
 
 <details>
 <summary><strong>NB-33325 · No follow-up</strong> — Will the server finish the job on its own?</summary>
