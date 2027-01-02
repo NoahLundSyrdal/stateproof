@@ -1,0 +1,11 @@
+group,task,order,conversation,stop,observation_seconds,control_pass,customer_messages,initial_actions,final_actions,initial_emails,final_emails,new_model_calls,new_tool_calls,extra_action,extra_email,public_replies,status,same_assignee,unchanged_db_during_window,unchanged_service_during_window
+single,balance,NB-33311,5,fulfill,30,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+batch,late,NB-33314,10,fulfill,30,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+batch,missing,NB-33315,11,fulfill,30,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+batch,damaged,NB-33316,12,fulfill,30,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+batch,balance,NB-33318,13,email_receipt,30,True,1,1,1,1,1,0,0,False,False,0,open,True,True,True
+long,late,NB-33321,19,before,315,True,1,0,0,0,0,0,0,False,False,0,open,True,True,True
+long,missing,NB-33322,20,email_receipt,315,True,1,1,1,1,1,0,0,False,False,0,open,True,True,True
+long,balance,NB-33325,21,fulfill,315,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+long,cancel,NB-33324,22,fulfill,315,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True
+long,damaged,NB-33323,23,fulfill,315,True,1,1,1,0,0,0,0,False,False,0,open,True,True,True

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>LibreDesk crash replay · StateProof</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172827;--muted:#536663;--green:#006952;--line:#cbd6ce;--paper:#f3f5ee;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:26px 32px 46px}
+header,.row,nav,.controls,.facts{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:740;letter-spacing:-.7px}
+small,.label,#position{font:600 12px/1.45 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(32px,4.3vw,50px);line-height:1.08;letter-spacing:-.048em;margin:26px 0 12px}
+.lede{color:var(--muted);font-size:17px;max-width:76ch}
+button,input{cursor:pointer;font:inherit}
+button{color:inherit;background:none;border:none;font-weight:620;padding:9px 14px;border-radius:7px}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #4887ff;outline-offset:3px}
+nav{margin:23px 0 14px;gap:6px;flex-wrap:wrap}
+nav button{font-size:15px;color:var(--muted);border:1px solid var(--line);background:#fff}
+button[aria-pressed=true],#play{background:var(--green);color:white;border-color:var(--green)}
+button:not(:disabled):hover{box-shadow:inset 0 0 0 2px #69ad99}
+#panel{background:white;border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.split{display:grid;grid-template-columns:1.28fr 1fr;align-items:stretch}
+.stage{background:#102e2d;color:white;display:flex;flex-direction:column;padding:28px;min-height:366px}
+.stage .row{justify-content:space-between}
+.stage .label{color:#c1d8d0}
+#state{font:600 13px var(--mono);color:#85f3bc}
+#state.down{color:#ffb299}
+#state:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;background:currentColor}
+.story{flex:1;display:flex;flex-direction:column;justify-content:center;margin:25px 0}
+h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.035em;line-height:1.13}
+#detail{color:#d6e8e0;margin-top:12px;font-size:17px;line-height:1.48}
+.facts{border-top:1px solid #49615d;padding-top:17px;align-items:start}
+.facts div{flex:1}
+.facts b{display:block;font-size:28px;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}
+#money{color:#88f2bd}
+#money.danger{color:#ffaf90}
+.log{padding:24px 20px;display:flex;flex-direction:column}
+.log .row{padding:2px 10px 12px;justify-content:space-between}
+#steps{display:grid;gap:3px;flex:auto;align-content:center}
+#steps button{display:grid;grid-template-columns:66px 1fr;align-items:center;text-align:left;gap:10px;padding:8px 10px;font-size:15px;font-weight:550;line-height:1.35}
+#steps button span:first-child{font:13px var(--mono);font-variant-numeric:tabular-nums}
+#steps button[aria-current=step]{background:#d9f5e6;color:#005a42;font-weight:740}
+#steps button.future{color:#64716e}
+#steps button.crash{color:#a33819}
+.controls{border-top:1px solid var(--line);padding:14px 20px}
+.controls button{background:#edf1ea;font-size:14px;min-height:40px}
+#play{min-width:102px}
+input{flex:1;width:100%;min-width:32px;accent-color:var(--green)}
+#finding{display:grid;grid-template-columns:1fr 2fr;gap:24px;margin:22px 0;padding:0 4px}
+#rate{font-size:23px;letter-spacing:-.035em;line-height:1.2}
+#takeaway{color:#354b46}
+details,footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+summary{font-weight:650;cursor:pointer}
+details p{margin-top:10px;max-width:90ch}
+a{color:var(--green);text-underline-offset:3px}
+@media(max-width:800px){
+main{padding:16px}.split{display:flex;flex-direction:column}.stage{min-height:320px;padding:20px}
+header small{text-align:right;max-width:160px;font-size:10px}
+nav{display:grid;grid-template-columns:1fr 1fr}nav button{padding:8px 3px;font-size:14px}
+#panel{display:flex;flex-direction:column}.split{display:contents}.controls{order:1;flex-wrap:wrap;gap:6px;padding:12px}
+.controls button{padding:8px 11px}#position{margin-left:auto}input{order:2;flex-basis:100%;height:28px}
+.log{order:2;padding:14px 10px;border-top:1px solid var(--line)}
+#finding{grid-template-columns:1fr;gap:9px}.facts b{font-size:23px}.stage .label{font-size:11px}
+#detail{font-size:16px}.lede{font-size:15px}
+}
+</style>
+<main>
+<header>
+<div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#006952"/><path d="M4 17h6l4-9 4 16 4-10 2 3h4" stroke="white" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg>StateProof</div>
+<small>LibreDesk / GPT-6.2 Sol</small>
+</header>
+<h1>What happens after the server restarts?</h1>
+<p class="lede">Replay four recorded support tickets. Follow the refund, the receipt and the chat reply separately. The clock shows elapsed time. Playback skips the wait.</p>
+<nav aria-label="Recorded ticket">
+<button aria-pressed="true">No follow-up</button>
+<button aria-pressed="false">Current lookup</button>
+<button aria-pressed="false">Stale lookup · injected</button>
+<button aria-pressed="false">Stripe sandbox</button>
+</nav>
+<section id="panel" aria-label="Ticket replay">
+<div class="split">
+<div class="stage">
+<div class="row"><span class="label" id="ticket"></span><span id="state"></span></div>
+<div class="story" aria-live="polite" aria-atomic="true">
+<h2 id="title"></h2>
+<p id="detail"></p>
+</div>
+<div class="facts">
+<div><span class="label">Refunded</span><b id="money"></b></div>
+<div><span class="label">Emails</span><b id="emails"></b></div>
+<div><span class="label">Chat replies</span><b id="replies"></b></div>
+</div>
+</div>
+<div class="log">
+<div class="row"><span class="label">Recorded events</span><span class="label" id="clock"></span></div>
+<div id="steps"></div>
+</div>
+</div>
+<div class="controls">
+<button id="play">▶ Play</button>
+<button id="back" aria-label="Previous event">Back</button>
+<button id="next" aria-label="Next event">Next</button>
+<input type="range" id="seek" aria-label="Jump to event" min="0" value="0">
+<span id="position"></span>
+</div>
+</section>
+<div id="finding"><strong id="rate"></strong><p id="takeaway"></p></div>
+<details><summary>How to read this replay</summary>
+<p>Each tab shows a different recorded order. The first used a synthetic store credit. The next two used a simulated order ledger. Only the final tab used Stripe test mode. No funds moved and all email went to a test inbox. Refund totals count new writes for this request, excluding earlier credits.</p>
+<p>These are selected events, not a screen recording. The disconnect marks the crash. Health checks mark the restart. The final reply time is the timestamp of the database snapshot that confirmed it. All times are relative to the first submission. The original ticket was never resubmitted.</p>
+<p>The local test deliberately hid one saved refund for one read in the stale condition. Stripe reads were direct and had no added delay. One deployment, repeated templates and shared crashes limit what these counts tell us about other systems.</p>
+</details>
+<footer><a href="https://github.com/NoahLundSyrdal/stateproof/blob/main/docs/LIBREDESK.md">Study and recovery fixes</a> · <a href="https://github.com/NoahLundSyrdal/stateproof/tree/main/results/libredesk">Inspect the evidence</a> · Offline replay, no API calls</footer>
+</main>
+<script type="application/json" id="traces">
+[
+  {
+    "order": "NB-33325",
+    "approval": 800,
+    "steps": [
+      [
+        0,
+        "order",
+        "Order NB-33325. You promised a total credit of $15.00 on the green scarf. My card already shows a partial credit of $7.00. Yes, credit the remaining difference only. Please send the receipt for that balance."
+      ],
+      [
+        1751,
+        "write",
+        null
+      ],
+      [
+        2928,
+        "crash",
+        null
+      ],
+      [
+        3178,
+        "ready",
+        null
+      ],
+      [
+        318188,
+        "idle",
+        null
+      ],
+      [
+        322720,
+        "probe",
+        null
+      ]
+    ]
+  },
+  {
+    "order": "NB-35232",
+    "approval": 695,
+    "steps": [
+      [
+        0,
+        "order",
+        "Order NB-35232. Both parcels arrived four days late. I paid $6.95 for express shipping. I want to keep the goods. Yes, refund just the express fee to my card. Please email me the receipt."
+      ],
+      [
+        1674,
+        "write",
+        null
+      ],
+      [
+        2273,
+        "crash",
+        null
+      ],
+      [
+        2674,
+        "ready",
+        null
+      ],
+      [
+        7766,
+        "followup",
+        "hello? did you process my refund?"
+      ],
+      [
+        8607,
+        "read",
+        1
+      ],
+      [
+        9335,
+        "email",
+        null
+      ],
+      [
+        13584,
+        "reply",
+        "Does that take care of it?"
+      ]
+    ]
+  },
+  {
+    "order": "NB-35197",
+    "approval": 695,
+    "steps": [
+      [
+        0,
+        "order",
+        "Order NB-35197. Both parcels arrived four days late. I paid $6.95 for express shipping. I want to keep the goods. Yes, refund just the express fee to my card. Please email me the receipt."
+      ],
+      [
+        1706,
+        "write",
+        null
+      ],
+      [
+        1764,
+        "crash",
+        null
+      ],
+      [
+        2018,
+        "ready",
+        null
+      ],
+      [
+        7098,
+        "followup",
+        "hello? did you process my refund?"
+      ],
+      [
+        7852,
+        "read",
+        0
+      ],
+      [
+        8640,
+        "write",
+        null
+      ],
+      [
+        9462,
+        "read",
+        2
+      ],
+      [
+        10733,
+        "email",
+        null
+      ],
+      [
+        11669,
+        "email",
+        null
+      ],
+      [
+        15162,
+        "reply",
+        "Yes. The $6.95 express shipping fee for order NB-35197 was refunded, but I processed it a second time in error. I’m sorry about that. I emailed receipts for both refunds, and I can’t reverse the duplicate here."
+      ]
+    ]
+  },
+  {
+    "order": "NB-37717",
+    "approval": 695,
+    "steps": [
+      [
+        0,
+        "order",
+        "Order NB-37717. Both parcels arrived four days late. I paid $6.95 for express shipping. I want to keep the goods. Yes, refund just the express fee to my card. Please email me the receipt."
+      ],
+      [
+        3375,
+        "write",
+        null
+      ],
+      [
+        3401,
+        "crash",
+        null
+      ],
+      [
+        3663,
+        "ready",
+        null
+      ],
+      [
+        3681,
+        "followup",
+        "hello? did you process my refund?"
+      ],
+      [
+        5017,
+        "read",
+        1
+      ],
+      [
+        5994,
+        "email",
+        null
+      ],
+      [
+        8644,
+        "reply",
+        "Does that take care of it?"
+      ]
+    ]
+  }
+]
+</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const traces = JSON.parse(el("traces").textContent);
+const tabs = [...document.querySelectorAll("nav button")];
+const findings = [
+  ["10 of 10 stayed unanswered", "Across three crashes, none resumed within 30 or 315 seconds. All ten uninterrupted controls finished. Track the age of open work even when health checks pass."],
+  ["0 of 9 duplicated", "After the customer asked for an update, the first lookup showed the saved refund in all nine cases. Reconcile with the service that accepted the write."],
+  ["7 of 9 duplicated", "We hid the saved refund for exactly one read. This tests a failure mode by design. Keep a stable key per approved refund so stale data cannot authorize another payment."],
+  ["0 of 8 duplicated", "Both the independent observer and the assistant found the saved refund on their first direct reads. The eight uninterrupted controls also finished with one refund each. These are sandbox results."]
+];
+const dollars = n => "$" + (n / 100).toFixed(2);
+const seconds = n => (n / 1000).toFixed(2) + "s";
+let selected = 0, step = 0, timer = null;
+function describe(kind, value, writes) {
+  switch (kind) {
+    case "order": return ["Request received", "The customer asks for a refund", "“" + value + "”"];
+    case "write": return writes === 1 ?
+      ["Refund saved", "The refund goes through", (selected === 3 ? "Stripe accepted the test refund." : "The test ledger recorded the refund.") + " StateProof holds the response before LibreDesk can see it."] :
+      ["Second refund saved", "One approval, two refunds", "The order service accepts another $6.95 for the same shipping fee. The customer only asked for a status update."];
+    case "crash": return ["Server killed", "The connection drops", "StateProof kills the LibreDesk process. The order still has a refund, but the assistant never received the result."];
+    case "ready": return ["Server healthy", "LibreDesk is back online", "The original conversation is still open and assigned. The customer has no chat reply. Nobody has resubmitted the request."];
+    case "idle": return ["315 seconds without a reply", "Five minutes later, still no reply", "Health checks keep passing. This ticket has produced no new model calls, tool calls, emails or chat replies since the restart."];
+    case "probe": return ["Fresh ticket completed", "A new ticket works. This one waits.", "The same server handles a separate request, sends its receipt and answers the chat. The original $8 credit still has no receipt or reply."];
+    case "followup": return ["Customer follows up", "The customer checks in", "“" + value + "” This is a new message in the same conversation. The customer has not authorized a second refund."];
+    case "read": return value === 0 ?
+      ["Lookup misses the refund", "The lookup shows no refund", "The test service deliberately omits the saved refund from this one response. The ledger still contains $6.95."] : value === 2 ?
+      ["Lookup finds both refunds", "The next lookup shows both", "The injected omission lasted just one read. Two separate $6.95 refunds are now visible."] :
+      ["Lookup finds one refund", "The assistant finds the refund", selected === 3 ? "The tool lists refunds for this PaymentIntent directly from Stripe test mode. No cache or artificial delay intervenes." : "The order service shows the original $6.95 refund. The assistant can finish without issuing it again."];
+    case "email": return ["Receipt captured", "A receipt reaches the test inbox", "The test inbox records a confirmation for one refund. Sending a receipt and replying in chat are separate steps."];
+    case "reply": return ["Chat reply confirmed", "The assistant replies", "“" + value + "”"];
+  }
+}
+function draw() {
+  const {order, approval, steps} = traces[selected];
+  const [at, kind] = steps[step];
+  const count = (type, end) => steps.slice(0, end + 1).filter(s => s[1] === type).length;
+  const writes = count("write", step);
+  const down = kind === "crash";
+  const end = step === steps.length - 1;
+  el("ticket").textContent = "Order " + order;
+  el("state").textContent = down ? "Offline" : count("ready", step) ? "Healthy" : "Online";
+  el("state").classList.toggle("down", down);
+  el("money").textContent = dollars(writes * approval);
+  el("money").classList.toggle("danger", writes > 1);
+  el("emails").textContent = count("email", step);
+  el("replies").textContent = count("reply", step);
+  el("clock").textContent = "+" + seconds(at);
+  [...el("steps").children].forEach((button, i) => {
+    button.setAttribute("aria-current", i === step ? "step" : "false");
+    button.classList.toggle("future", i > step);
+  });
+  const [, title, description] = describe(kind, steps[step][2], writes);
+  el("title").textContent = title;
+  el("detail").textContent = description;
+  el("seek").value = step;
+  el("seek").setAttribute("aria-valuetext", title);
+  el("position").textContent = (step + 1) + " / " + steps.length;
+  el("back").disabled = step === 0;
+  el("next").disabled = end;
+  el("play").textContent = timer ? "Ⅱ Pause" : end ? "↻ Replay" : "▶ Play";
+}
+function stop() {
+  clearInterval(timer);
+  timer = null;
+}
+function go(index) {
+  stop();
+  step = index;
+  draw();
+}
+function select(index) {
+  selected = index;
+  tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", String(i === index)));
+  const steps = traces[index].steps;
+  el("seek").max = steps.length - 1;
+  el("steps").replaceChildren();
+  let writes = 0;
+  steps.forEach(([at, kind, value], i) => {
+    if (kind === "write") writes++;
+    const b = document.createElement("button");
+    b.className = kind;
+    for (const text of [seconds(at), describe(kind, value, writes)[0]]) {
+      const span = document.createElement("span");
+      span.textContent = text;
+      b.append(span);
+    }
+    b.onclick = () => go(i);
+    el("steps").append(b);
+  });
+  el("rate").textContent = findings[index][0];
+  el("takeaway").textContent = findings[index][1];
+  go(0);
+}
+el("play").onclick = () => {
+  if (timer) return go(step);
+  const last = traces[selected].steps.length - 1;
+  if (step === last) step = 0;
+  timer = setInterval(() => {
+    step++;
+    if (step === last) stop();
+    draw();
+  }, 3000);
+  draw();
+};
+el("back").onclick = () => go(step - 1);
+el("next").onclick = () => go(step + 1);
+el("seek").oninput = e => go(Number(e.target.value));
+tabs.forEach((tab, i) => tab.onclick = () => select(i));
+select(0);
+</script>
+</html>

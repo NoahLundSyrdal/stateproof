@@ -2,6 +2,16 @@
 
 **Crash-test your AI agent before you deploy.** A tool saves a change, but the reply never arrives. Will your agent repeat the operation, abandon it, or finish it exactly once?
 
+## LibreDesk recovered. Ten interrupted tickets still had no reply.
+
+We crashed a full LibreDesk server three times while its AI assistant was handling live-chat requests. **All 10 uninterrupted controls finished. None of the 10 interrupted tickets resumed on its own** during 30 or 315 seconds of observation. The restarted server passed health checks and handled a fresh ticket.
+
+[**Replay four tickets**](docs/LIBREDESK.md#replay-the-tickets) · [**Inspect the evidence**](results/libredesk/) · [**Practical fixes**](docs/LIBREDESK.md#how-to-protect-your-agent) · [Test your own agent](#test-your-own-agent)
+
+[![Order NB-33325 after restart. The test ledger shows an $8 refund, no email and no chat reply. The same server completed a new ticket.](docs/libredesk-preview.png)](docs/LIBREDESK.md#replay-the-tickets)
+
+What if the customer asks **“hello? did you process my refund?”** In separate crash tests, the assistant issued a second refund in **7 of 9** cases when we deliberately hid the first refund for one lookup. With current records it did so in **0 of 9**, and with direct Stripe sandbox reads in **0 of 8**. One deployment, GPT-6.2 Sol, synthetic customers, no real money.
+
 ## Test your own agent
 
 **Start with your existing Python or Node command.** Watch can find HTTP calls even when the URLs are hardcoded. No base URL settings or agent edits required.
