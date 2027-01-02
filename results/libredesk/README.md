@@ -1,6 +1,6 @@
 # LibreDesk evidence
 
-[Read the case study](../../docs/LIBREDESK.md) · [Open the replay instructions](../../docs/LIBREDESK.md#replay-the-tickets) · [Browse the verifier](verify.py)
+[Read the case study](../../docs/LIBREDESK.md) · [Replay four tickets in your browser](https://noahlundsyrdal.github.io/stateproof/) · [Browse the verifier](verify.py)
 
 | Data | Row unit | What to check |
 |---|---|---|

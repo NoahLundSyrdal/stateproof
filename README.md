@@ -6,9 +6,9 @@
 
 We crashed a full LibreDesk server three times while its AI assistant was handling live-chat requests. **All 10 uninterrupted controls finished. None of the 10 interrupted tickets resumed on its own** during 30 or 315 seconds of observation. The restarted server passed health checks and handled a fresh ticket.
 
-[**Read the case study**](docs/LIBREDESK.md) · [**Download replay (.zip)**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip) · [**Inspect the evidence**](results/libredesk/) · [**Practical fixes**](docs/LIBREDESK.md#how-to-protect-your-agent) · [Test your own agent](#test-your-own-agent)
+[**Replay four tickets in your browser**](https://noahlundsyrdal.github.io/stateproof/) · [**Read the case study**](docs/LIBREDESK.md) · [**Inspect the evidence**](results/libredesk/) · [**Practical fixes**](docs/LIBREDESK.md#how-to-protect-your-agent) · [Test your own agent](#test-your-own-agent)
 
-[![Order NB-33325 after restart. The test ledger shows an $8 refund, no email and no chat reply. The same server completed a new ticket.](docs/libredesk-preview.png)](docs/LIBREDESK.md#replay-the-tickets)
+[![Order NB-33325 after restart. The test ledger shows an $8 refund, no email and no chat reply. The same server completed a new ticket.](docs/libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
 
 What if the customer asks **“hello? did you process my refund?”** In separate crash tests, the assistant issued a second refund in **7 of 9** cases when we deliberately hid the first refund for one lookup. With current records it did so in **0 of 9**, and with direct Stripe sandbox reads in **0 of 8**. One deployment, GPT-6.2 Sol, synthetic customers, no real money.
 

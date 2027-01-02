@@ -4,13 +4,15 @@ A customer had a $7 credit toward a promised $15 refund. They asked for the rema
 
 After restart, health checks passed for more than five minutes. A new customer got a credit, a receipt and a reply. **The first customer was still waiting.** Their conversation was open and assigned, the credit was in the test ledger, and the test inbox was empty.
 
-[Replay the tickets](#replay-the-tickets) · [Results](#what-we-measured) · [Practical fixes](#how-to-protect-your-agent) · [Evidence and offline audit](../results/libredesk/)
+[Replay the tickets](https://noahlundsyrdal.github.io/stateproof/) · [Results](#what-we-measured) · [Practical fixes](#how-to-protect-your-agent) · [Evidence and offline audit](../results/libredesk/)
 
 ## Replay the tickets
 
-[**Download the interactive replay (.zip)**](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html` in a browser. If you cloned the repository, open [the same file](libredesk.html) from your checkout. The file works offline. Select a ticket and press Play, or click any event to compare the ledger, inbox and chat at that point.
+[**Open the interactive replay in your browser**](https://noahlundsyrdal.github.io/stateproof/). Select a ticket and press **Play**, or click any event to compare the ledger, inbox and chat at that point. No installation or API key is required.
 
-![Captured timeline of the $8 credit, server restart and successful fresh ticket](libredesk-preview.png)
+[![Captured timeline of the $8 credit, server restart and successful fresh ticket](libredesk-preview.png)](https://noahlundsyrdal.github.io/stateproof/)
+
+For offline use, [download the ZIP](https://github.com/NoahLundSyrdal/stateproof/raw/refs/heads/main/docs/libredesk.zip), unzip it and open `libredesk.html`. A repository checkout includes [the same file](libredesk.html).
 
 You can also follow the evidence here. Expand each recorded outcome. These are four distinct orders, not alternative endings generated for a single ticket.
 
